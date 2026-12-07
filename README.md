@@ -1,4 +1,4 @@
-# coE3T simulation
+# Co-E3T simulation
 
 This repository uses [METS-R_HPC](https://github.com/umnilab/METS-R_HPC) as a local asset. Docker and Python 3.9 or newer are required.
 
