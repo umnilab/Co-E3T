@@ -1,0 +1,9 @@
+# Optional source analysis / notebook dependencies; not needed to serve the UI.
+numpy>=1.26
+scipy>=1.11
+openpyxl>=3.1
+pandas>=2.0
+matplotlib>=3.8
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.0

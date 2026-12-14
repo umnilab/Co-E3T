@@ -1,0 +1,47 @@
+{
+  "kind": "paired_native_endpoint_preflight_summary",
+  "status": "passed",
+  "comparison_sha256": "140c933094a11990a2ea1777568505f5576157c2fbf24e611318d3cb3f5e1704",
+  "source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "095d247114597b20540a520f5c29f0b202ee1e66b82c32c4165a98dbe208bf47",
+    "orchestration": "84bd457d7696ff6f94ecdb946d1f7d53889bf064b00ad60a4cc838ac818ab2a0",
+    "bus_supply": "509bac1a1d3db5b0fee2ab6e83df2f024e762d6a6a1f9b5418c45d31e4dcc2cb",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "raw_pair": "output/transit-comparison-alpha075-reactive-radius5-mapped-week-20261206",
+  "source_files": {
+    "intermodal/endpoint_preflight.json": "e68b0c0eaa50c6b04dc911ca584943a3079956e3c38b1c19dc7eab0841b5b7ae",
+    "baseline/endpoint_preflight.json": "ea348f92e9e7221254fc3669cb29520517bbbe0b9462aaea380c4b20461ce553"
+  },
+  "scenarios": {
+    "intermodal": {
+      "zone_count": 2223,
+      "unique_pickup_roads": 2058,
+      "endpoint_metadata_sha256": "29ca5d084fc1efc96f6871183094704139281acbc80a653c619671099a45a86c",
+      "start_tick": 0,
+      "end_tick": 0,
+      "hook_sha256": "fefaf69608a5336acf68fe7effb74a3c2a91d4d8a4ccf9178328cae54aa90c92",
+      "drt_143_pickup_road_id": "-7780413#1"
+    },
+    "baseline": {
+      "zone_count": 2223,
+      "unique_pickup_roads": 2058,
+      "endpoint_metadata_sha256": "29ca5d084fc1efc96f6871183094704139281acbc80a653c619671099a45a86c",
+      "start_tick": 0,
+      "end_tick": 0,
+      "hook_sha256": "fefaf69608a5336acf68fe7effb74a3c2a91d4d8a4ccf9178328cae54aa90c92",
+      "drt_143_pickup_road_id": "-7780413#1"
+    }
+  },
+  "mapping_definition": "Dynamic taxi pickup/departure endpoints require native trip-origin and trip-destination eligibility plus default 5.5 m taxi physical spawn eligibility; arrival mapping and observed bus trajectories are unchanged.",
+  "scope": "Read-only queries after normal deployment, before stepping, with all 2223 zones and every unique pickup-road self-route. Self-routes validate endpoint compatibility, not global pairwise reachability."
+}

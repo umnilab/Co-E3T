@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "artifact_kind": "calibration_trial_summary",
+  "status": "unvalidated",
+  "created_at": "2026-12-04T11:40:48.768456+00:00",
+  "message": "No tested scenario passed both fixed criteria. No held-out validation was run and no calibrated profile was promoted.",
+  "targets_sha256": "4c3ee6779543674888908a74ea8049a0ddcaf8222872d49e90ce7a53e66a4040",
+  "tolerances": {
+    "waiting_wasserstein_seconds": 180.0,
+    "service_rate_absolute_gap": 0.05
+  },
+  "reference": {
+    "completed_requests": 45526,
+    "nonnegative_pickup_lateness_mean_seconds": 893.7464306110794,
+    "request_service_rate": 0.9793275539398111
+  },
+  "validation_seeds_used": [],
+  "validation_seeds_reserved": [
+    43,
+    44
+  ],
+  "promoted_profile": null,
+  "best_diagnostic_configuration": {
+    "taxi_count": 17,
+    "max_wait_seconds": 5400,
+    "simulation_seed": 42,
+    "demand_seed": 42,
+    "dispatch_interval_seconds": 30,
+    "demand_multiplier": 1,
+    "duration_seconds": 86400.0,
+    "service_date": "2023-06-05",
+    "start_time": "00:00:00",
+    "step_size": 0.2,
+    "microtransit_capacity": 6,
+    "fleet_placement_policy": "annual_origin_weighted",
+    "dispatch_policy": "oldest_request_nearest_available",
+    "reservation_lookahead_seconds": 0.0
+  },
+  "best_diagnostic_metrics_artifact": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/metrics.json",
+  "limitations": [
+    "Best diagnostic means lowest predeclared objective among the six corrected-runtime trials; it is not a calibrated baseline.",
+    "These trials cover one sampled day, not a validated week or year.",
+    "Observed pickup lateness is a proxy for native request-to-pickup waiting, and the service target is a completed-plus-explicit-denial proxy.",
+    "Dashboard service rate and mean wait are passenger-weighted; calibration comparisons are request-weighted.",
+    "Earlier native-patch trials and intentionally interrupted runs are excluded from this summary.",
+    "Native energy, movement and charging assumptions have not been calibrated against observed energy measurements."
+  ],
+  "trials": [
+    {
+      "configuration": {
+        "taxi_count": 13,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 0.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "abe3b2e38a129dca9494e8678f482aceba237704c84f7b3ee41b6e3e8be434b5",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-13-0/collect-fleet13-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 1368.5526257077984,
+        "cdf_max_gap": 0.3769277609505142,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 151,
+        "simulated_request_service_rate": 0.94375,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.0355775539398111,
+        "objective": 8.314621221617324,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 1368.5526257077984,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.0355775539398111,
+            "passed": true,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 2276.275509307307,
+        "served_passengers": 156,
+        "service_rate_percent": 94.54545454545455,
+        "average_waiting_time_seconds": 2229.0500332154334,
+        "total_deadhead_mileage_miles": 1539.5003640058246,
+        "total_vacant_time_seconds": 1055545.0157288462,
+        "total_energy_kwh": 799.7344307789951
+      },
+      "completed_request_mean_wait_seconds": 2253.3510269550297,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    },
+    {
+      "configuration": {
+        "taxi_count": 13,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 1200.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "db0fdf4678c0eb9b592c192ae12e2dc5a06e5bc055f6ab67ef7578c08fb83935",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-13-1200/collect-fleet13-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 1781.3403556210487,
+        "cdf_max_gap": 0.45750953185802445,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 133,
+        "simulated_request_service_rate": 0.83125,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.14807755393981104,
+        "objective": 12.857886387802047,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 1781.3403556210487,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.14807755393981104,
+            "passed": false,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 2639.299659944709,
+        "served_passengers": 136,
+        "service_rate_percent": 82.42424242424242,
+        "average_waiting_time_seconds": 2634.4676863154505,
+        "total_deadhead_mileage_miles": 1953.9626010656289,
+        "total_vacant_time_seconds": 1060508.0158028007,
+        "total_energy_kwh": 917.5313762212307
+      },
+      "completed_request_mean_wait_seconds": 2666.360941987513,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    },
+    {
+      "configuration": {
+        "taxi_count": 17,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 0.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "2bb54ab82f6ae01c60acef98a2fac17c55c8f3dfb1b35df095a7bcd9088f0cc3",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-17-0/collect-fleet17-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 382.7061982385941,
+        "cdf_max_gap": 0.3748069784299082,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 160,
+        "simulated_request_service_rate": 1.0,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.02067244606018892,
+        "objective": 2.5395944669737456,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 382.7061982385941,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.02067244606018892,
+            "passed": true,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 2288.99243518906,
+        "served_passengers": 165,
+        "service_rate_percent": 100.0,
+        "average_waiting_time_seconds": 931.2824381196137,
+        "total_deadhead_mileage_miles": 1517.8344168365084,
+        "total_vacant_time_seconds": 1398618.4208410382,
+        "total_energy_kwh": 795.3373768913748
+      },
+      "completed_request_mean_wait_seconds": 942.2450140405447,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    },
+    {
+      "configuration": {
+        "taxi_count": 18,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 0.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "7eb165b2a2d3d6ab89d6f4552a48bcffc9b0588d0180f63b06bc3581be225f83",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-18-0/collect-fleet18-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 500.76617979598313,
+        "cdf_max_gap": 0.36230697842990817,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 160,
+        "simulated_request_service_rate": 1.0,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.02067244606018892,
+        "objective": 3.1954832534036846,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 500.76617979598313,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.02067244606018892,
+            "passed": true,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 1859.0629250806571,
+        "served_passengers": 165,
+        "service_rate_percent": 100.0,
+        "average_waiting_time_seconds": 600.6557665262259,
+        "total_deadhead_mileage_miles": 1089.8665409996802,
+        "total_vacant_time_seconds": 1485302.2221327275,
+        "total_energy_kwh": 636.3326056499168
+      },
+      "completed_request_mean_wait_seconds": 598.5237589186988,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    },
+    {
+      "configuration": {
+        "taxi_count": 17,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 600.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "cb570b1b5f4db1fd0a958e251dce2304d4b41ac83823f588d025be825823232c",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-17-600/collect-fleet17-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 1358.498055020553,
+        "cdf_max_gap": 0.35546720555287087,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 154,
+        "simulated_request_service_rate": 0.9625,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.016827553939811057,
+        "objective": 7.883762495577071,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 1358.498055020553,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.016827553939811057,
+            "passed": true,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 2981.58930211688,
+        "served_passengers": 159,
+        "service_rate_percent": 96.36363636363636,
+        "average_waiting_time_seconds": 2218.7975173393884,
+        "total_deadhead_mileage_miles": 2216.6291103640483,
+        "total_vacant_time_seconds": 1399161.2208491266,
+        "total_energy_kwh": 1031.8432603192166
+      },
+      "completed_request_mean_wait_seconds": 2242.9078256297225,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    },
+    {
+      "configuration": {
+        "taxi_count": 18,
+        "max_wait_seconds": 5400,
+        "simulation_seed": 42,
+        "demand_seed": 42,
+        "dispatch_interval_seconds": 30,
+        "demand_multiplier": 1,
+        "duration_seconds": 86400.0,
+        "service_date": "2023-06-05",
+        "start_time": "00:00:00",
+        "step_size": 0.2,
+        "microtransit_capacity": 6,
+        "fleet_placement_policy": "annual_origin_weighted",
+        "dispatch_policy": "oldest_request_nearest_available",
+        "reservation_lookahead_seconds": 1200.0
+      },
+      "source_hashes": {
+        "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+        "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+        "demand_model": "3fc753401d12d8b90bce6ca34cb75307341e846c790b661da4b72f21ae3ad4f7",
+        "runtime_config": "671bcdb7b15045eb847223a5627e1b6677d6f25beda75591631c43e22b044280",
+        "native_patch": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "orchestration": "203f204ffdbaeb01f3031854fad85895e70ec9280575ecd1a1f17aeec3c5d275",
+        "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+        "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+        "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+        "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+      },
+      "native_runtime": {
+        "capacity": 6,
+        "ordinary_taxi_capacity": 4,
+        "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+        "patch_sha256": "0468889e1b8c4c6423c3b0c56db320cce36ba17e5d6974fb652583459383f1f6",
+        "extension": "Per-vehicle capacity, native taxi lifecycle metrics, exact endpoint indexing and six-seat curbside idle",
+        "metrics_version": 1,
+        "endpoint_index_version": 1,
+        "idle_lane_version": 1,
+        "verified": true
+      },
+      "metrics_sha256": "251f773bdc599f68f8c74c6479129fd64f80f7289e5f865e35b649d50a808290",
+      "artifacts": {
+        "metrics.json": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/metrics.json",
+        "configuration.json": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/configuration.json",
+        "evaluation.json": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/evaluation.json",
+        "requests.csv": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/requests.csv",
+        "history.csv": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/history.csv",
+        "waiting_distribution.csv": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/waiting_distribution.csv",
+        "waiting_distribution.png": "output/transit-calibration-idle-fixed-18-1200/collect-fleet18-wait5400-seed42/waiting_distribution.png"
+      },
+      "evaluation": {
+        "passed": false,
+        "available": true,
+        "reasons": [],
+        "wasserstein_seconds": 1157.2172798526042,
+        "cdf_max_gap": 0.35546720555287087,
+        "reference_requests": 45526,
+        "simulated_completed_requests": 160,
+        "simulated_request_service_rate": 1.0,
+        "reference_request_service_rate": 0.9793275539398111,
+        "service_rate_absolute_gap": 0.02067244606018892,
+        "objective": 6.8424338092738015,
+        "checks": [
+          {
+            "label": "Completed-request waiting distribution",
+            "target": "Wasserstein-1 <= 180 s",
+            "simulated": 1157.2172798526042,
+            "passed": false,
+            "note": "Exact empirical distribution distance; observed nonnegative pickup lateness is a declared waiting proxy."
+          },
+          {
+            "label": "Request service rate",
+            "target": "Absolute rate gap <= 0.05",
+            "simulated": 0.02067244606018892,
+            "passed": true,
+            "note": "Simulation completed/generated requests versus observed completed/(completed+explicit denials)."
+          }
+        ]
+      },
+      "microtransit": {
+        "total_vehicle_mileage_miles": 3118.749704630565,
+        "served_passengers": 165,
+        "service_rate_percent": 100.0,
+        "average_waiting_time_seconds": 2000.8824540578958,
+        "total_deadhead_mileage_miles": 2347.391598602476,
+        "total_vacant_time_seconds": 1484276.6221174449,
+        "total_energy_kwh": 1084.7902571009029
+      },
+      "completed_request_mean_wait_seconds": 2037.871280366648,
+      "generated_requests": 160,
+      "generated_passengers": 165,
+      "on_board_at_horizon": 0
+    }
+  ]
+}

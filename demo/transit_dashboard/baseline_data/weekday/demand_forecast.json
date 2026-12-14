@@ -1,0 +1,2862 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "model": {
+    "name": "Calendar ridge regression",
+    "version": "calendar_ridge_v1",
+    "features": [
+      "weekday",
+      "linear_trend",
+      "annual_seasonality"
+    ],
+    "target": "daily_requests",
+    "target_scope": "Network-mapped, six-seat eligible weekday recorded request attempts across all statuses (completed, canceled and no-show); same cohort as the published all-attempts demand model.",
+    "coefficients": [
+      294.09779336292604,
+      324.1067365853919,
+      326.48106554852376,
+      321.7592418800018,
+      298.5267804758113,
+      312.93869731800766,
+      312.93869731800766,
+      17.695068975362915,
+      5.085578973624822,
+      1.2163277678013458
+    ],
+    "coefficient_names": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "linear_trend",
+      "annual_sin",
+      "annual_cos"
+    ],
+    "trend_origin_ordinal": 738519.7969348659,
+    "ridge_penalty": 10.0,
+    "selection": "Fixed features and penalty; holdout is evaluation only."
+  },
+  "source": {
+    "first_date": "2022-07-01",
+    "last_date": "2023-06-30",
+    "observed_days": 261,
+    "provenance": {
+      "sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+      "workbook": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+      "sheet": "SMART Trip Data",
+      "artifact_name": "data_audit.json",
+      "artifact_sha256": "f4d35cfd50c4d21e9a421d97bbd1786e8e0f644edbf5e69a3ef0ddb32a08ff7f"
+    }
+  },
+  "active_weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "training": {
+    "window_start": "2022-07-01",
+    "window_end": "2023-06-30",
+    "first_observed_date": "2022-07-01",
+    "last_observed_date": "2023-06-30",
+    "observed_days": 261,
+    "calendar_days": 365,
+    "active_calendar_days": 261,
+    "missing_active_days": 0,
+    "excluded_calendar_days": 104,
+    "history_days": 365
+  },
+  "baselines": [
+    {
+      "id": "historical_mean",
+      "label": "Historical mean",
+      "definition": "Mean of all observed active days in the same pre-origin training window."
+    },
+    {
+      "id": "weekday_mean",
+      "label": "Weekday mean",
+      "definition": "Mean of observed matching weekdays in the same pre-origin training window."
+    },
+    {
+      "id": "last_weekday",
+      "label": "Last observed weekday",
+      "definition": "Most recent observed matching weekday before the origin, repeated through the fixed forecast horizon."
+    },
+    {
+      "id": "recent_weekday",
+      "label": "Recent 4 weekday mean",
+      "definition": "Mean of the last four observed matching weekdays before the origin, or all available if fewer than four."
+    }
+  ],
+  "forecast_start": "2023-07-01",
+  "horizon_days": 7,
+  "forecast": [
+    {
+      "date": "2023-07-01",
+      "weekday": 5,
+      "weekday_name": "Saturday",
+      "active": false,
+      "predicted_requests": 0.0,
+      "baseline_requests": 0.0,
+      "baselines": {
+        "historical_mean": 0.0,
+        "weekday_mean": 0.0,
+        "last_weekday": 0.0,
+        "recent_weekday": 0.0
+      }
+    },
+    {
+      "date": "2023-07-02",
+      "weekday": 6,
+      "weekday_name": "Sunday",
+      "active": false,
+      "predicted_requests": 0.0,
+      "baseline_requests": 0.0,
+      "baselines": {
+        "historical_mean": 0.0,
+        "weekday_mean": 0.0,
+        "last_weekday": 0.0,
+        "recent_weekday": 0.0
+      }
+    },
+    {
+      "date": "2023-07-03",
+      "weekday": 0,
+      "weekday_name": "Monday",
+      "active": true,
+      "predicted_requests": 301.7508,
+      "baseline_requests": 294.0385,
+      "baselines": {
+        "historical_mean": 312.9387,
+        "weekday_mean": 294.0385,
+        "last_weekday": 293.0,
+        "recent_weekday": 296.75
+      }
+    },
+    {
+      "date": "2023-07-04",
+      "weekday": 1,
+      "weekday_name": "Tuesday",
+      "active": true,
+      "predicted_requests": 331.7212,
+      "baseline_requests": 324.0962,
+      "baselines": {
+        "historical_mean": 312.9387,
+        "weekday_mean": 324.0962,
+        "last_weekday": 365.0,
+        "recent_weekday": 346.25
+      }
+    },
+    {
+      "date": "2023-07-05",
+      "weekday": 2,
+      "weekday_name": "Wednesday",
+      "active": true,
+      "predicted_requests": 334.0573,
+      "baseline_requests": 326.5192,
+      "baselines": {
+        "historical_mean": 312.9387,
+        "weekday_mean": 326.5192,
+        "last_weekday": 294.0,
+        "recent_weekday": 313.0
+      }
+    },
+    {
+      "date": "2023-07-06",
+      "weekday": 3,
+      "weekday_name": "Thursday",
+      "active": true,
+      "predicted_requests": 329.2977,
+      "baseline_requests": 321.8462,
+      "baselines": {
+        "historical_mean": 312.9387,
+        "weekday_mean": 321.8462,
+        "last_weekday": 352.0,
+        "recent_weekday": 330.25
+      }
+    },
+    {
+      "date": "2023-07-07",
+      "weekday": 4,
+      "weekday_name": "Friday",
+      "active": true,
+      "predicted_requests": 306.0279,
+      "baseline_requests": 298.4717,
+      "baselines": {
+        "historical_mean": 312.9387,
+        "weekday_mean": 298.4717,
+        "last_weekday": 342.0,
+        "recent_weekday": 324.25
+      }
+    }
+  ],
+  "validation": {
+    "status": "ready",
+    "start_date": "2023-06-03",
+    "end_date": "2023-06-30",
+    "observed_days": 20,
+    "training": {
+      "window_start": "2022-06-03",
+      "window_end": "2023-06-02",
+      "first_observed_date": "2022-07-01",
+      "last_observed_date": "2023-06-02",
+      "observed_days": 241,
+      "calendar_days": 365,
+      "active_calendar_days": 261,
+      "missing_active_days": 20,
+      "excluded_calendar_days": 104,
+      "history_days": 365
+    },
+    "metrics": {
+      "model": {
+        "mae": 21.4263,
+        "rmse": 25.7207,
+        "wape_pct": 6.6521,
+        "bias": -1.2052
+      },
+      "baseline": {
+        "mae": 22.5883,
+        "rmse": 27.558,
+        "wape_pct": 7.0128,
+        "bias": -9.8557
+      },
+      "historical_mean": {
+        "mae": 22.9286,
+        "rmse": 28.3183,
+        "wape_pct": 7.1185,
+        "bias": -9.9216
+      },
+      "weekday_mean": {
+        "mae": 22.5883,
+        "rmse": 27.558,
+        "wape_pct": 7.0128,
+        "bias": -9.8557
+      },
+      "last_weekday": {
+        "mae": 36.4,
+        "rmse": 44.4601,
+        "wape_pct": 11.3008,
+        "bias": -2.7
+      },
+      "recent_weekday": {
+        "mae": 24.425,
+        "rmse": 29.5023,
+        "wape_pct": 7.583,
+        "bias": 1.25
+      }
+    },
+    "predictions": [
+      {
+        "date": "2023-06-05",
+        "weekday": 0,
+        "weekday_name": "Monday",
+        "active": true,
+        "predicted_requests": 303.0716,
+        "baseline_requests": 293.8125,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 293.8125,
+          "last_weekday": 229.0,
+          "recent_weekday": 287.0
+        },
+        "actual_requests": 307
+      },
+      {
+        "date": "2023-06-06",
+        "weekday": 1,
+        "weekday_name": "Tuesday",
+        "active": true,
+        "predicted_requests": 331.4121,
+        "baseline_requests": 322.25,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 322.25,
+          "last_weekday": 378.0,
+          "recent_weekday": 340.5
+        },
+        "actual_requests": 344
+      },
+      {
+        "date": "2023-06-07",
+        "weekday": 2,
+        "weekday_name": "Wednesday",
+        "active": true,
+        "predicted_requests": 336.7107,
+        "baseline_requests": 327.6458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 327.6458,
+          "last_weekday": 349.0,
+          "recent_weekday": 356.0
+        },
+        "actual_requests": 338
+      },
+      {
+        "date": "2023-06-08",
+        "weekday": 3,
+        "weekday_name": "Thursday",
+        "active": true,
+        "predicted_requests": 330.1131,
+        "baseline_requests": 321.1458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 321.1458,
+          "last_weekday": 304.0,
+          "recent_weekday": 317.25
+        },
+        "actual_requests": 332
+      },
+      {
+        "date": "2023-06-09",
+        "weekday": 4,
+        "weekday_name": "Friday",
+        "active": true,
+        "predicted_requests": 305.4288,
+        "baseline_requests": 296.3673,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 296.3673,
+          "last_weekday": 337.0,
+          "recent_weekday": 316.0
+        },
+        "actual_requests": 347
+      },
+      {
+        "date": "2023-06-12",
+        "weekday": 0,
+        "weekday_name": "Monday",
+        "active": true,
+        "predicted_requests": 302.7742,
+        "baseline_requests": 293.8125,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 293.8125,
+          "last_weekday": 229.0,
+          "recent_weekday": 287.0
+        },
+        "actual_requests": 334
+      },
+      {
+        "date": "2023-06-13",
+        "weekday": 1,
+        "weekday_name": "Tuesday",
+        "active": true,
+        "predicted_requests": 331.1131,
+        "baseline_requests": 322.25,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 322.25,
+          "last_weekday": 378.0,
+          "recent_weekday": 340.5
+        },
+        "actual_requests": 318
+      },
+      {
+        "date": "2023-06-14",
+        "weekday": 2,
+        "weekday_name": "Wednesday",
+        "active": true,
+        "predicted_requests": 336.4103,
+        "baseline_requests": 327.6458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 327.6458,
+          "last_weekday": 349.0,
+          "recent_weekday": 356.0
+        },
+        "actual_requests": 315
+      },
+      {
+        "date": "2023-06-15",
+        "weekday": 3,
+        "weekday_name": "Thursday",
+        "active": true,
+        "predicted_requests": 329.8115,
+        "baseline_requests": 321.1458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 321.1458,
+          "last_weekday": 304.0,
+          "recent_weekday": 317.25
+        },
+        "actual_requests": 323
+      },
+      {
+        "date": "2023-06-16",
+        "weekday": 4,
+        "weekday_name": "Friday",
+        "active": true,
+        "predicted_requests": 305.1262,
+        "baseline_requests": 296.3673,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 296.3673,
+          "last_weekday": 337.0,
+          "recent_weekday": 316.0
+        },
+        "actual_requests": 317
+      },
+      {
+        "date": "2023-06-19",
+        "weekday": 0,
+        "weekday_name": "Monday",
+        "active": true,
+        "predicted_requests": 302.4696,
+        "baseline_requests": 293.8125,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 293.8125,
+          "last_weekday": 229.0,
+          "recent_weekday": 287.0
+        },
+        "actual_requests": 253
+      },
+      {
+        "date": "2023-06-20",
+        "weekday": 1,
+        "weekday_name": "Tuesday",
+        "active": true,
+        "predicted_requests": 330.8083,
+        "baseline_requests": 322.25,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 322.25,
+          "last_weekday": 378.0,
+          "recent_weekday": 340.5
+        },
+        "actual_requests": 358
+      },
+      {
+        "date": "2023-06-21",
+        "weekday": 2,
+        "weekday_name": "Wednesday",
+        "active": true,
+        "predicted_requests": 336.1054,
+        "baseline_requests": 327.6458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 327.6458,
+          "last_weekday": 349.0,
+          "recent_weekday": 356.0
+        },
+        "actual_requests": 305
+      },
+      {
+        "date": "2023-06-22",
+        "weekday": 3,
+        "weekday_name": "Thursday",
+        "active": true,
+        "predicted_requests": 329.5068,
+        "baseline_requests": 321.1458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 321.1458,
+          "last_weekday": 304.0,
+          "recent_weekday": 317.25
+        },
+        "actual_requests": 314
+      },
+      {
+        "date": "2023-06-23",
+        "weekday": 4,
+        "weekday_name": "Friday",
+        "active": true,
+        "predicted_requests": 304.8218,
+        "baseline_requests": 296.3673,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 296.3673,
+          "last_weekday": 337.0,
+          "recent_weekday": 316.0
+        },
+        "actual_requests": 291
+      },
+      {
+        "date": "2023-06-26",
+        "weekday": 0,
+        "weekday_name": "Monday",
+        "active": true,
+        "predicted_requests": 302.1673,
+        "baseline_requests": 293.8125,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 293.8125,
+          "last_weekday": 229.0,
+          "recent_weekday": 287.0
+        },
+        "actual_requests": 293
+      },
+      {
+        "date": "2023-06-27",
+        "weekday": 1,
+        "weekday_name": "Tuesday",
+        "active": true,
+        "predicted_requests": 330.507,
+        "baseline_requests": 322.25,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 322.25,
+          "last_weekday": 378.0,
+          "recent_weekday": 340.5
+        },
+        "actual_requests": 365
+      },
+      {
+        "date": "2023-06-28",
+        "weekday": 2,
+        "weekday_name": "Wednesday",
+        "active": true,
+        "predicted_requests": 335.8054,
+        "baseline_requests": 327.6458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 327.6458,
+          "last_weekday": 349.0,
+          "recent_weekday": 356.0
+        },
+        "actual_requests": 294
+      },
+      {
+        "date": "2023-06-29",
+        "weekday": 3,
+        "weekday_name": "Thursday",
+        "active": true,
+        "predicted_requests": 329.2082,
+        "baseline_requests": 321.1458,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 321.1458,
+          "last_weekday": 304.0,
+          "recent_weekday": 317.25
+        },
+        "actual_requests": 352
+      },
+      {
+        "date": "2023-06-30",
+        "weekday": 4,
+        "weekday_name": "Friday",
+        "active": true,
+        "predicted_requests": 304.5248,
+        "baseline_requests": 296.3673,
+        "baselines": {
+          "historical_mean": 312.1784,
+          "weekday_mean": 296.3673,
+          "last_weekday": 337.0,
+          "recent_weekday": 316.0
+        },
+        "actual_requests": 342
+      }
+    ],
+    "model_features": [
+      "weekday",
+      "linear_trend",
+      "annual_seasonality"
+    ]
+  },
+  "backtest": {
+    "status": "ready",
+    "protocol": {
+      "requested_folds": 6,
+      "horizon_days": 28,
+      "stride_days": 28,
+      "origin_policy": "Six nonoverlapping windows counting backward from the selected validation end; insufficient-history windows are reported as skipped.",
+      "training_policy": "All methods use the same observed pre-origin history window; later folds may use observations that preceded their own origin. No updates within a horizon.",
+      "selection_policy": "Features, ridge penalty, four-observation baseline and fold schedule are fixed, not selected on held-out errors.",
+      "coverage_note": "Available prehistory varies by origin. The coverage-based seasonal feature gate is applied separately at every origin; this is not six independent full-year training samples."
+    },
+    "folds": [
+      {
+        "status": "ready",
+        "start_date": "2023-01-14",
+        "end_date": "2023-02-10",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-01-14",
+          "window_end": "2023-01-13",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-01-13",
+          "observed_days": 141,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 120,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 38.7618,
+            "rmse": 49.1419,
+            "wape_pct": 11.7781,
+            "bias": -28.3588
+          },
+          "baseline": {
+            "mae": 38.7685,
+            "rmse": 49.1494,
+            "wape_pct": 11.7802,
+            "bias": -28.3727
+          },
+          "historical_mean": {
+            "mae": 39.8475,
+            "rmse": 50.8012,
+            "wape_pct": 12.108,
+            "bias": -28.4688
+          },
+          "weekday_mean": {
+            "mae": 38.7685,
+            "rmse": 49.1494,
+            "wape_pct": 11.7802,
+            "bias": -28.3727
+          },
+          "last_weekday": {
+            "mae": 51.2,
+            "rmse": 62.9929,
+            "wape_pct": 15.5576,
+            "bias": 38.9
+          },
+          "recent_weekday": {
+            "mae": 50.375,
+            "rmse": 61.537,
+            "wape_pct": 15.3069,
+            "bias": -43.1
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-01-16",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 283.8339,
+            "baseline_requests": 283.8214,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 283.8214,
+              "last_weekday": 334.0,
+              "recent_weekday": 268.0
+            },
+            "actual_requests": 318
+          },
+          {
+            "date": "2023-01-17",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 305.0839,
+            "baseline_requests": 305.0714,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 305.0714,
+              "last_weekday": 338.0,
+              "recent_weekday": 272.25
+            },
+            "actual_requests": 387
+          },
+          {
+            "date": "2023-01-18",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 318.4411,
+            "baseline_requests": 318.4286,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 318.4286,
+              "last_weekday": 399.0,
+              "recent_weekday": 314.75
+            },
+            "actual_requests": 392
+          },
+          {
+            "date": "2023-01-19",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 309.1553,
+            "baseline_requests": 309.1429,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 309.1429,
+              "last_weekday": 399.0,
+              "recent_weekday": 306.25
+            },
+            "actual_requests": 399
+          },
+          {
+            "date": "2023-01-20",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 287.1853,
+            "baseline_requests": 287.1724,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 287.1724,
+              "last_weekday": 370.0,
+              "recent_weekday": 268.75
+            },
+            "actual_requests": 380
+          },
+          {
+            "date": "2023-01-23",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 283.8348,
+            "baseline_requests": 283.8214,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 283.8214,
+              "last_weekday": 334.0,
+              "recent_weekday": 268.0
+            },
+            "actual_requests": 349
+          },
+          {
+            "date": "2023-01-24",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 305.0848,
+            "baseline_requests": 305.0714,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 305.0714,
+              "last_weekday": 338.0,
+              "recent_weekday": 272.25
+            },
+            "actual_requests": 386
+          },
+          {
+            "date": "2023-01-25",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 318.4419,
+            "baseline_requests": 318.4286,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 318.4286,
+              "last_weekday": 399.0,
+              "recent_weekday": 314.75
+            },
+            "actual_requests": 351
+          },
+          {
+            "date": "2023-01-26",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 309.1562,
+            "baseline_requests": 309.1429,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 309.1429,
+              "last_weekday": 399.0,
+              "recent_weekday": 306.25
+            },
+            "actual_requests": 289
+          },
+          {
+            "date": "2023-01-27",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 287.1862,
+            "baseline_requests": 287.1724,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 287.1724,
+              "last_weekday": 370.0,
+              "recent_weekday": 268.75
+            },
+            "actual_requests": 305
+          },
+          {
+            "date": "2023-01-30",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 283.8356,
+            "baseline_requests": 283.8214,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 283.8214,
+              "last_weekday": 334.0,
+              "recent_weekday": 268.0
+            },
+            "actual_requests": 285
+          },
+          {
+            "date": "2023-01-31",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 305.0856,
+            "baseline_requests": 305.0714,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 305.0714,
+              "last_weekday": 338.0,
+              "recent_weekday": 272.25
+            },
+            "actual_requests": 300
+          },
+          {
+            "date": "2023-02-01",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 318.4428,
+            "baseline_requests": 318.4286,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 318.4286,
+              "last_weekday": 399.0,
+              "recent_weekday": 314.75
+            },
+            "actual_requests": 329
+          },
+          {
+            "date": "2023-02-02",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 309.1571,
+            "baseline_requests": 309.1429,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 309.1429,
+              "last_weekday": 399.0,
+              "recent_weekday": 306.25
+            },
+            "actual_requests": 308
+          },
+          {
+            "date": "2023-02-03",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 287.1871,
+            "baseline_requests": 287.1724,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 287.1724,
+              "last_weekday": 370.0,
+              "recent_weekday": 268.75
+            },
+            "actual_requests": 252
+          },
+          {
+            "date": "2023-02-06",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 283.8365,
+            "baseline_requests": 283.8214,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 283.8214,
+              "last_weekday": 334.0,
+              "recent_weekday": 268.0
+            },
+            "actual_requests": 288
+          },
+          {
+            "date": "2023-02-07",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 305.0865,
+            "baseline_requests": 305.0714,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 305.0714,
+              "last_weekday": 338.0,
+              "recent_weekday": 272.25
+            },
+            "actual_requests": 339
+          },
+          {
+            "date": "2023-02-08",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 318.4436,
+            "baseline_requests": 318.4286,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 318.4286,
+              "last_weekday": 399.0,
+              "recent_weekday": 314.75
+            },
+            "actual_requests": 276
+          },
+          {
+            "date": "2023-02-09",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 309.1579,
+            "baseline_requests": 309.1429,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 309.1429,
+              "last_weekday": 399.0,
+              "recent_weekday": 306.25
+            },
+            "actual_requests": 338
+          },
+          {
+            "date": "2023-02-10",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 287.1879,
+            "baseline_requests": 287.1724,
+            "baselines": {
+              "historical_mean": 300.6312,
+              "weekday_mean": 287.1724,
+              "last_weekday": 370.0,
+              "recent_weekday": 268.75
+            },
+            "actual_requests": 311
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend"
+        ]
+      },
+      {
+        "status": "ready",
+        "start_date": "2023-02-11",
+        "end_date": "2023-03-10",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-02-11",
+          "window_end": "2023-02-10",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-02-10",
+          "observed_days": 161,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 100,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 44.3511,
+            "rmse": 51.9094,
+            "wape_pct": 12.7336,
+            "bias": -40.7723
+          },
+          "baseline": {
+            "mae": 46.9818,
+            "rmse": 54.4775,
+            "wape_pct": 13.4889,
+            "bias": -44.0449
+          },
+          "historical_mean": {
+            "mae": 47.6658,
+            "rmse": 57.0523,
+            "wape_pct": 13.6853,
+            "bias": -44.1323
+          },
+          "weekday_mean": {
+            "mae": 46.9818,
+            "rmse": 54.4775,
+            "wape_pct": 13.4889,
+            "bias": -44.0449
+          },
+          "last_weekday": {
+            "mae": 47.2,
+            "rmse": 57.7486,
+            "wape_pct": 13.5515,
+            "bias": -37.9
+          },
+          "recent_weekday": {
+            "mae": 29.65,
+            "rmse": 37.1012,
+            "wape_pct": 8.5128,
+            "bias": -19.2
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-02-13",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 290.077,
+            "baseline_requests": 287.0938,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 287.0938,
+              "last_weekday": 288.0,
+              "recent_weekday": 310.0
+            },
+            "actual_requests": 336
+          },
+          {
+            "date": "2023-02-14",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 314.0458,
+            "baseline_requests": 311.0625,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 311.0625,
+              "last_weekday": 339.0,
+              "recent_weekday": 353.0
+            },
+            "actual_requests": 377
+          },
+          {
+            "date": "2023-02-15",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 323.7333,
+            "baseline_requests": 320.75,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 320.75,
+              "last_weekday": 276.0,
+              "recent_weekday": 337.0
+            },
+            "actual_requests": 357
+          },
+          {
+            "date": "2023-02-16",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 315.1708,
+            "baseline_requests": 312.1875,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 312.1875,
+              "last_weekday": 338.0,
+              "recent_weekday": 333.5
+            },
+            "actual_requests": 422
+          },
+          {
+            "date": "2023-02-17",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 293.2555,
+            "baseline_requests": 290.1818,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 290.1818,
+              "last_weekday": 311.0,
+              "recent_weekday": 312.0
+            },
+            "actual_requests": 306
+          },
+          {
+            "date": "2023-02-20",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 290.2578,
+            "baseline_requests": 287.0938,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 287.0938,
+              "last_weekday": 288.0,
+              "recent_weekday": 310.0
+            },
+            "actual_requests": 388
+          },
+          {
+            "date": "2023-02-21",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 314.2266,
+            "baseline_requests": 311.0625,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 311.0625,
+              "last_weekday": 339.0,
+              "recent_weekday": 353.0
+            },
+            "actual_requests": 401
+          },
+          {
+            "date": "2023-02-22",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 323.9141,
+            "baseline_requests": 320.75,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 320.75,
+              "last_weekday": 276.0,
+              "recent_weekday": 337.0
+            },
+            "actual_requests": 376
+          },
+          {
+            "date": "2023-02-23",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 315.3516,
+            "baseline_requests": 312.1875,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 312.1875,
+              "last_weekday": 338.0,
+              "recent_weekday": 333.5
+            },
+            "actual_requests": 296
+          },
+          {
+            "date": "2023-02-24",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 293.4363,
+            "baseline_requests": 290.1818,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 290.1818,
+              "last_weekday": 311.0,
+              "recent_weekday": 312.0
+            },
+            "actual_requests": 277
+          },
+          {
+            "date": "2023-02-27",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 290.4386,
+            "baseline_requests": 287.0938,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 287.0938,
+              "last_weekday": 288.0,
+              "recent_weekday": 310.0
+            },
+            "actual_requests": 333
+          },
+          {
+            "date": "2023-02-28",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 314.4074,
+            "baseline_requests": 311.0625,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 311.0625,
+              "last_weekday": 339.0,
+              "recent_weekday": 353.0
+            },
+            "actual_requests": 365
+          },
+          {
+            "date": "2023-03-01",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 324.0949,
+            "baseline_requests": 320.75,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 320.75,
+              "last_weekday": 276.0,
+              "recent_weekday": 337.0
+            },
+            "actual_requests": 390
+          },
+          {
+            "date": "2023-03-02",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 315.5324,
+            "baseline_requests": 312.1875,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 312.1875,
+              "last_weekday": 338.0,
+              "recent_weekday": 333.5
+            },
+            "actual_requests": 355
+          },
+          {
+            "date": "2023-03-03",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 293.6171,
+            "baseline_requests": 290.1818,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 290.1818,
+              "last_weekday": 311.0,
+              "recent_weekday": 312.0
+            },
+            "actual_requests": 328
+          },
+          {
+            "date": "2023-03-06",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 290.6194,
+            "baseline_requests": 287.0938,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 287.0938,
+              "last_weekday": 288.0,
+              "recent_weekday": 310.0
+            },
+            "actual_requests": 310
+          },
+          {
+            "date": "2023-03-07",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 314.5882,
+            "baseline_requests": 311.0625,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 311.0625,
+              "last_weekday": 339.0,
+              "recent_weekday": 353.0
+            },
+            "actual_requests": 327
+          },
+          {
+            "date": "2023-03-08",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 324.2757,
+            "baseline_requests": 320.75,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 320.75,
+              "last_weekday": 276.0,
+              "recent_weekday": 337.0
+            },
+            "actual_requests": 348
+          },
+          {
+            "date": "2023-03-09",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 315.7132,
+            "baseline_requests": 312.1875,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 312.1875,
+              "last_weekday": 338.0,
+              "recent_weekday": 333.5
+            },
+            "actual_requests": 342
+          },
+          {
+            "date": "2023-03-10",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 293.7979,
+            "baseline_requests": 290.1818,
+            "baselines": {
+              "historical_mean": 304.1677,
+              "weekday_mean": 290.1818,
+              "last_weekday": 311.0,
+              "recent_weekday": 312.0
+            },
+            "actual_requests": 332
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend"
+        ]
+      },
+      {
+        "status": "ready",
+        "start_date": "2023-03-11",
+        "end_date": "2023-04-07",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-03-11",
+          "window_end": "2023-03-10",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-03-10",
+          "observed_days": 181,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 80,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 30.6642,
+            "rmse": 36.4136,
+            "wape_pct": 9.3803,
+            "bias": -8.6169
+          },
+          "baseline": {
+            "mae": 31.0194,
+            "rmse": 39.9093,
+            "wape_pct": 9.489,
+            "bias": -17.7634
+          },
+          "historical_mean": {
+            "mae": 35.3867,
+            "rmse": 42.3924,
+            "wape_pct": 10.8249,
+            "bias": -17.8558
+          },
+          "weekday_mean": {
+            "mae": 31.0194,
+            "rmse": 39.9093,
+            "wape_pct": 9.489,
+            "bias": -17.7634
+          },
+          "last_weekday": {
+            "mae": 32.4,
+            "rmse": 37.45,
+            "wape_pct": 9.9113,
+            "bias": 4.9
+          },
+          "recent_weekday": {
+            "mae": 34.325,
+            "rmse": 43.2591,
+            "wape_pct": 10.5002,
+            "bias": 21.4
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-03-13",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 301.5851,
+            "baseline_requests": 293.1667,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 293.1667,
+              "last_weekday": 310.0,
+              "recent_weekday": 341.75
+            },
+            "actual_requests": 270
+          },
+          {
+            "date": "2023-03-14",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 325.7517,
+            "baseline_requests": 317.3333,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 317.3333,
+              "last_weekday": 327.0,
+              "recent_weekday": 367.5
+            },
+            "actual_requests": 314
+          },
+          {
+            "date": "2023-03-15",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 334.3906,
+            "baseline_requests": 325.9722,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 325.9722,
+              "last_weekday": 348.0,
+              "recent_weekday": 367.75
+            },
+            "actual_requests": 281
+          },
+          {
+            "date": "2023-03-16",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 325.2239,
+            "baseline_requests": 316.8056,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 316.8056,
+              "last_weekday": 342.0,
+              "recent_weekday": 353.75
+            },
+            "actual_requests": 286
+          },
+          {
+            "date": "2023-03-17",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 301.0513,
+            "baseline_requests": 292.4054,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 292.4054,
+              "last_weekday": 332.0,
+              "recent_weekday": 310.75
+            },
+            "actual_requests": 281
+          },
+          {
+            "date": "2023-03-20",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.0401,
+            "baseline_requests": 293.1667,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 293.1667,
+              "last_weekday": 310.0,
+              "recent_weekday": 341.75
+            },
+            "actual_requests": 288
+          },
+          {
+            "date": "2023-03-21",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 326.2068,
+            "baseline_requests": 317.3333,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 317.3333,
+              "last_weekday": 327.0,
+              "recent_weekday": 367.5
+            },
+            "actual_requests": 352
+          },
+          {
+            "date": "2023-03-22",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 334.8457,
+            "baseline_requests": 325.9722,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 325.9722,
+              "last_weekday": 348.0,
+              "recent_weekday": 367.75
+            },
+            "actual_requests": 317
+          },
+          {
+            "date": "2023-03-23",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 325.679,
+            "baseline_requests": 316.8056,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 316.8056,
+              "last_weekday": 342.0,
+              "recent_weekday": 353.75
+            },
+            "actual_requests": 359
+          },
+          {
+            "date": "2023-03-24",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 301.5064,
+            "baseline_requests": 292.4054,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 292.4054,
+              "last_weekday": 332.0,
+              "recent_weekday": 310.75
+            },
+            "actual_requests": 289
+          },
+          {
+            "date": "2023-03-27",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.4952,
+            "baseline_requests": 293.1667,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 293.1667,
+              "last_weekday": 310.0,
+              "recent_weekday": 341.75
+            },
+            "actual_requests": 328
+          },
+          {
+            "date": "2023-03-28",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 326.6618,
+            "baseline_requests": 317.3333,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 317.3333,
+              "last_weekday": 327.0,
+              "recent_weekday": 367.5
+            },
+            "actual_requests": 316
+          },
+          {
+            "date": "2023-03-29",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 335.3007,
+            "baseline_requests": 325.9722,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 325.9722,
+              "last_weekday": 348.0,
+              "recent_weekday": 367.75
+            },
+            "actual_requests": 364
+          },
+          {
+            "date": "2023-03-30",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 326.134,
+            "baseline_requests": 316.8056,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 316.8056,
+              "last_weekday": 342.0,
+              "recent_weekday": 353.75
+            },
+            "actual_requests": 357
+          },
+          {
+            "date": "2023-03-31",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 301.9614,
+            "baseline_requests": 292.4054,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 292.4054,
+              "last_weekday": 332.0,
+              "recent_weekday": 310.75
+            },
+            "actual_requests": 361
+          },
+          {
+            "date": "2023-04-03",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.9502,
+            "baseline_requests": 293.1667,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 293.1667,
+              "last_weekday": 310.0,
+              "recent_weekday": 341.75
+            },
+            "actual_requests": 347
+          },
+          {
+            "date": "2023-04-04",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 327.1169,
+            "baseline_requests": 317.3333,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 317.3333,
+              "last_weekday": 327.0,
+              "recent_weekday": 367.5
+            },
+            "actual_requests": 362
+          },
+          {
+            "date": "2023-04-05",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 335.7558,
+            "baseline_requests": 325.9722,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 325.9722,
+              "last_weekday": 348.0,
+              "recent_weekday": 367.75
+            },
+            "actual_requests": 354
+          },
+          {
+            "date": "2023-04-06",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 326.5891,
+            "baseline_requests": 316.8056,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 316.8056,
+              "last_weekday": 342.0,
+              "recent_weekday": 353.75
+            },
+            "actual_requests": 419
+          },
+          {
+            "date": "2023-04-07",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 302.4165,
+            "baseline_requests": 292.4054,
+            "baselines": {
+              "historical_mean": 309.0442,
+              "weekday_mean": 292.4054,
+              "last_weekday": 332.0,
+              "recent_weekday": 310.75
+            },
+            "actual_requests": 293
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend"
+        ]
+      },
+      {
+        "status": "ready",
+        "start_date": "2023-04-08",
+        "end_date": "2023-05-05",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-04-08",
+          "window_end": "2023-04-07",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-04-07",
+          "observed_days": 201,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 60,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 21.7664,
+            "rmse": 27.4815,
+            "wape_pct": 6.9176,
+            "bias": 11.437
+          },
+          "baseline": {
+            "mae": 22.5193,
+            "rmse": 25.2753,
+            "wape_pct": 7.1569,
+            "bias": -3.7437
+          },
+          "historical_mean": {
+            "mae": 23.15,
+            "rmse": 28.023,
+            "wape_pct": 7.3574,
+            "bias": -3.8291
+          },
+          "weekday_mean": {
+            "mae": 22.5193,
+            "rmse": 25.2753,
+            "wape_pct": 7.1569,
+            "bias": -3.7437
+          },
+          "last_weekday": {
+            "mae": 46.65,
+            "rmse": 56.7235,
+            "wape_pct": 14.826,
+            "bias": 40.35
+          },
+          "recent_weekday": {
+            "mae": 21.0,
+            "rmse": 27.4003,
+            "wape_pct": 6.6741,
+            "bias": 12.25
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-04-10",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 309.8467,
+            "baseline_requests": 294.675,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 294.675,
+              "last_weekday": 347.0,
+              "recent_weekday": 308.25
+            },
+            "actual_requests": 278
+          },
+          {
+            "date": "2023-04-11",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 334.322,
+            "baseline_requests": 319.2,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 319.2,
+              "last_weekday": 362.0,
+              "recent_weekday": 336.0
+            },
+            "actual_requests": 303
+          },
+          {
+            "date": "2023-04-12",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 341.3449,
+            "baseline_requests": 326.275,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 326.275,
+              "last_weekday": 354.0,
+              "recent_weekday": 329.0
+            },
+            "actual_requests": 291
+          },
+          {
+            "date": "2023-04-13",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 335.6656,
+            "baseline_requests": 320.65,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 320.65,
+              "last_weekday": 419.0,
+              "recent_weekday": 355.25
+            },
+            "actual_requests": 371
+          },
+          {
+            "date": "2023-04-14",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 308.8486,
+            "baseline_requests": 293.7317,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 293.7317,
+              "last_weekday": 293.0,
+              "recent_weekday": 306.0
+            },
+            "actual_requests": 273
+          },
+          {
+            "date": "2023-04-17",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 309.989,
+            "baseline_requests": 294.675,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 294.675,
+              "last_weekday": 347.0,
+              "recent_weekday": 308.25
+            },
+            "actual_requests": 270
+          },
+          {
+            "date": "2023-04-18",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 334.4506,
+            "baseline_requests": 319.2,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 319.2,
+              "last_weekday": 362.0,
+              "recent_weekday": 336.0
+            },
+            "actual_requests": 339
+          },
+          {
+            "date": "2023-04-19",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 341.46,
+            "baseline_requests": 326.275,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 326.275,
+              "last_weekday": 354.0,
+              "recent_weekday": 329.0
+            },
+            "actual_requests": 308
+          },
+          {
+            "date": "2023-04-20",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 335.7672,
+            "baseline_requests": 320.65,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 320.65,
+              "last_weekday": 419.0,
+              "recent_weekday": 355.25
+            },
+            "actual_requests": 328
+          },
+          {
+            "date": "2023-04-21",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 308.9369,
+            "baseline_requests": 293.7317,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 293.7317,
+              "last_weekday": 293.0,
+              "recent_weekday": 306.0
+            },
+            "actual_requests": 304
+          },
+          {
+            "date": "2023-04-24",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 310.0375,
+            "baseline_requests": 294.675,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 294.675,
+              "last_weekday": 347.0,
+              "recent_weekday": 308.25
+            },
+            "actual_requests": 315
+          },
+          {
+            "date": "2023-04-25",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 334.4862,
+            "baseline_requests": 319.2,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 319.2,
+              "last_weekday": 362.0,
+              "recent_weekday": 336.0
+            },
+            "actual_requests": 347
+          },
+          {
+            "date": "2023-04-26",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 341.4826,
+            "baseline_requests": 326.275,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 326.275,
+              "last_weekday": 354.0,
+              "recent_weekday": 329.0
+            },
+            "actual_requests": 313
+          },
+          {
+            "date": "2023-04-27",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 335.7769,
+            "baseline_requests": 320.65,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 320.65,
+              "last_weekday": 419.0,
+              "recent_weekday": 355.25
+            },
+            "actual_requests": 278
+          },
+          {
+            "date": "2023-04-28",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 308.9339,
+            "baseline_requests": 293.7317,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 293.7317,
+              "last_weekday": 293.0,
+              "recent_weekday": 306.0
+            },
+            "actual_requests": 333
+          },
+          {
+            "date": "2023-05-01",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 309.9969,
+            "baseline_requests": 294.675,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 294.675,
+              "last_weekday": 347.0,
+              "recent_weekday": 308.25
+            },
+            "actual_requests": 305
+          },
+          {
+            "date": "2023-05-02",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 334.4332,
+            "baseline_requests": 319.2,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 319.2,
+              "last_weekday": 362.0,
+              "recent_weekday": 336.0
+            },
+            "actual_requests": 349
+          },
+          {
+            "date": "2023-05-03",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 341.4175,
+            "baseline_requests": 326.275,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 326.275,
+              "last_weekday": 354.0,
+              "recent_weekday": 329.0
+            },
+            "actual_requests": 340
+          },
+          {
+            "date": "2023-05-04",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 335.6997,
+            "baseline_requests": 320.65,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 320.65,
+              "last_weekday": 419.0,
+              "recent_weekday": 355.25
+            },
+            "actual_requests": 343
+          },
+          {
+            "date": "2023-05-05",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 308.8447,
+            "baseline_requests": 293.7317,
+            "baselines": {
+              "historical_mean": 310.8209,
+              "weekday_mean": 293.7317,
+              "last_weekday": 293.0,
+              "recent_weekday": 306.0
+            },
+            "actual_requests": 305
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend",
+          "annual_seasonality"
+        ]
+      },
+      {
+        "status": "ready",
+        "start_date": "2023-05-06",
+        "end_date": "2023-06-02",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-05-06",
+          "window_end": "2023-05-05",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-05-05",
+          "observed_days": 221,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 40,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 28.1476,
+            "rmse": 34.0154,
+            "wape_pct": 8.705,
+            "bias": -2.5645
+          },
+          "baseline": {
+            "mae": 30.2741,
+            "rmse": 35.9079,
+            "wape_pct": 9.3627,
+            "bias": -12.1074
+          },
+          "historical_mean": {
+            "mae": 32.7165,
+            "rmse": 40.1951,
+            "wape_pct": 10.118,
+            "bias": -12.1826
+          },
+          "weekday_mean": {
+            "mae": 30.2741,
+            "rmse": 35.9079,
+            "wape_pct": 9.3627,
+            "bias": -12.1074
+          },
+          "last_weekday": {
+            "mae": 28.05,
+            "rmse": 34.6403,
+            "wape_pct": 8.6748,
+            "bias": 5.05
+          },
+          "recent_weekday": {
+            "mae": 32.275,
+            "rmse": 36.8404,
+            "wape_pct": 9.9814,
+            "bias": -8.7
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-05-08",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 304.6411,
+            "baseline_requests": 294.4318,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.4318,
+              "last_weekday": 305.0,
+              "recent_weekday": 292.0
+            },
+            "actual_requests": 262
+          },
+          {
+            "date": "2023-05-09",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 330.6998,
+            "baseline_requests": 320.5909,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 320.5909,
+              "last_weekday": 349.0,
+              "recent_weekday": 334.5
+            },
+            "actual_requests": 307
+          },
+          {
+            "date": "2023-05-10",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 335.0756,
+            "baseline_requests": 325.0682,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 325.0682,
+              "last_weekday": 340.0,
+              "recent_weekday": 313.0
+            },
+            "actual_requests": 344
+          },
+          {
+            "date": "2023-05-11",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 331.405,
+            "baseline_requests": 321.5,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 321.5,
+              "last_weekday": 343.0,
+              "recent_weekday": 330.0
+            },
+            "actual_requests": 325
+          },
+          {
+            "date": "2023-05-12",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 304.613,
+            "baseline_requests": 294.6222,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.6222,
+              "last_weekday": 305.0,
+              "recent_weekday": 303.75
+            },
+            "actual_requests": 272
+          },
+          {
+            "date": "2023-05-15",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 304.3415,
+            "baseline_requests": 294.4318,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.4318,
+              "last_weekday": 305.0,
+              "recent_weekday": 292.0
+            },
+            "actual_requests": 306
+          },
+          {
+            "date": "2023-05-16",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 330.3941,
+            "baseline_requests": 320.5909,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 320.5909,
+              "last_weekday": 349.0,
+              "recent_weekday": 334.5
+            },
+            "actual_requests": 318
+          },
+          {
+            "date": "2023-05-17",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 334.7639,
+            "baseline_requests": 325.0682,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 325.0682,
+              "last_weekday": 340.0,
+              "recent_weekday": 313.0
+            },
+            "actual_requests": 341
+          },
+          {
+            "date": "2023-05-18",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 331.0876,
+            "baseline_requests": 321.5,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 321.5,
+              "last_weekday": 343.0,
+              "recent_weekday": 330.0
+            },
+            "actual_requests": 294
+          },
+          {
+            "date": "2023-05-19",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 304.29,
+            "baseline_requests": 294.6222,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.6222,
+              "last_weekday": 305.0,
+              "recent_weekday": 303.75
+            },
+            "actual_requests": 345
+          },
+          {
+            "date": "2023-05-22",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 304.0029,
+            "baseline_requests": 294.4318,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.4318,
+              "last_weekday": 305.0,
+              "recent_weekday": 292.0
+            },
+            "actual_requests": 351
+          },
+          {
+            "date": "2023-05-23",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 330.0505,
+            "baseline_requests": 320.5909,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 320.5909,
+              "last_weekday": 349.0,
+              "recent_weekday": 334.5
+            },
+            "actual_requests": 359
+          },
+          {
+            "date": "2023-05-24",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 334.4158,
+            "baseline_requests": 325.0682,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 325.0682,
+              "last_weekday": 340.0,
+              "recent_weekday": 313.0
+            },
+            "actual_requests": 390
+          },
+          {
+            "date": "2023-05-25",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 330.7349,
+            "baseline_requests": 321.5,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 321.5,
+              "last_weekday": 343.0,
+              "recent_weekday": 330.0
+            },
+            "actual_requests": 346
+          },
+          {
+            "date": "2023-05-26",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 303.9331,
+            "baseline_requests": 294.6222,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.6222,
+              "last_weekday": 305.0,
+              "recent_weekday": 303.75
+            },
+            "actual_requests": 310
+          },
+          {
+            "date": "2023-05-29",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 303.6343,
+            "baseline_requests": 294.4318,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.4318,
+              "last_weekday": 305.0,
+              "recent_weekday": 292.0
+            },
+            "actual_requests": 229
+          },
+          {
+            "date": "2023-05-30",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 329.6785,
+            "baseline_requests": 320.5909,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 320.5909,
+              "last_weekday": 349.0,
+              "recent_weekday": 334.5
+            },
+            "actual_requests": 378
+          },
+          {
+            "date": "2023-05-31",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 334.0404,
+            "baseline_requests": 325.0682,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 325.0682,
+              "last_weekday": 340.0,
+              "recent_weekday": 313.0
+            },
+            "actual_requests": 349
+          },
+          {
+            "date": "2023-06-01",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 330.3565,
+            "baseline_requests": 321.5,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 321.5,
+              "last_weekday": 343.0,
+              "recent_weekday": 330.0
+            },
+            "actual_requests": 304
+          },
+          {
+            "date": "2023-06-02",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 303.5518,
+            "baseline_requests": 294.6222,
+            "baselines": {
+              "historical_mean": 311.1674,
+              "weekday_mean": 294.6222,
+              "last_weekday": 305.0,
+              "recent_weekday": 303.75
+            },
+            "actual_requests": 337
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend",
+          "annual_seasonality"
+        ]
+      },
+      {
+        "status": "ready",
+        "start_date": "2023-06-03",
+        "end_date": "2023-06-30",
+        "observed_days": 20,
+        "training": {
+          "window_start": "2022-06-03",
+          "window_end": "2023-06-02",
+          "first_observed_date": "2022-07-01",
+          "last_observed_date": "2023-06-02",
+          "observed_days": 241,
+          "calendar_days": 365,
+          "active_calendar_days": 261,
+          "missing_active_days": 20,
+          "excluded_calendar_days": 104,
+          "history_days": 365
+        },
+        "metrics": {
+          "model": {
+            "mae": 21.4263,
+            "rmse": 25.7207,
+            "wape_pct": 6.6521,
+            "bias": -1.2052
+          },
+          "baseline": {
+            "mae": 22.5883,
+            "rmse": 27.558,
+            "wape_pct": 7.0128,
+            "bias": -9.8557
+          },
+          "historical_mean": {
+            "mae": 22.9286,
+            "rmse": 28.3183,
+            "wape_pct": 7.1185,
+            "bias": -9.9216
+          },
+          "weekday_mean": {
+            "mae": 22.5883,
+            "rmse": 27.558,
+            "wape_pct": 7.0128,
+            "bias": -9.8557
+          },
+          "last_weekday": {
+            "mae": 36.4,
+            "rmse": 44.4601,
+            "wape_pct": 11.3008,
+            "bias": -2.7
+          },
+          "recent_weekday": {
+            "mae": 24.425,
+            "rmse": 29.5023,
+            "wape_pct": 7.583,
+            "bias": 1.25
+          }
+        },
+        "predictions": [
+          {
+            "date": "2023-06-05",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 303.0716,
+            "baseline_requests": 293.8125,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 293.8125,
+              "last_weekday": 229.0,
+              "recent_weekday": 287.0
+            },
+            "actual_requests": 307
+          },
+          {
+            "date": "2023-06-06",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 331.4121,
+            "baseline_requests": 322.25,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 322.25,
+              "last_weekday": 378.0,
+              "recent_weekday": 340.5
+            },
+            "actual_requests": 344
+          },
+          {
+            "date": "2023-06-07",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 336.7107,
+            "baseline_requests": 327.6458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 327.6458,
+              "last_weekday": 349.0,
+              "recent_weekday": 356.0
+            },
+            "actual_requests": 338
+          },
+          {
+            "date": "2023-06-08",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 330.1131,
+            "baseline_requests": 321.1458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 321.1458,
+              "last_weekday": 304.0,
+              "recent_weekday": 317.25
+            },
+            "actual_requests": 332
+          },
+          {
+            "date": "2023-06-09",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 305.4288,
+            "baseline_requests": 296.3673,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 296.3673,
+              "last_weekday": 337.0,
+              "recent_weekday": 316.0
+            },
+            "actual_requests": 347
+          },
+          {
+            "date": "2023-06-12",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.7742,
+            "baseline_requests": 293.8125,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 293.8125,
+              "last_weekday": 229.0,
+              "recent_weekday": 287.0
+            },
+            "actual_requests": 334
+          },
+          {
+            "date": "2023-06-13",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 331.1131,
+            "baseline_requests": 322.25,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 322.25,
+              "last_weekday": 378.0,
+              "recent_weekday": 340.5
+            },
+            "actual_requests": 318
+          },
+          {
+            "date": "2023-06-14",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 336.4103,
+            "baseline_requests": 327.6458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 327.6458,
+              "last_weekday": 349.0,
+              "recent_weekday": 356.0
+            },
+            "actual_requests": 315
+          },
+          {
+            "date": "2023-06-15",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 329.8115,
+            "baseline_requests": 321.1458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 321.1458,
+              "last_weekday": 304.0,
+              "recent_weekday": 317.25
+            },
+            "actual_requests": 323
+          },
+          {
+            "date": "2023-06-16",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 305.1262,
+            "baseline_requests": 296.3673,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 296.3673,
+              "last_weekday": 337.0,
+              "recent_weekday": 316.0
+            },
+            "actual_requests": 317
+          },
+          {
+            "date": "2023-06-19",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.4696,
+            "baseline_requests": 293.8125,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 293.8125,
+              "last_weekday": 229.0,
+              "recent_weekday": 287.0
+            },
+            "actual_requests": 253
+          },
+          {
+            "date": "2023-06-20",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 330.8083,
+            "baseline_requests": 322.25,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 322.25,
+              "last_weekday": 378.0,
+              "recent_weekday": 340.5
+            },
+            "actual_requests": 358
+          },
+          {
+            "date": "2023-06-21",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 336.1054,
+            "baseline_requests": 327.6458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 327.6458,
+              "last_weekday": 349.0,
+              "recent_weekday": 356.0
+            },
+            "actual_requests": 305
+          },
+          {
+            "date": "2023-06-22",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 329.5068,
+            "baseline_requests": 321.1458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 321.1458,
+              "last_weekday": 304.0,
+              "recent_weekday": 317.25
+            },
+            "actual_requests": 314
+          },
+          {
+            "date": "2023-06-23",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 304.8218,
+            "baseline_requests": 296.3673,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 296.3673,
+              "last_weekday": 337.0,
+              "recent_weekday": 316.0
+            },
+            "actual_requests": 291
+          },
+          {
+            "date": "2023-06-26",
+            "weekday": 0,
+            "weekday_name": "Monday",
+            "active": true,
+            "predicted_requests": 302.1673,
+            "baseline_requests": 293.8125,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 293.8125,
+              "last_weekday": 229.0,
+              "recent_weekday": 287.0
+            },
+            "actual_requests": 293
+          },
+          {
+            "date": "2023-06-27",
+            "weekday": 1,
+            "weekday_name": "Tuesday",
+            "active": true,
+            "predicted_requests": 330.507,
+            "baseline_requests": 322.25,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 322.25,
+              "last_weekday": 378.0,
+              "recent_weekday": 340.5
+            },
+            "actual_requests": 365
+          },
+          {
+            "date": "2023-06-28",
+            "weekday": 2,
+            "weekday_name": "Wednesday",
+            "active": true,
+            "predicted_requests": 335.8054,
+            "baseline_requests": 327.6458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 327.6458,
+              "last_weekday": 349.0,
+              "recent_weekday": 356.0
+            },
+            "actual_requests": 294
+          },
+          {
+            "date": "2023-06-29",
+            "weekday": 3,
+            "weekday_name": "Thursday",
+            "active": true,
+            "predicted_requests": 329.2082,
+            "baseline_requests": 321.1458,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 321.1458,
+              "last_weekday": 304.0,
+              "recent_weekday": 317.25
+            },
+            "actual_requests": 352
+          },
+          {
+            "date": "2023-06-30",
+            "weekday": 4,
+            "weekday_name": "Friday",
+            "active": true,
+            "predicted_requests": 304.5248,
+            "baseline_requests": 296.3673,
+            "baselines": {
+              "historical_mean": 312.1784,
+              "weekday_mean": 296.3673,
+              "last_weekday": 337.0,
+              "recent_weekday": 316.0
+            },
+            "actual_requests": 342
+          }
+        ],
+        "model_features": [
+          "weekday",
+          "linear_trend",
+          "annual_seasonality"
+        ]
+      }
+    ],
+    "skipped_folds": [],
+    "fold_count": 6,
+    "observed_days": 120,
+    "metrics": {
+      "model": {
+        "mae": 30.8529,
+        "rmse": 38.7498,
+        "wape_pct": 9.4236,
+        "bias": -11.6801
+      },
+      "historical_mean": {
+        "mae": 33.6159,
+        "rmse": 42.4965,
+        "wape_pct": 10.2675,
+        "bias": -19.3984
+      },
+      "weekday_mean": {
+        "mae": 32.0252,
+        "rmse": 40.1328,
+        "wape_pct": 9.7817,
+        "bias": -19.3146
+      },
+      "last_weekday": {
+        "mae": 40.3167,
+        "rmse": 50.1659,
+        "wape_pct": 12.3142,
+        "bias": 8.1
+      },
+      "recent_weekday": {
+        "mae": 32.0083,
+        "rmse": 40.8514,
+        "wape_pct": 9.7765,
+        "bias": -6.0167
+      }
+    },
+    "ranking": [
+      {
+        "id": "model",
+        "label": "Calendar ridge regression",
+        "mae": 30.8529,
+        "rmse": 38.7498,
+        "wape_pct": 9.4236,
+        "bias": -11.6801
+      },
+      {
+        "id": "recent_weekday",
+        "label": "Recent 4 weekday mean",
+        "mae": 32.0083,
+        "rmse": 40.8514,
+        "wape_pct": 9.7765,
+        "bias": -6.0167
+      },
+      {
+        "id": "weekday_mean",
+        "label": "Weekday mean",
+        "mae": 32.0252,
+        "rmse": 40.1328,
+        "wape_pct": 9.7817,
+        "bias": -19.3146
+      },
+      {
+        "id": "historical_mean",
+        "label": "Historical mean",
+        "mae": 33.6159,
+        "rmse": 42.4965,
+        "wape_pct": 10.2675,
+        "bias": -19.3984
+      },
+      {
+        "id": "last_weekday",
+        "label": "Last observed weekday",
+        "mae": 40.3167,
+        "rmse": 50.1659,
+        "wape_pct": 12.3142,
+        "bias": 8.1
+      }
+    ],
+    "comparisons": {
+      "historical_mean": {
+        "mae_improvement_pct": 8.2193,
+        "fold_wins": 6,
+        "fold_losses": 0,
+        "fold_ties": 0
+      },
+      "weekday_mean": {
+        "mae_improvement_pct": 3.6606,
+        "fold_wins": 6,
+        "fold_losses": 0,
+        "fold_ties": 0
+      },
+      "last_weekday": {
+        "mae_improvement_pct": 23.4736,
+        "fold_wins": 5,
+        "fold_losses": 1,
+        "fold_ties": 0
+      },
+      "recent_weekday": {
+        "mae_improvement_pct": 3.6097,
+        "fold_wins": 4,
+        "fold_losses": 2,
+        "fold_ties": 0
+      }
+    },
+    "start_date": "2023-01-14",
+    "end_date": "2023-06-30"
+  },
+  "warnings": [
+    "Forecasts describe recorded eligible requests, not total latent demand, unique travelers or passengers.",
+    "Missing dates are excluded; source-present zero eligible-request dates remain observed zeros.",
+    "Calendar effects assume historical patterns continue; holidays, weather and service changes are not modeled.",
+    "Annual seasonality is estimated from limited historical coverage; a single annual cycle does not establish repeatable year-over-year seasonality.",
+    "The source cannot provide a full requested history window plus an independent later holdout; validation uses only the available earlier observations. The final forecast is refit through its own cutoff.",
+    "Multiple-origin results are descriptive, not evidence of statistical significance; the same source year supplies varying amounts of earlier training history."
+  ]
+}

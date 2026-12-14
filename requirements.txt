@@ -1,4 +1,5 @@
-# Python >= 3.9 is required by the vanilla client's WebSocket options.
+# Python >= 3.10 (METS-R_HPC)
+-r demo/transit_dashboard/notebooks/requirements.txt
 -r METS-R_HPC/requirements.txt
 
 websockets>=14

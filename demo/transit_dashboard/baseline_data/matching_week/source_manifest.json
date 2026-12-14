@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "generator_version": "historical_matching_week_v1",
+  "source": {
+    "path": "D:\\OneDrive\\OneDrive - purdue.edu\\1_Project\\Co-E3T\\Transit_data\\Transit\\Transit\\Code-Data-Analyses\\ClasTran SMART Data\\ClasTran SMART Data\\Ecolane Data\\Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+    "filename": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+    "sheet": "SMART Trip Data",
+    "sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+    "rows": 121281,
+    "columns": 101,
+    "date_start": "2022-07-01",
+    "date_end": "2023-06-30"
+  },
+  "generator": {
+    "module": "demo.transit_dashboard.prepare_historical_matching_week",
+    "sha256": "e629ee0d99750ca710ac036202ac1de9e0162700586f7b336d41fb6eda06cca6"
+  },
+  "selection": {
+    "date_start": "2022-07-11",
+    "date_end": "2022-07-17",
+    "days": 7,
+    "status": "completed",
+    "passenger_capacity": 6,
+    "default_week_rationale": "July 11-17, 2022 lies inside the annual workbook and includes source records and completed trips on all seven calendar days, including the only positive-demand Saturday and Sunday in that annual source. It is a complete extract of those dates, not a claim of typical weekend operations or unrecorded-demand coverage."
+  },
+  "artifact": {
+    "filename": "historical_trips.json",
+    "sha256": "7d497b2f8cd2b70602d06c6ad527c13f6d623e6c536c8830ec506f613eb2e03c"
+  },
+  "counts": {
+    "workbook_rows": 121281,
+    "selected_source_rows": 2046,
+    "selected_completed_rows": 1376
+  },
+  "exclusions": {
+    "status_cancel": 602,
+    "status_no_show": 68
+  },
+  "daily": [
+    {
+      "date": "2022-07-11",
+      "source_rows": 363,
+      "status_counts": {
+        "completed": 252,
+        "cancel": 96,
+        "no_show": 15
+      },
+      "raw_status_counts": {
+        "comp": 252,
+        "cancel": 96,
+        "noshow": 15
+      },
+      "retained_requests": 252,
+      "retained_passengers": 258,
+      "exclusions": {
+        "status_cancel": 96,
+        "status_no_show": 15
+      },
+      "unique_completed_vehicle_ids": 21,
+      "unique_completed_run_ids": 21,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-12",
+      "source_rows": 384,
+      "status_counts": {
+        "completed": 265,
+        "cancel": 107,
+        "no_show": 12
+      },
+      "raw_status_counts": {
+        "comp": 265,
+        "cancel": 107,
+        "noshow": 12
+      },
+      "retained_requests": 265,
+      "retained_passengers": 269,
+      "exclusions": {
+        "status_cancel": 107,
+        "status_no_show": 12
+      },
+      "unique_completed_vehicle_ids": 21,
+      "unique_completed_run_ids": 21,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-13",
+      "source_rows": 412,
+      "status_counts": {
+        "completed": 291,
+        "cancel": 110,
+        "no_show": 11
+      },
+      "raw_status_counts": {
+        "comp": 291,
+        "cancel": 110,
+        "noshow": 11
+      },
+      "retained_requests": 291,
+      "retained_passengers": 297,
+      "exclusions": {
+        "status_cancel": 110,
+        "status_no_show": 11
+      },
+      "unique_completed_vehicle_ids": 21,
+      "unique_completed_run_ids": 21,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-14",
+      "source_rows": 411,
+      "status_counts": {
+        "completed": 235,
+        "cancel": 154,
+        "no_show": 22
+      },
+      "raw_status_counts": {
+        "comp": 235,
+        "cancel": 154,
+        "noshow": 22
+      },
+      "retained_requests": 235,
+      "retained_passengers": 237,
+      "exclusions": {
+        "status_cancel": 154,
+        "status_no_show": 22
+      },
+      "unique_completed_vehicle_ids": 20,
+      "unique_completed_run_ids": 20,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-15",
+      "source_rows": 393,
+      "status_counts": {
+        "completed": 252,
+        "cancel": 133,
+        "no_show": 8
+      },
+      "raw_status_counts": {
+        "comp": 252,
+        "cancel": 133,
+        "noshow": 8
+      },
+      "retained_requests": 252,
+      "retained_passengers": 257,
+      "exclusions": {
+        "status_cancel": 133,
+        "status_no_show": 8
+      },
+      "unique_completed_vehicle_ids": 20,
+      "unique_completed_run_ids": 20,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-16",
+      "source_rows": 35,
+      "status_counts": {
+        "cancel": 1,
+        "completed": 34
+      },
+      "raw_status_counts": {
+        "cancel": 1,
+        "comp": 34
+      },
+      "retained_requests": 34,
+      "retained_passengers": 34,
+      "exclusions": {
+        "status_cancel": 1
+      },
+      "unique_completed_vehicle_ids": 2,
+      "unique_completed_run_ids": 2,
+      "coverage": "records_present"
+    },
+    {
+      "date": "2022-07-17",
+      "source_rows": 48,
+      "status_counts": {
+        "cancel": 1,
+        "completed": 47
+      },
+      "raw_status_counts": {
+        "cancel": 1,
+        "comp": 47
+      },
+      "retained_requests": 47,
+      "retained_passengers": 47,
+      "exclusions": {
+        "status_cancel": 1
+      },
+      "unique_completed_vehicle_ids": 2,
+      "unique_completed_run_ids": 2,
+      "coverage": "records_present"
+    }
+  ],
+  "retained_requests": 1376,
+  "retained_passengers": 1399,
+  "pickup_time_basis_counts": {
+    "requested_pickup": 792,
+    "earliest_pickup": 584
+  },
+  "retained_field_availability": {
+    "requested_pickup_time": 792,
+    "earliest_pickup_time": 1376,
+    "promised_pickup_time": 1376,
+    "reported_pickup_arrival_time": 1376,
+    "reported_pickup_departure_time": 1376,
+    "reported_dropoff_arrival_time": 1376,
+    "source_reported_mileage": 1376,
+    "source_actual_trip_distance": 1376,
+    "source_direct_estimated_distance": 1376
+  },
+  "unique_completed_vehicle_ids": 21,
+  "unique_completed_run_ids": 21,
+  "source_date_start": "2022-07-01",
+  "source_date_end": "2023-06-30",
+  "definitions": {
+    "historical": "One row per retained completed source trip. No annual-model resampling, 15-minute bin expansion, demand multiplier, or synthetic 900-request experiment is used.",
+    "identity": "Stable local IDs use Excel row numbers; source_row is the original one-based worksheet row including its header. Original trip, customer, run and vehicle IDs are not exported.",
+    "time": "Exact source clocks, including available fractional seconds, are preserved. desired_pickup_at combines Trip Date with Requested Pick-up Time, otherwise Earliest Pick-up, otherwise Promised Pick-up Time. These are local service clocks without timezone; reported clock-only fields are not assigned invented dates.",
+    "coordinates": "Original unrounded longitude/latitude values; no zone aggregation, road snapping, route query or reachability exclusions have been applied.",
+    "distance": "Optional source_reported_mileage, source_actual_trip_distance and source_direct_estimated_distance preserve numeric values under their original source labels. They are not native shortest-path measurements and are not used as direct/connecting road-mileage inputs; the source does not supply an independently verified unit dictionary.",
+    "fleet": "Counts of distinct nonblank source Vehicle ID and Run ID among retained completed rows, computed separately; they do not establish simultaneous fleet availability."
+  },
+  "limitations": [
+    "Completed trips omit canceled, no-show and unrecorded unmet demand; all selected-day status counts and exclusions remain explicit.",
+    "All seven dates contain records; this does not establish complete real-world demand coverage or representative weekend demand.",
+    "Exact coordinates and source row references retain geographic/linkage information. The local artifact removes direct identity fields but is not a guarantee of geographic anonymity.",
+    "The observed trips are from July 2022. Later GTFS/GPS schedules and the current road network must be labeled as a modeled comparison supply, not simultaneous historical observations."
+  ],
+  "validation": {
+    "typed_source_reader": "openpyxl read_only=True, data_only=True",
+    "saved_roundtrip_equal": true,
+    "source_request_reconciliation": true,
+    "source_untouched": true
+  }
+}

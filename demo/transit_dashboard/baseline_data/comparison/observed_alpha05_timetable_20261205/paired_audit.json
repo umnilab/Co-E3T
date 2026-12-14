@@ -1,0 +1,1277 @@
+{
+  "schema_version": 1,
+  "kind": "transit_paired_native_audit",
+  "status": "passed",
+  "common_settings": {
+    "taxi_count": 20,
+    "max_wait_seconds": 1800.0,
+    "simulation_seed": 42,
+    "demand_seed": 42,
+    "dispatch_interval_seconds": 30.0,
+    "demand_multiplier": 1.0,
+    "duration_seconds": 604800.0,
+    "service_date": "2025-02-18",
+    "start_time": "00:00:00",
+    "step_size": 0.2,
+    "microtransit_capacity": 6,
+    "fleet_placement_policy": "annual_origin_weighted",
+    "dispatch_policy": "oldest_request_nearest_available",
+    "reservation_lookahead_seconds": 0,
+    "bus_supply_mode": "observed_replay",
+    "gps_gap_policy": "timetable",
+    "service_timezone": "America/Chicago"
+  },
+  "source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "e498f8580b6e92db4fc97a256430dec9249719e3542f36ccd149f0b0f14ebde8",
+    "orchestration": "d74c31cd91b6842bf643f215fa30cf7ab7c2ac86b097d4a56762665cad8b2b41",
+    "bus_supply": "509bac1a1d3db5b0fee2ab6e83df2f024e762d6a6a1f9b5418c45d31e4dcc2cb",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "connection_policy": {
+    "feeder_distance_ratio_limit": 0.5,
+    "feeder_distance_ratio_inferred": false,
+    "requires_microtransit_mileage_reduction": true
+  },
+  "original_demand_sha256": "c4b0e0c74ef25a54cf7a727aa46f2e0e015e63fa861dd3db72c13cb3e39e6a97",
+  "trials": {
+    "baseline": {
+      "original_requests": 900,
+      "original_passengers": 923,
+      "completed_original_requests": 887,
+      "served_original_passengers": 910,
+      "native_taxi_count": 20,
+      "native_bus_count": 110,
+      "source_runs": 4198,
+      "bus_source_kinds": {
+        "gps": 3531,
+        "timetable": 667
+      },
+      "native_taxi_pickups": 887,
+      "native_bus_pickups": 0,
+      "native_completed_bus_legs": 0,
+      "pending_or_abandoned_unpicked_legs": 13,
+      "planned_connections_checked": 0,
+      "planned_connection_rows": [],
+      "feeder_distance_ratio_limit": 0.5,
+      "feeder_distance_ratio_inferred": false,
+      "feeder_policy_enforced": false,
+      "minimum_planned_feeder_saving_m": null,
+      "maximum_planned_feeder_distance_ratio": null,
+      "minimum_feeder_budget_margin_m": null,
+      "maximum_planned_detour_ratio": null,
+      "injected_demand_sha256": "6350201dddaf8ec305bf95f71187e95ee7099a507ec28f83d06f94a456313855",
+      "native_supply_sha256": "7971ed0eb8e51b7272061b0c5524dbd831cee494a082a9a8d131490425cb0719",
+      "initial_native_tick": 0,
+      "native_vehicle_metrics": {
+        "total_vehicle_mileage_miles": 12170.377464217307,
+        "total_deadhead_mileage_miles": 7799.689489000524,
+        "total_vacant_time_seconds": 11686084.974136233,
+        "total_energy_kwh": 4149.052913156319
+      }
+    },
+    "intermodal": {
+      "original_requests": 900,
+      "original_passengers": 923,
+      "completed_original_requests": 891,
+      "served_original_passengers": 914,
+      "native_taxi_count": 20,
+      "native_bus_count": 110,
+      "source_runs": 4198,
+      "bus_source_kinds": {
+        "gps": 3531,
+        "timetable": 667
+      },
+      "native_taxi_pickups": 1012,
+      "native_bus_pickups": 84,
+      "native_completed_bus_legs": 84,
+      "pending_or_abandoned_unpicked_legs": 9,
+      "planned_connections_checked": 121,
+      "planned_connection_rows": [
+        {
+          "journey_id": 1,
+          "direct_m": 17703.755314435413,
+          "feeders_m": 8172.555453340343,
+          "saved_m": 9531.19986109507,
+          "detour_ratio": 1.244231514538084,
+          "feeder_distance_ratio": 0.4616283555769971,
+          "feeder_budget_margin_m": 679.3222038773638
+        },
+        {
+          "journey_id": 7,
+          "direct_m": 3422.632951863173,
+          "feeders_m": 1584.0238556933061,
+          "saved_m": 1838.6090961698667,
+          "detour_ratio": 1.4684341704844397,
+          "feeder_distance_ratio": 0.4628085681320323,
+          "feeder_budget_margin_m": 127.29262023828028
+        },
+        {
+          "journey_id": 10,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.2741263060503345,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 19,
+          "direct_m": 16972.857609424304,
+          "feeders_m": 4343.571094888681,
+          "saved_m": 12629.286514535623,
+          "detour_ratio": 1.2811876794339214,
+          "feeder_distance_ratio": 0.2559127752581204,
+          "feeder_budget_margin_m": 4142.857709823471
+        },
+        {
+          "journey_id": 21,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.2741263060503345,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 26,
+          "direct_m": 21632.16366287943,
+          "feeders_m": 9327.755675466575,
+          "saved_m": 12304.407987412855,
+          "detour_ratio": 1.4487042230174556,
+          "feeder_distance_ratio": 0.4311984608119856,
+          "feeder_budget_margin_m": 1488.32615597314
+        },
+        {
+          "journey_id": 38,
+          "direct_m": 21632.16366287943,
+          "feeders_m": 9327.755675466575,
+          "saved_m": 12304.407987412855,
+          "detour_ratio": 1.4487042230174556,
+          "feeder_distance_ratio": 0.4311984608119856,
+          "feeder_budget_margin_m": 1488.32615597314
+        },
+        {
+          "journey_id": 41,
+          "direct_m": 4892.123012088274,
+          "feeders_m": 2225.1246496479534,
+          "saved_m": 2666.9983624403203,
+          "detour_ratio": 1.3267883653037689,
+          "feeder_distance_ratio": 0.45483824592099265,
+          "feeder_budget_margin_m": 220.93685639618343
+        },
+        {
+          "journey_id": 54,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3185.5024546934983,
+          "saved_m": 3289.4750231879916,
+          "detour_ratio": 1.4734217505553482,
+          "feeder_distance_ratio": 0.4919712023053622,
+          "feeder_budget_margin_m": 51.98628424724666
+        },
+        {
+          "journey_id": 60,
+          "direct_m": 7073.960423536655,
+          "feeders_m": 1551.1588003320983,
+          "saved_m": 5522.801623204557,
+          "detour_ratio": 1.2128631049667085,
+          "feeder_distance_ratio": 0.2192772799761566,
+          "feeder_budget_margin_m": 1985.8214114362293
+        },
+        {
+          "journey_id": 73,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2529217077553678,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 74,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2529217077553678,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 75,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2529217077553678,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 87,
+          "direct_m": 14723.8297828861,
+          "feeders_m": 6906.895951312807,
+          "saved_m": 7816.933831573293,
+          "detour_ratio": 1.2078625697920178,
+          "feeder_distance_ratio": 0.4690964275708265,
+          "feeder_budget_margin_m": 455.0189401302432
+        },
+        {
+          "journey_id": 98,
+          "direct_m": 21028.35523544138,
+          "feeders_m": 4198.085334012298,
+          "saved_m": 16830.269901429085,
+          "detour_ratio": 1.2075313040196165,
+          "feeder_distance_ratio": 0.19963926265316304,
+          "feeder_budget_margin_m": 6316.092283708393
+        },
+        {
+          "journey_id": 101,
+          "direct_m": 6297.251323272213,
+          "feeders_m": 1493.1172201019194,
+          "saved_m": 4804.134103170294,
+          "detour_ratio": 1.3472130167108856,
+          "feeder_distance_ratio": 0.2371061822773269,
+          "feeder_budget_margin_m": 1655.508441534187
+        },
+        {
+          "journey_id": 109,
+          "direct_m": 3801.1249202614194,
+          "feeders_m": 1737.802873988172,
+          "saved_m": 2063.3220462732475,
+          "detour_ratio": 1.3545635289538565,
+          "feeder_distance_ratio": 0.45718120568072673,
+          "feeder_budget_margin_m": 162.75958614253773
+        },
+        {
+          "journey_id": 112,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.3513747850556694,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 125,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.227258989345753,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 130,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.227258989345753,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 134,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.227258989345753,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 154,
+          "direct_m": 14336.138868532706,
+          "feeders_m": 2891.857837014918,
+          "saved_m": 11444.281031517789,
+          "detour_ratio": 1.3695169348876501,
+          "feeder_distance_ratio": 0.2017180402292586,
+          "feeder_budget_margin_m": 4276.211597251435
+        },
+        {
+          "journey_id": 170,
+          "direct_m": 18933.797254259393,
+          "feeders_m": 8850.629134777846,
+          "saved_m": 10083.168119481546,
+          "detour_ratio": 1.4605189515453822,
+          "feeder_distance_ratio": 0.46745135251655806,
+          "feeder_budget_margin_m": 616.2694923518502
+        },
+        {
+          "journey_id": 176,
+          "direct_m": 18072.521783721357,
+          "feeders_m": 8433.155826463402,
+          "saved_m": 9639.365957257955,
+          "detour_ratio": 1.2585080992979087,
+          "feeder_distance_ratio": 0.46662861593889365,
+          "feeder_budget_margin_m": 603.1050653972761
+        },
+        {
+          "journey_id": 183,
+          "direct_m": 17703.755314435413,
+          "feeders_m": 8172.555453340343,
+          "saved_m": 9531.19986109507,
+          "detour_ratio": 1.2461925156569722,
+          "feeder_distance_ratio": 0.4616283555769971,
+          "feeder_budget_margin_m": 679.3222038773638
+        },
+        {
+          "journey_id": 202,
+          "direct_m": 4823.270712516293,
+          "feeders_m": 2156.2723500759726,
+          "saved_m": 2666.9983624403208,
+          "detour_ratio": 1.3240822239208048,
+          "feeder_distance_ratio": 0.4470560494314549,
+          "feeder_budget_margin_m": 255.3630061821741
+        },
+        {
+          "journey_id": 212,
+          "direct_m": 5326.014377286345,
+          "feeders_m": 1091.8762044985538,
+          "saved_m": 4234.138172787791,
+          "detour_ratio": 1.1294801251305657,
+          "feeder_distance_ratio": 0.20500812186220105,
+          "feeder_budget_margin_m": 1571.1309841446187
+        },
+        {
+          "journey_id": 214,
+          "direct_m": 15117.791599580105,
+          "feeders_m": 5158.346529601809,
+          "saved_m": 9959.445069978296,
+          "detour_ratio": 1.269038474273875,
+          "feeder_distance_ratio": 0.3412103213372171,
+          "feeder_budget_margin_m": 2400.549270188243
+        },
+        {
+          "journey_id": 216,
+          "direct_m": 15117.791599580105,
+          "feeders_m": 5158.346529601809,
+          "saved_m": 9959.445069978296,
+          "detour_ratio": 1.269038474273875,
+          "feeder_distance_ratio": 0.3412103213372171,
+          "feeder_budget_margin_m": 2400.549270188243
+        },
+        {
+          "journey_id": 217,
+          "direct_m": 13757.499033104357,
+          "feeders_m": 4443.293781509245,
+          "saved_m": 9314.205251595113,
+          "detour_ratio": 1.2853783781681636,
+          "feeder_distance_ratio": 0.3229724945513314,
+          "feeder_budget_margin_m": 2435.455735042934
+        },
+        {
+          "journey_id": 223,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.284084058807599,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 234,
+          "direct_m": 4874.372786833012,
+          "feeders_m": 1085.0925144370854,
+          "saved_m": 3789.280272395926,
+          "detour_ratio": 1.2138323976621341,
+          "feeder_distance_ratio": 0.2226117209106803,
+          "feeder_budget_margin_m": 1352.0938789794204
+        },
+        {
+          "journey_id": 244,
+          "direct_m": 2625.1153092082527,
+          "feeders_m": 883.9073071397085,
+          "saved_m": 1741.2080020685444,
+          "detour_ratio": 1.4243558812383446,
+          "feeder_distance_ratio": 0.3367118023498553,
+          "feeder_budget_margin_m": 428.6503474644179
+        },
+        {
+          "journey_id": 267,
+          "direct_m": 9031.237833684258,
+          "feeders_m": 4199.848134627042,
+          "saved_m": 4831.389699057216,
+          "detour_ratio": 1.1308207408696898,
+          "feeder_distance_ratio": 0.4650357140371898,
+          "feeder_budget_margin_m": 315.7707822150869
+        },
+        {
+          "journey_id": 276,
+          "direct_m": 15134.469144715626,
+          "feeders_m": 2732.820714722921,
+          "saved_m": 12401.648429992705,
+          "detour_ratio": 1.261444220800731,
+          "feeder_distance_ratio": 0.18056931423175268,
+          "feeder_budget_margin_m": 4834.413857634892
+        },
+        {
+          "journey_id": 289,
+          "direct_m": 7387.255311481694,
+          "feeders_m": 2717.6352145551637,
+          "saved_m": 4669.62009692653,
+          "detour_ratio": 1.2261174022018222,
+          "feeder_distance_ratio": 0.3678815879466437,
+          "feeder_budget_margin_m": 975.9924411856832
+        },
+        {
+          "journey_id": 290,
+          "direct_m": 7387.255311481694,
+          "feeders_m": 2717.6352145551637,
+          "saved_m": 4669.62009692653,
+          "detour_ratio": 1.2261174022018222,
+          "feeder_distance_ratio": 0.3678815879466437,
+          "feeder_budget_margin_m": 975.9924411856832
+        },
+        {
+          "journey_id": 291,
+          "direct_m": 4149.095464729912,
+          "feeders_m": 1769.0000696545583,
+          "saved_m": 2380.0953950753537,
+          "detour_ratio": 1.4325935106505958,
+          "feeder_distance_ratio": 0.42635800614669933,
+          "feeder_budget_margin_m": 305.54766271039784
+        },
+        {
+          "journey_id": 292,
+          "direct_m": 4720.157466096088,
+          "feeders_m": 1358.5814590177079,
+          "saved_m": 3361.57600707838,
+          "detour_ratio": 1.3491504163390382,
+          "feeder_distance_ratio": 0.2878254525990111,
+          "feeder_budget_margin_m": 1001.497274030336
+        },
+        {
+          "journey_id": 293,
+          "direct_m": 4149.095464729912,
+          "feeders_m": 1769.0000696545583,
+          "saved_m": 2380.0953950753537,
+          "detour_ratio": 1.4325935106505958,
+          "feeder_distance_ratio": 0.42635800614669933,
+          "feeder_budget_margin_m": 305.54766271039784
+        },
+        {
+          "journey_id": 294,
+          "direct_m": 6268.745738153482,
+          "feeders_m": 1163.2882723794514,
+          "saved_m": 5105.45746577403,
+          "detour_ratio": 1.454380520278207,
+          "feeder_distance_ratio": 0.18556954149525115,
+          "feeder_budget_margin_m": 1971.0845966972897
+        },
+        {
+          "journey_id": 295,
+          "direct_m": 4218.341940418656,
+          "feeders_m": 404.1053079695579,
+          "saved_m": 3814.236632449098,
+          "detour_ratio": 1.1907671625273117,
+          "feeder_distance_ratio": 0.09579719085775484,
+          "feeder_budget_margin_m": 1705.06566223977
+        },
+        {
+          "journey_id": 297,
+          "direct_m": 4108.8755099069085,
+          "feeders_m": 1162.7236087261354,
+          "saved_m": 2946.151901180773,
+          "detour_ratio": 1.407120111032482,
+          "feeder_distance_ratio": 0.28297854386746274,
+          "feeder_budget_margin_m": 891.7141462273189
+        },
+        {
+          "journey_id": 307,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.352077238950945,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 308,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.2248595219868812,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 311,
+          "direct_m": 3801.1249202614194,
+          "feeders_m": 1737.802873988172,
+          "saved_m": 2063.3220462732475,
+          "detour_ratio": 1.3602687619640021,
+          "feeder_distance_ratio": 0.45718120568072673,
+          "feeder_budget_margin_m": 162.75958614253773
+        },
+        {
+          "journey_id": 316,
+          "direct_m": 17784.09824910652,
+          "feeders_m": 4700.286431344916,
+          "saved_m": 13083.811817761602,
+          "detour_ratio": 1.323975321878027,
+          "feeder_distance_ratio": 0.26429714712024044,
+          "feeder_budget_margin_m": 4191.762693208343
+        },
+        {
+          "journey_id": 323,
+          "direct_m": 3798.418706263021,
+          "feeders_m": 1735.0966599897733,
+          "saved_m": 2063.3220462732475,
+          "detour_ratio": 1.3453095395209909,
+          "feeder_distance_ratio": 0.4567944700590433,
+          "feeder_budget_margin_m": 164.11269314173705
+        },
+        {
+          "journey_id": 324,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.352077238950945,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 327,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.2248595219868812,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 333,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.352077238950945,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 337,
+          "direct_m": 3801.1249202614194,
+          "feeders_m": 1737.802873988172,
+          "saved_m": 2063.3220462732475,
+          "detour_ratio": 1.3450636961116749,
+          "feeder_distance_ratio": 0.45718120568072673,
+          "feeder_budget_margin_m": 162.75958614253773
+        },
+        {
+          "journey_id": 340,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.352077238950945,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 345,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.3665611680477345,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 370,
+          "direct_m": 3403.0311092893726,
+          "feeders_m": 839.1697930229786,
+          "saved_m": 2563.861316266394,
+          "detour_ratio": 1.4150070923203537,
+          "feeder_distance_ratio": 0.24659480506430506,
+          "feeder_budget_margin_m": 862.3457616217077
+        },
+        {
+          "journey_id": 375,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.2061036816253752,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 376,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.2061036816253752,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 378,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.2061036816253752,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 382,
+          "direct_m": 17703.755314435413,
+          "feeders_m": 8172.555453340343,
+          "saved_m": 9531.19986109507,
+          "detour_ratio": 1.245940859243656,
+          "feeder_distance_ratio": 0.4616283555769971,
+          "feeder_budget_margin_m": 679.3222038773638
+        },
+        {
+          "journey_id": 391,
+          "direct_m": 21632.16366287943,
+          "feeders_m": 9561.801101420411,
+          "saved_m": 12070.362561459018,
+          "detour_ratio": 1.4466554166737908,
+          "feeder_distance_ratio": 0.44201778659008406,
+          "feeder_budget_margin_m": 1254.2807300193035
+        },
+        {
+          "journey_id": 392,
+          "direct_m": 19903.06691539973,
+          "feeders_m": 9411.19834845206,
+          "saved_m": 10491.868566947669,
+          "detour_ratio": 1.4052798429173556,
+          "feeder_distance_ratio": 0.47285166594954636,
+          "feeder_budget_margin_m": 540.3351092478042
+        },
+        {
+          "journey_id": 393,
+          "direct_m": 19903.06691539973,
+          "feeders_m": 8860.981458760878,
+          "saved_m": 11042.085456638852,
+          "detour_ratio": 1.3343165569099347,
+          "feeder_distance_ratio": 0.44520683653556997,
+          "feeder_budget_margin_m": 1090.5519989389868
+        },
+        {
+          "journey_id": 405,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.27365383102025,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 450,
+          "direct_m": 4912.826334648282,
+          "feeders_m": 2274.6761354761006,
+          "saved_m": 2638.150199172181,
+          "detour_ratio": 1.1838297671334002,
+          "feeder_distance_ratio": 0.4630076417384595,
+          "feeder_budget_margin_m": 181.73703184804026
+        },
+        {
+          "journey_id": 459,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2517322597165004,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 461,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2517322597165004,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 462,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10513.638400599812,
+          "saved_m": 12337.29254213252,
+          "detour_ratio": 1.2517322597165004,
+          "feeder_distance_ratio": 0.46009672108976557,
+          "feeder_budget_margin_m": 911.8270707663542
+        },
+        {
+          "journey_id": 466,
+          "direct_m": 6932.585812831347,
+          "feeders_m": 3049.907583654266,
+          "saved_m": 3882.6782291770805,
+          "detour_ratio": 1.257492257716884,
+          "feeder_distance_ratio": 0.43993794898424043,
+          "feeder_budget_margin_m": 416.3853227614072
+        },
+        {
+          "journey_id": 472,
+          "direct_m": 12437.233908470143,
+          "feeders_m": 2794.927893623272,
+          "saved_m": 9642.306014846872,
+          "detour_ratio": 1.4252505823356638,
+          "feeder_distance_ratio": 0.22472262837477386,
+          "feeder_budget_margin_m": 3423.6890606117995
+        },
+        {
+          "journey_id": 475,
+          "direct_m": 14097.53739615599,
+          "feeders_m": 6640.504102044175,
+          "saved_m": 7457.033294111816,
+          "detour_ratio": 1.3568066326546255,
+          "feeder_distance_ratio": 0.47104000616837216,
+          "feeder_budget_margin_m": 408.26459603382045
+        },
+        {
+          "journey_id": 478,
+          "direct_m": 25151.00045755597,
+          "feeders_m": 10500.526646878634,
+          "saved_m": 14650.473810677335,
+          "detour_ratio": 1.3095059333129235,
+          "feeder_distance_ratio": 0.4174993620869671,
+          "feeder_budget_margin_m": 2074.9735818993504
+        },
+        {
+          "journey_id": 489,
+          "direct_m": 4720.157466096088,
+          "feeders_m": 1280.8524369189097,
+          "saved_m": 3439.305029177178,
+          "detour_ratio": 1.255753582061095,
+          "feeder_distance_ratio": 0.27135798882113726,
+          "feeder_budget_margin_m": 1079.2262961291342
+        },
+        {
+          "journey_id": 490,
+          "direct_m": 4720.157466096088,
+          "feeders_m": 1280.8524369189097,
+          "saved_m": 3439.305029177178,
+          "detour_ratio": 1.255753582061095,
+          "feeder_distance_ratio": 0.27135798882113726,
+          "feeder_budget_margin_m": 1079.2262961291342
+        },
+        {
+          "journey_id": 501,
+          "direct_m": 4735.328297412894,
+          "feeders_m": 1123.8635150646232,
+          "saved_m": 3611.464782348271,
+          "detour_ratio": 1.252531946579314,
+          "feeder_distance_ratio": 0.23733592361033054,
+          "feeder_budget_margin_m": 1243.8006336418239
+        },
+        {
+          "journey_id": 511,
+          "direct_m": 23552.885156004482,
+          "feeders_m": 7668.937138281414,
+          "saved_m": 15883.948017723069,
+          "detour_ratio": 1.271424193957183,
+          "feeder_distance_ratio": 0.32560499860146963,
+          "feeder_budget_margin_m": 4107.505439720827
+        },
+        {
+          "journey_id": 520,
+          "direct_m": 4222.326416587399,
+          "feeders_m": 2000.921306108592,
+          "saved_m": 2221.405110478807,
+          "detour_ratio": 1.1676930314512546,
+          "feeder_distance_ratio": 0.4738907201129637,
+          "feeder_budget_margin_m": 110.24190218510739
+        },
+        {
+          "journey_id": 531,
+          "direct_m": 18933.797254259393,
+          "feeders_m": 8723.950236733222,
+          "saved_m": 10209.84701752617,
+          "detour_ratio": 1.4997077722052383,
+          "feeder_distance_ratio": 0.4607607295874398,
+          "feeder_budget_margin_m": 742.9483903964738
+        },
+        {
+          "journey_id": 532,
+          "direct_m": 18933.797254259393,
+          "feeders_m": 8723.950236733222,
+          "saved_m": 10209.84701752617,
+          "detour_ratio": 1.4997077722052383,
+          "feeder_distance_ratio": 0.4607607295874398,
+          "feeder_budget_margin_m": 742.9483903964738
+        },
+        {
+          "journey_id": 534,
+          "direct_m": 18933.797254259393,
+          "feeders_m": 8723.950236733222,
+          "saved_m": 10209.84701752617,
+          "detour_ratio": 1.4997077722052383,
+          "feeder_distance_ratio": 0.4607607295874398,
+          "feeder_budget_margin_m": 742.9483903964738
+        },
+        {
+          "journey_id": 535,
+          "direct_m": 22420.57041689865,
+          "feeders_m": 10210.386894325979,
+          "saved_m": 12210.18352257267,
+          "detour_ratio": 1.2113176635451284,
+          "feeder_distance_ratio": 0.45540263715281254,
+          "feeder_budget_margin_m": 999.8983141233457
+        },
+        {
+          "journey_id": 542,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.206571630193487,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 548,
+          "direct_m": 3422.632951863173,
+          "feeders_m": 1584.0238556933061,
+          "saved_m": 1838.6090961698667,
+          "detour_ratio": 1.4382542228729476,
+          "feeder_distance_ratio": 0.4628085681320323,
+          "feeder_budget_margin_m": 127.29262023828028
+        },
+        {
+          "journey_id": 550,
+          "direct_m": 3422.632951863173,
+          "feeders_m": 1584.0238556933061,
+          "saved_m": 1838.6090961698667,
+          "detour_ratio": 1.4382542228729476,
+          "feeder_distance_ratio": 0.4628085681320323,
+          "feeder_budget_margin_m": 127.29262023828028
+        },
+        {
+          "journey_id": 553,
+          "direct_m": 6135.693799047562,
+          "feeders_m": 2322.7079864952493,
+          "saved_m": 3812.9858125523124,
+          "detour_ratio": 1.2503567013990848,
+          "feeder_distance_ratio": 0.37855669832412453,
+          "feeder_budget_margin_m": 745.1389130285315
+        },
+        {
+          "journey_id": 554,
+          "direct_m": 6135.693799047562,
+          "feeders_m": 2322.7079864952493,
+          "saved_m": 3812.9858125523124,
+          "detour_ratio": 1.2503567013990848,
+          "feeder_distance_ratio": 0.37855669832412453,
+          "feeder_budget_margin_m": 745.1389130285315
+        },
+        {
+          "journey_id": 556,
+          "direct_m": 6135.693799047562,
+          "feeders_m": 2322.7079864952493,
+          "saved_m": 3812.9858125523124,
+          "detour_ratio": 1.2541353997359834,
+          "feeder_distance_ratio": 0.37855669832412453,
+          "feeder_budget_margin_m": 745.1389130285315
+        },
+        {
+          "journey_id": 559,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 2932.5326614594655,
+          "saved_m": 3542.4448164220244,
+          "detour_ratio": 1.282601445126189,
+          "feeder_distance_ratio": 0.4529023724757331,
+          "feeder_budget_margin_m": 304.9560774812794
+        },
+        {
+          "journey_id": 588,
+          "direct_m": 7632.974268884918,
+          "feeders_m": 2110.172645680361,
+          "saved_m": 5522.8016232045575,
+          "detour_ratio": 1.203063830670314,
+          "feeder_distance_ratio": 0.2764548354738042,
+          "feeder_budget_margin_m": 1706.3144887620983
+        },
+        {
+          "journey_id": 589,
+          "direct_m": 5326.014377286345,
+          "feeders_m": 1136.6204516076618,
+          "saved_m": 4189.393925678683,
+          "detour_ratio": 1.212744167246047,
+          "feeder_distance_ratio": 0.2134091970263852,
+          "feeder_budget_margin_m": 1526.3867370355106
+        },
+        {
+          "journey_id": 601,
+          "direct_m": 2625.1153092082527,
+          "feeders_m": 883.9073071397085,
+          "saved_m": 1741.2080020685444,
+          "detour_ratio": 1.401876044202943,
+          "feeder_distance_ratio": 0.3367118023498553,
+          "feeder_budget_margin_m": 428.6503474644179
+        },
+        {
+          "journey_id": 609,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10616.890075386018,
+          "saved_m": 12234.040867346313,
+          "detour_ratio": 1.391327457124247,
+          "feeder_distance_ratio": 0.4646152098570272,
+          "feeder_budget_margin_m": 808.5753959801477
+        },
+        {
+          "journey_id": 626,
+          "direct_m": 9031.237833684258,
+          "feeders_m": 4199.848134627042,
+          "saved_m": 4831.389699057216,
+          "detour_ratio": 1.137506360110396,
+          "feeder_distance_ratio": 0.4650357140371898,
+          "feeder_budget_margin_m": 315.7707822150869
+        },
+        {
+          "journey_id": 635,
+          "direct_m": 4828.729062134135,
+          "feeders_m": 915.494813930994,
+          "saved_m": 3913.2342482031413,
+          "detour_ratio": 1.137878662138061,
+          "feeder_distance_ratio": 0.18959332821344427,
+          "feeder_budget_margin_m": 1498.8697171360736
+        },
+        {
+          "journey_id": 636,
+          "direct_m": 7387.255311481694,
+          "feeders_m": 2552.55804634825,
+          "saved_m": 4834.697265133444,
+          "detour_ratio": 1.1505231074523827,
+          "feeder_distance_ratio": 0.34553537663452877,
+          "feeder_budget_margin_m": 1141.0696093925967
+        },
+        {
+          "journey_id": 642,
+          "direct_m": 6268.745738153482,
+          "feeders_m": 2148.7481553202924,
+          "saved_m": 4119.99758283319,
+          "detour_ratio": 1.3591028901732596,
+          "feeder_distance_ratio": 0.3427716237145114,
+          "feeder_budget_margin_m": 985.6247137564487
+        },
+        {
+          "journey_id": 644,
+          "direct_m": 4149.095464729912,
+          "feeders_m": 1720.7608252900775,
+          "saved_m": 2428.334639439835,
+          "detour_ratio": 1.1282011491765898,
+          "feeder_distance_ratio": 0.4147315577377517,
+          "feeder_budget_margin_m": 353.7869070748786
+        },
+        {
+          "journey_id": 658,
+          "direct_m": 2300.8892120394767,
+          "feeders_m": 1017.2527734529627,
+          "saved_m": 1283.636438586514,
+          "detour_ratio": 1.347018186537693,
+          "feeder_distance_ratio": 0.44211288754371786,
+          "feeder_budget_margin_m": 133.1918325667756
+        },
+        {
+          "journey_id": 679,
+          "direct_m": 4380.102882642912,
+          "feeders_m": 1991.7753594842386,
+          "saved_m": 2388.327523158673,
+          "detour_ratio": 1.23070658542492,
+          "feeder_distance_ratio": 0.4547325514606224,
+          "feeder_budget_margin_m": 198.27608183721736
+        },
+        {
+          "journey_id": 694,
+          "direct_m": 12539.240162113138,
+          "feeders_m": 2551.0450537076244,
+          "saved_m": 9988.195108405513,
+          "detour_ratio": 1.3782719303504367,
+          "feeder_distance_ratio": 0.20344494727962187,
+          "feeder_budget_margin_m": 3718.5750273489443
+        },
+        {
+          "journey_id": 701,
+          "direct_m": 3403.0311092893726,
+          "feeders_m": 839.1697930229786,
+          "saved_m": 2563.861316266394,
+          "detour_ratio": 1.4266915947783245,
+          "feeder_distance_ratio": 0.24659480506430506,
+          "feeder_budget_margin_m": 862.3457616217077
+        },
+        {
+          "journey_id": 707,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.1729592597909457,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 708,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.1729592597909457,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 709,
+          "direct_m": 4370.850275089911,
+          "feeders_m": 1678.9922632396972,
+          "saved_m": 2691.858011850213,
+          "detour_ratio": 1.23665564110848,
+          "feeder_distance_ratio": 0.384134014566573,
+          "feeder_budget_margin_m": 506.4328743052581
+        },
+        {
+          "journey_id": 713,
+          "direct_m": 6760.833064665919,
+          "feeders_m": 2358.8032654608032,
+          "saved_m": 4402.0297992051155,
+          "detour_ratio": 1.343374158154088,
+          "feeder_distance_ratio": 0.34889239874721883,
+          "feeder_budget_margin_m": 1021.6132668721561
+        },
+        {
+          "journey_id": 721,
+          "direct_m": 3462.2137756595826,
+          "feeders_m": 1637.9132604740857,
+          "saved_m": 1824.3005151854968,
+          "detour_ratio": 1.4489179462314692,
+          "feeder_distance_ratio": 0.4730826478679956,
+          "feeder_budget_margin_m": 93.19362735570553
+        },
+        {
+          "journey_id": 723,
+          "direct_m": 3422.632951863173,
+          "feeders_m": 1584.0238556933061,
+          "saved_m": 1838.6090961698667,
+          "detour_ratio": 1.4499288525112617,
+          "feeder_distance_ratio": 0.4628085681320323,
+          "feeder_budget_margin_m": 127.29262023828028
+        },
+        {
+          "journey_id": 728,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.2774586212081898,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 729,
+          "direct_m": 4624.784436981829,
+          "feeders_m": 2198.384861681639,
+          "saved_m": 2426.3995753001896,
+          "detour_ratio": 1.271766033909173,
+          "feeder_distance_ratio": 0.47534861173255516,
+          "feeder_budget_margin_m": 114.00735680927528
+        },
+        {
+          "journey_id": 733,
+          "direct_m": 6474.97747788149,
+          "feeders_m": 3063.211947874611,
+          "saved_m": 3411.765530006879,
+          "detour_ratio": 1.2774586212081898,
+          "feeder_distance_ratio": 0.4730845718519542,
+          "feeder_budget_margin_m": 174.27679106613414
+        },
+        {
+          "journey_id": 741,
+          "direct_m": 4892.123012088274,
+          "feeders_m": 2225.1246496479534,
+          "saved_m": 2666.9983624403203,
+          "detour_ratio": 1.3230333374890022,
+          "feeder_distance_ratio": 0.45483824592099265,
+          "feeder_budget_margin_m": 220.93685639618343
+        },
+        {
+          "journey_id": 745,
+          "direct_m": 4823.270712516293,
+          "feeders_m": 2156.2723500759726,
+          "saved_m": 2666.9983624403208,
+          "detour_ratio": 1.327644645758889,
+          "feeder_distance_ratio": 0.4470560494314549,
+          "feeder_budget_margin_m": 255.3630061821741
+        },
+        {
+          "journey_id": 751,
+          "direct_m": 21632.16366287943,
+          "feeders_m": 9592.88152423635,
+          "saved_m": 12039.282138643079,
+          "detour_ratio": 1.4528328797734062,
+          "feeder_distance_ratio": 0.44345455562069536,
+          "feeder_budget_margin_m": 1223.200307203364
+        },
+        {
+          "journey_id": 777,
+          "direct_m": 7632.974268884918,
+          "feeders_m": 2770.7711688049053,
+          "saved_m": 4862.2031000800125,
+          "detour_ratio": 1.3496992649860173,
+          "feeder_distance_ratio": 0.3630001977210491,
+          "feeder_budget_margin_m": 1045.7159656375538
+        },
+        {
+          "journey_id": 778,
+          "direct_m": 5326.014377286345,
+          "feeders_m": 1752.4747276230985,
+          "saved_m": 3573.5396496632466,
+          "detour_ratio": 1.352705973340981,
+          "feeder_distance_ratio": 0.329040555184532,
+          "feeder_budget_margin_m": 910.5324610200739
+        },
+        {
+          "journey_id": 795,
+          "direct_m": 22850.93094273233,
+          "feeders_m": 10903.48571504111,
+          "saved_m": 11947.445227691222,
+          "detour_ratio": 1.4350925632520637,
+          "feeder_distance_ratio": 0.4771571776382673,
+          "feeder_budget_margin_m": 521.9797563250559
+        },
+        {
+          "journey_id": 811,
+          "direct_m": 9031.237833684258,
+          "feeders_m": 4199.848134627042,
+          "saved_m": 4831.389699057216,
+          "detour_ratio": 1.1158815271646412,
+          "feeder_distance_ratio": 0.4650357140371898,
+          "feeder_budget_margin_m": 315.7707822150869
+        },
+        {
+          "journey_id": 812,
+          "direct_m": 9031.237833684258,
+          "feeders_m": 4199.848134627042,
+          "saved_m": 4831.389699057216,
+          "detour_ratio": 1.1158815271646412,
+          "feeder_distance_ratio": 0.4650357140371898,
+          "feeder_budget_margin_m": 315.7707822150869
+        },
+        {
+          "journey_id": 822,
+          "direct_m": 4720.157466096088,
+          "feeders_m": 2348.904752858498,
+          "saved_m": 2371.25271323759,
+          "detour_ratio": 1.4876047220372708,
+          "feeder_distance_ratio": 0.4976327102920175,
+          "feeder_budget_margin_m": 11.173980189546
+        },
+        {
+          "journey_id": 844,
+          "direct_m": 3801.1249202614194,
+          "feeders_m": 1737.802873988172,
+          "saved_m": 2063.3220462732475,
+          "detour_ratio": 1.3539827353067828,
+          "feeder_distance_ratio": 0.45718120568072673,
+          "feeder_budget_margin_m": 162.75958614253773
+        },
+        {
+          "journey_id": 895,
+          "direct_m": 14690.999707835083,
+          "feeders_m": 3752.561326777688,
+          "saved_m": 10938.438381057395,
+          "detour_ratio": 1.1896662035072687,
+          "feeder_distance_ratio": 0.25543267316085727,
+          "feeder_budget_margin_m": 3592.9385271398532
+        },
+        {
+          "journey_id": 900,
+          "direct_m": 5923.8152237633185,
+          "feeders_m": 2473.9392597856595,
+          "saved_m": 3449.875963977659,
+          "detour_ratio": 1.115829682041387,
+          "feeder_distance_ratio": 0.4176260005311239,
+          "feeder_budget_margin_m": 487.96835209599976
+        }
+      ],
+      "feeder_distance_ratio_limit": 0.5,
+      "feeder_distance_ratio_inferred": false,
+      "feeder_policy_enforced": true,
+      "minimum_planned_feeder_saving_m": 1283.636438586514,
+      "maximum_planned_feeder_distance_ratio": 0.4976327102920175,
+      "minimum_feeder_budget_margin_m": 11.173980189546,
+      "maximum_planned_detour_ratio": 1.4997077722052383,
+      "injected_demand_sha256": "6350201dddaf8ec305bf95f71187e95ee7099a507ec28f83d06f94a456313855",
+      "native_supply_sha256": "7971ed0eb8e51b7272061b0c5524dbd831cee494a082a9a8d131490425cb0719",
+      "initial_native_tick": 0,
+      "native_vehicle_metrics": {
+        "total_vehicle_mileage_miles": 12544.618783251168,
+        "total_deadhead_mileage_miles": 8492.606779331798,
+        "total_vacant_time_seconds": 11711007.574507609,
+        "total_energy_kwh": 4337.35425871325
+      }
+    }
+  },
+  "auditor_sha256": "a567e5d172c76a69d5782b6d378c1c37a7195e39df5339400deca0afed38ea7d",
+  "artifacts": [
+    {
+      "path": "comparison.json",
+      "sha256": "fd4aeb845d7ee53dc4c1d4a59ee1e1b059e1f8bfff986ed01cfc59464b32264c"
+    },
+    {
+      "path": "baseline/metrics.json",
+      "sha256": "9db7ee5877a852cda76c0e396fd69bef5a5473bd0df43e6ae014ffdb51a92c1a"
+    },
+    {
+      "path": "baseline/configuration.json",
+      "sha256": "03452d1d03089c585e496999dd5538db2dc20c7788175cc2fb85032f4c5c14e0"
+    },
+    {
+      "path": "baseline/native_run.json",
+      "sha256": "c93a2391866309722a012a3b1093f4e26392c5bf7d192335c016a4b8364a4493"
+    },
+    {
+      "path": "baseline/experiment.json",
+      "sha256": "bb93418cacce6ab6e7867d742deded8e6733423846d025f3be192f382d4d08ef"
+    },
+    {
+      "path": "baseline/native_run_contract.json",
+      "sha256": "beb0c2ec8291b8b549c0f671124995164ecbd6e36efaaef247cd5510c79ed817"
+    },
+    {
+      "path": "baseline/native_bus_journals.json",
+      "sha256": "84a2175c97324ba47405f657b8ae277c8e33efb6092c695ad228b6b86dc34aa8"
+    },
+    {
+      "path": "baseline/native_taxi_metrics.json",
+      "sha256": "3a5ddfbd02dd75871d8b88811c3ed8e2ad2f459f64f02076d0ff067038194243"
+    },
+    {
+      "path": "intermodal/metrics.json",
+      "sha256": "3e23dac1de0748495964699a9250e9eb53a8d93f19d55a4a0fd36d72f0e96636"
+    },
+    {
+      "path": "intermodal/configuration.json",
+      "sha256": "2d56b11bc538135a3e83efe8416d939092f59bdab1cf141c7d0c439435b4412e"
+    },
+    {
+      "path": "intermodal/native_run.json",
+      "sha256": "a995044814c5b859feb4a43e8c99f8bd397944be9438e2fab3eda80e2841f5e0"
+    },
+    {
+      "path": "intermodal/experiment.json",
+      "sha256": "f9f2cea09569792f2bf4821f922bc626d6e972ec452762364b4f260c084350bf"
+    },
+    {
+      "path": "intermodal/native_run_contract.json",
+      "sha256": "beb0c2ec8291b8b549c0f671124995164ecbd6e36efaaef247cd5510c79ed817"
+    },
+    {
+      "path": "intermodal/native_bus_journals.json",
+      "sha256": "afa09eaf53ca9f1902be6ea39748e334dff9cd13468edb2c7358c65893379b8c"
+    },
+    {
+      "path": "intermodal/native_taxi_metrics.json",
+      "sha256": "af70f27336d8bea73c65c33240241861a202a36f948399e4b3221e076f20efb7"
+    }
+  ],
+  "limits": [
+    "Feeder savings and detour rules constrain planned passenger routes, not realized total fleet mileage or deadheading.",
+    "Fleet placement equality is established by identical recorded deterministic placement policy and inputs; initial taxi poses were not separately saved.",
+    "Native counters include unfinished vehicle movement; completed-trip CSV files need not contain all horizon mileage.",
+    "Original incomplete journeys remain unserved at the finite horizon; completed transfer legs are not extra passengers.",
+    "Observed bus motion is exogenous, with explicitly labeled timetable fallback; bus energy is not modeled."
+  ]
+}

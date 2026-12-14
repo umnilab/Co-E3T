@@ -1,0 +1,1225 @@
+id,ObjectID,num_L1,num_L2,num_DC,num_Bus
+CENTRAL STATION,1001,0,1,1,1
+2nd Ave N and 22nd St N,1006,0,1,1,1
+2nd Ave and 20th St N.,1007,0,1,1,1
+2ND AVE & 19TH ST,1008,0,1,1,1
+2nd Ave N and 18th St N,1009,0,1,1,1
+2nd Ave N and 17th St,1010,0,1,1,1
+2nd Ave N and 16th St N,1011,0,1,1,1
+2nd Ave and 14th St N.,1012,0,1,1,1
+2nd Ave and 12th St N.,1013,0,1,1,1
+2nd Ave and 9th St N.,1014,0,1,1,1
+2nd Ave and 6th Pl,1015,0,1,1,1
+2nd Ave N and 4th St N,1016,0,1,1,1
+2nd Ave and 1st St N (Family Court),1017,0,1,1,1
+Tuscaloosa Ave and Center Street,1018,0,1,1,1
+Tuscaloosa Ave and 2nd St SW,1019,0,1,1,1
+Tuscaloosa Ave and 4th St SW,1020,0,1,1,1
+Tuscaloosa Ave and 6th St,1021,0,1,1,1
+COTTON AVE & 7TH STREET SW,1023,0,1,1,1
+Tuscaloosa Ave and 11th St SW,1025,0,1,1,1
+Tuscaloosa Ave and 13th St SW,1026,0,1,1,1
+Tuscaloosa Ave and 14th St SW.,1027,0,1,1,1
+Tuscaloosa Ave & 15th St SW (OB),1028,0,1,1,1
+Tuscaloosa Ave and 16th St W.,1029,0,1,1,1
+17th St SW and Tuscaloosa Ave,1030,0,1,1,1
+Pearson Ave and 17th Pl SW,1031,0,1,1,1
+WESTEND ACADEMY,1032,0,1,1,1
+Pearson Ave and 19th St SW.,1033,0,1,1,1
+Pearson Ave and 21st St SW.,1034,0,1,1,1
+Pearson Ave and 23rd Pl SW.,1035,0,1,1,1
+Pearson Ave and 25th St SW,1036,0,1,1,1
+Pearson Ave and 27th St SW .,1037,0,1,1,1
+Pearson Ave and 29th St SW.,1038,0,1,1,1
+Pearson Ave and 31st St SW,1039,0,1,1,1
+31st St SW and Boise Ave,1040,0,1,1,1
+31st St SW and Jefferson Ave (Across fro,1041,0,1,1,1
+Jefferson Ave and Aspen Ave,1042,0,1,1,1
+Jefferson Ave and Fir Ave,1043,0,1,1,1
+Jefferson Ave and Hickory Ave,1044,0,1,1,1
+JEFFERSON AVE & 40TH ST,1045,0,1,1,1
+Jefferson Ave and 46th St,1046,0,1,1,1
+Jefferson Ave and 50th St,1047,0,1,1,1
+Jefferson Ave and 54th St,1048,0,1,1,1
+Jefferson Ave and 55th St,1049,0,1,1,1
+Dartmouth and 35th St,1050,0,1,1,1
+Dartmouth Ave and 33rd St,1051,0,1,1,1
+Dartmouth Ave and 30th St.,1052,0,1,1,1
+Dartmouth Ave and Carolina Terrace,1053,0,1,1,1
+Dartmouth Ave and 25th St,1054,0,1,1,1
+Dartmouth Ave and 22nd St,1055,0,1,1,1
+Dartmouth Ave and 19th St,1056,0,1,1,1
+19th St and Clarendon Ave,1057,0,1,1,1
+19th St and Arlington Ave,1058,0,1,1,1
+19th St and 1st Ave N.Bessemer,1059,0,1,1,1
+19th St and 3rd Ave N. Bessemer,1060,0,1,1,1
+5TH AVE & 19TH ST-BESSEMER,1061,0,1,1,1
+19th St and 7th Ave N. Bess,1062,0,1,1,1
+19th St and 18th Ave (Jack's) PIPE SHOP,1063,0,1,1,1
+WESTLAKE MALL,1065,0,1,1,1
+9th Ave and 18th St N.Bess,1066,0,1,1,1
+9th Ave and 16th St N. Bess,1067,0,1,1,1
+9th Ave and 12th St,1068,0,1,1,1
+9th Ave and 10th St. N. Bess,1069,0,1,1,1
+9th Ave and Somerset Blvd (West Town Pla,1070,0,1,1,1
+9th Ave and Barclay Dr,1071,0,1,1,1
+9th Ave and Parker Ave,1072,0,1,1,1
+9th Ave and Memorial Dr (Lawson),1073,0,1,1,1
+9th Ave and Shiloh Ln (Lawson State Coll,1074,0,1,1,1
+9th Ave and Bess Civic Center,1075,0,1,1,1
+SOCIAL SECURITY BLDG,1076,0,1,1,1
+WALMART - BESSEMER,1077,0,1,1,1
+9th Ave near Hampton Inn,1078,0,1,1,1
+9th Ave and Medical Ctr Dr,1079,0,1,1,1
+UABMEDICAL CENTER WEST,1080,0,1,1,1
+9th Ave and Parker Rd (IB),1081,0,1,1,1
+9th Ave and Barclay Dr (IB),1082,0,1,1,1
+9th Ave and 8th St,1083,0,1,1,1
+9th Ave and 14th St,1084,0,1,1,1
+18th Ave and 19th St Bessemer PIPE SHOP,1085,0,1,1,1
+9th Ave and 18th St,1086,0,1,1,1
+18th St & 7th Avenue Bessemer,1087,0,1,1,1
+18th St and 6th Ave Bessemer,1088,0,1,1,1
+5TH AVE & 18TH ST- BESSEMER,1089,0,1,1,1
+18th St & 2nd Ave Bessemer,1090,0,1,1,1
+18th St and Carolina Ave,1091,0,1,1,1
+19th St and Arlington Ave (IB),1092,0,1,1,1
+Dartmouth Ave and 20th St,1093,0,1,1,1
+Dartmouth and 22nd St (IB),1094,0,1,1,1
+Dartmouth and 25th St (IB),1095,0,1,1,1
+Dartmouth and Carolina Terrace (IB),1096,0,1,1,1
+Dartmouth Ave and 31st St.,1097,0,1,1,1
+Dartmouth and 33rd St (IB),1098,0,1,1,1
+Jefferson and 55th St (IB),1099,0,1,1,1
+Jefferson and 54th St (IB),1100,0,1,1,1
+Jefferson and 50th St (IB),1101,0,1,1,1
+Jefferson Ave and 48th St,1102,0,1,1,1
+Jefferson and 46th St (IB),1103,0,1,1,1
+Jefferson and 40th St SW (IB),1104,0,1,1,1
+Jefferson Ave SW & 39th St SW,1105,0,1,1,1
+Jefferson Ave and Hickory Ave,1106,0,1,1,1
+Jefferson and Fir Ave (IB),1107,0,1,1,1
+Jefferson Ave and Birch Ave,1108,0,1,1,1
+Jefferson and Aspen Ave (IB),1109,0,1,1,1
+JEFFERSON AVE & 31ST ST,1110,0,1,1,1
+31st St SW and Beulah Ave,1111,0,1,1,1
+Pearson and 29th St,1112,0,1,1,1
+Pearson and 27th St,1113,0,1,1,1
+Pearson Ave and 24th St SW.,1114,0,1,1,1
+Pearson and 21st St,1115,0,1,1,1
+Pearson and 19th St,1116,0,1,1,1
+PEARSON AVE and 18TH PL SW. (WESTEND ACA,1117,0,1,1,1
+Pearson Ave and Tuscaloosa Ave,1118,0,1,1,1
+Tuscaloosa Ave and 16th Pl SW.,1119,0,1,1,1
+Tuscaloosa Ave and 15th Pl SW.,1120,0,1,1,1
+Tuscaloosa Ave and 15th St SW.,1121,0,1,1,1
+Tuscaloosa and 13th St SW (IB),1122,0,1,1,1
+Tuscaloosa Ave and 12th St SW,1123,0,1,1,1
+Tuscaloosa and 6th St,1126,0,1,1,1
+Tuscaloosa Ave and 5th St,1127,0,1,1,1
+Tuscaloosa and 4th St,1128,0,1,1,1
+Tuscaloosa Ave and 3rd St SW,1129,0,1,1,1
+Tuscaloosa and Center St,1130,0,1,1,1
+2nd Ave N and 1st St N (Family Court),1131,0,1,1,1
+2nd Ave N and 4th St,1132,0,1,1,1
+2nd Ave and 5th St N.,1133,0,1,1,1
+3rd Ave N and 8th St,1134,0,1,1,1
+3rd Ave N and 9th St,1135,0,1,1,1
+3rd Ave N and 12th St,1136,0,1,1,1
+3rd Ave N and 14th St,1137,0,1,1,1
+3rd Ave N & 16th St N,1138,0,1,1,1
+3rd Ave N and 17th St N,1139,0,1,1,1
+Tuscaloosa and 14th St SW,1140,0,1,1,1
+Pearson Ave and 14th Pl SW,1141,0,1,1,1
+Pearson Ave and 15th Pl SW,1142,0,1,1,1
+Jefferson Ave & 16th Way,1143,0,1,1,1
+Jefferson Ave and 17th Pl SW,1144,0,1,1,1
+Jefferson Ave and 17th Way SW,1145,0,1,1,1
+Jefferson Ave and 18th St SW,1146,0,1,1,1
+JEFFERSON AVE & 18TH WAY,1147,0,1,1,1
+18th Way SW and Lincoln Ave,1148,0,1,1,1
+Grant Ave and 18th St SW,1149,0,1,1,1
+Mayfield Ave and 19th St SW,1150,0,1,1,1
+Mayfield Ave and 21st St SW,1151,0,1,1,1
+24th St SW and Powderly Ave,1152,0,1,1,1
+Brookhaven Ave and 24th St SW,1153,0,1,1,1
+Brookhaven Ave and 28th St SW,1154,0,1,1,1
+Snavely Ave and 31st St,1155,0,1,1,1
+31st St and Jefferson,1156,0,1,1,1
+31st St and Park Ave,1157,0,1,1,1
+31st St SW and Aspen Ave,1158,0,1,1,1
+31st St and Balsam Ave,1159,0,1,1,1
+31st St SW & Cedar Ave,1160,0,1,1,1
+31st St SW and SJ Bennett Dr,1161,0,1,1,1
+Wilson Rd and Oak Ave,1162,0,1,1,1
+31st St SW and Oak Dr (Wenonah High Scho,1163,0,1,1,1
+Ishkooda-Wenonah Rd and Wilson Rd,1173,0,1,1,1
+Wilson Rd and Willard Ave,1174,0,1,1,1
+Wilson Rd and Todd Ave,1175,0,1,1,1
+Wilson Rd and Grasselli Ave,1176,0,1,1,1
+WILSON & HOWARD,1177,0,1,1,1
+Wilson Rd and 33rd St,1178,0,1,1,1
+Wilson Rd and Ethel Hall Circle,1179,0,1,1,1
+Wilson Rd and SJ Bennett Dr (IB),1180,0,1,1,1
+31st St and Cedar Ave (IB),1181,0,1,1,1
+31st St and Balsam Ave SW (IB),1182,0,1,1,1
+31st St SW & Dowell Ave,1183,0,1,1,1
+31st St SW and Jefferson Ave (RTE 3),1184,0,1,1,1
+Brookhaven and 28th,1185,0,1,1,1
+Brookhaven Ave and 24th St (IB),1186,0,1,1,1
+Mayfield Ave and 21st St SW,1187,0,1,1,1
+Mayfield Ave and 20th St SW,1188,0,1,1,1
+18th Way SW and Grant Ave,1189,0,1,1,1
+18th Way and Lincoln Ave (IB),1190,0,1,1,1
+18th Way SW and Jefferson Ave,1191,0,1,1,1
+Jefferson Ave 18th St (IB),1192,0,1,1,1
+Jefferson Ave & 17th Way (IB),1193,0,1,1,1
+Jefferson Ave & 17th Pl (IB),1194,0,1,1,1
+Pearson Ave and 15th Way SW,1195,0,1,1,1
+Pearson Ave and Cleveland Ave,1196,0,1,1,1
+14th St SW and Cotton Ave,1197,0,1,1,1
+3RD AVE W & 12TH ST,1198,0,1,1,1
+Ensley Ave and 20th St (Jet Pep),1206,0,1,1,1
+20th St and Ave O,1207,0,1,1,1
+20th St and Ave I,1208,0,1,1,1
+20th St and Ave G,1209,0,1,1,1
+Ave F and 24th St Ensley,1211,0,1,1,1
+Ave E and 25th St,1212,0,1,1,1
+Ave E and 26th St,1213,0,1,1,1
+Ave E and 28th St,1214,0,1,1,1
+Ave E and 30th St,1215,0,1,1,1
+Ave E nearside 32nd St,1216,0,1,1,1
+Ave E and 34th St,1217,0,1,1,1
+Ave E and 35th St,1218,0,1,1,1
+36th St and Ave D,1219,0,1,1,1
+7th Ave and Erie St,1223,0,1,1,1
+7th Ave and Huron St,1224,0,1,1,1
+7th Ave and Indiana St,1225,0,1,1,1
+Ave E and 34th St (IB),1240,0,1,1,1
+Ave E and 32nd St (IB),1242,0,1,1,1
+Ave E and 25th St,1245,0,1,1,1
+Ave F and 24th St (IB),1246,0,1,1,1
+Ensley Ave and Ave J,1256,0,1,1,1
+Ensley Ave and Ave O,1257,0,1,1,1
+Bessemer Rd and Ensley Ave (Shelter),1263,0,1,1,1
+3RD AVE & 12TH ST,1264,0,1,1,1
+1ST AVE & 19TH ST,1265,0,1,1,1
+1st Ave N and 20th St N,1266,0,1,1,1
+2nd Ave N and R Arrington Jr Blvd,1267,0,1,1,1
+4th Ave and 20th St N,1268,0,1,1,1
+4TH AVE & 19TH ST,1269,0,1,1,1
+4th Ave N & 18th St,1270,0,1,1,1
+6th Ave N and 16th St N,1271,0,1,1,1
+6th Ave N and 14th St N,1272,0,1,1,1
+7th Ave N and 14th St,1273,0,1,1,1
+14th St N and 8th Ave N (Social Security,1274,0,1,1,1
+8th Ave and 12th St N,1275,0,1,1,1
+8th Ave N and 9th St N,1276,0,1,1,1
+8th Ave and 5th St N,1277,0,1,1,1
+8th Ave and 4th St N,1278,0,1,1,1
+8th Ave and 3rd St N,1279,0,1,1,1
+8th Ave N and 1st St N,1280,0,1,1,1
+8TH AVE & CENTER ST,1281,0,1,1,1
+Center St and 9th Ct W,1282,0,1,1,1
+9th Ct and 3rd St W,1283,0,1,1,1
+9th Ct and 4th St W,1284,0,1,1,1
+9th Ct and 5th St W,1285,0,1,1,1
+9th Ave and 5th Pl W,1286,0,1,1,1
+9th Ave and 6th St W,1287,0,1,1,1
+9th Ave and 7th St W,1288,0,1,1,1
+9th Ave and Arkadelphia Rd,1289,0,1,1,1
+Arkadelphia Rd and 9th Ct W,1290,0,1,1,1
+Arkadelphia Rd and 11th Ct W (Shell Stat,1291,0,1,1,1
+2nd St W and Hwy 78 (Gas Station),1296,0,1,1,1
+Hibernian St and Hwy 78 (Scott School),1301,0,1,1,1
+Hibernian St and Beech Ave,1302,0,1,1,1
+Hibernian St and Mildred Ave,1303,0,1,1,1
+Hibernian St and Church Ave,1304,0,1,1,1
+Hibernian St and Dugan Rd,1305,0,1,1,1
+Dugan Ave and Ave W,1306,0,1,1,1
+PRATT CITY 2ND AVE & AVE W,1307,0,1,1,1
+Carline Ave and Ave U,1308,0,1,1,1
+Carline Ave and Ave T (3rd St Pratt),1309,0,1,1,1
+Carline Ave and Ave G,1310,0,1,1,1
+Carline Ave and 4th St,1311,0,1,1,1
+Carline Ave and 5th St,1312,0,1,1,1
+Ave F and 5th Pl,1313,0,1,1,1
+Ave F and 6th St,1314,0,1,1,1
+Ave F and 6th Pl,1315,0,1,1,1
+Ave F and 8th St,1316,0,1,1,1
+Ave F and 9th St,1317,0,1,1,1
+Ave F and 10th St,1318,0,1,1,1
+Ave F and 12th St (Jackson-Olin High Sch,1319,0,1,1,1
+Ave F and 14th St,1320,0,1,1,1
+Ave F and 15th St,1321,0,1,1,1
+Ave F and 17th St,1322,0,1,1,1
+ENSLEY AVE F & 18TH ST,1323,0,1,1,1
+18th St and Ave E (IB),1324,0,1,1,1
+18th St and Ave F,1325,0,1,1,1
+Ave F and 17th St (IB),1326,0,1,1,1
+Ave F and 15th St (IB),1327,0,1,1,1
+Ave F and 13th St,1328,0,1,1,1
+Ave F and 12th St,1329,0,1,1,1
+Ave F and 10th St (IB),1330,0,1,1,1
+Ave F and 9th St,1331,0,1,1,1
+Ave F and 8th St (IB),1332,0,1,1,1
+Ave F and 6th Pl (IB),1333,0,1,1,1
+Ave F and 5th Way,1334,0,1,1,1
+Ave F and 5th St,1335,0,1,1,1
+Carline Ave and 4th St (IB),1336,0,1,1,1
+Carline Ave and Ave G (IB),1337,0,1,1,1
+Carline Ave and Ave T (IB),1338,0,1,1,1
+Carline Ave and Ave U (IB),1339,0,1,1,1
+2nd St and Ave W,1340,0,1,1,1
+Ave W and 1st St,1341,0,1,1,1
+Ave W and Dugan Ave,1342,0,1,1,1
+Hibernian St and Lacey Rd,1343,0,1,1,1
+Hibernian St and Miles Ave,1344,0,1,1,1
+Hibernian St and Hwy 78,1345,0,1,1,1
+Hwy 78 and 2nd St,1346,0,1,1,1
+2nd St and 16th Ave W,1347,0,1,1,1
+16th Ave W Near 1105 Address,1348,0,1,1,1
+16th Ave and 10th St W (IB),1349,0,1,1,1
+Arkadelphia Rd and 12th Ave,1350,0,1,1,1
+Arkadelphia Rd and Hilltop Pkwy,1351,0,1,1,1
+Arkadelphia Rd and 9th Ave,1352,0,1,1,1
+9th Ave and 7th St W (IB),1353,0,1,1,1
+9th Ave and 5th Pl W (IB),1354,0,1,1,1
+9th Court and 4th St W (IB),1355,0,1,1,1
+9th Court and 3th St W (IB),1356,0,1,1,1
+9th Ct and 2nd St W,1357,0,1,1,1
+9th Ct and Center St,1358,0,1,1,1
+8th Ave and 1st St N (IB),1359,0,1,1,1
+8th Ave and 2nd St N,1360,0,1,1,1
+8th Ave and 3rd St N (IB),1361,0,1,1,1
+8th Ave and 4th St N (IB),1362,0,1,1,1
+8th Ave and 5th St N (IB),1363,0,1,1,1
+8th Ave and 10th St N,1364,0,1,1,1
+8th Ave N and 12th St,1365,0,1,1,1
+7th Ave N and 13th St,1366,0,1,1,1
+7th Ave N and 14th St,1367,0,1,1,1
+7th Ave N and 15th St,1368,0,1,1,1
+7th Ave N and 16th St,1369,0,1,1,1
+16th St and 6th Ave N,1370,0,1,1,1
+4th Ave N & 17th St N,1371,0,1,1,1
+6th Ave S and 1st St S,1386,0,1,1,1
+Goldwire St & 10th Ave SW,1394,0,1,1,1
+Goldwire St SW & 7th Ave SW,1396,0,1,1,1
+Goldwire St & 6th Ave SW,1397,0,1,1,1
+18th St & 3rd Ave No,1425,0,1,1,1
+5th Ave & 20th St No,1426,0,1,1,1
+5TH AVE & 22ND ST,1427,0,1,1,1
+22nd St N and 4th Ave N,1428,0,1,1,1
+20th St & Morris Ave,1430,0,1,1,1
+20th St S and 1st Ave S,1431,0,1,1,1
+20th St S and 4th Ave S,1432,0,1,1,1
+20th St S and 5th Ave S,1433,0,1,1,1
+UABAND KIRKLIN CLINIC,1434,0,1,1,1
+20th St S and 7th Ave S,1435,0,1,1,1
+20th St & University Blvd,1436,0,1,1,1
+FIVE POINTS SOUTH,1437,0,1,1,1
+HIGHLAND & 21ST ST,1438,0,1,1,1
+20TH ST & 11 AVE SO,1468,0,1,1,1
+20th St S and 10th Ave S (IB),1469,0,1,1,1
+20th St S and University Blvd,1470,0,1,1,1
+20th St S and 6th Ave S,1471,0,1,1,1
+20th St S and 4th Ave S,1472,0,1,1,1
+20th St & Powell Ave,1473,0,1,1,1
+20th St S and Morris Ave (IB),1474,0,1,1,1
+1st Ave N and 19th St N,1475,0,1,1,1
+20th St S and Powell Ave (outbound),1476,0,1,1,1
+11th Ave S and 19th St S,1477,0,1,1,1
+18th St S and 11th Ave S,1478,0,1,1,1
+16th St S and 11th Ave S,1479,0,1,1,1
+15th St S and 11th Ave S,1480,0,1,1,1
+15th St S and 14th Ave S,1481,0,1,1,1
+15th St and 15th Ave S,1482,0,1,1,1
+15th St S and 16th Ave S,1483,0,1,1,1
+16th Ave S and 13th Pl,1484,0,1,1,1
+16th Ave S and 13th St,1485,0,1,1,1
+16th Ave S and 12th St,1486,0,1,1,1
+12TH AVE & 14TH PL,1487,0,1,1,1
+14th Ave S and 11th Pl,1488,0,1,1,1
+14th Ave S and 10th St,1489,0,1,1,1
+IDLEWILD CIRCLE,1490,0,1,1,1
+Idlewild Cir and 6th St S,1491,0,1,1,1
+19th Terrace and Greensprings Ave,1492,0,1,1,1
+Greensprings Ave and 4th Pl,1493,0,1,1,1
+Greensprings Hwy and 21st Ave S,1494,0,1,1,1
+Greensprings Hwy and Goodwill,1495,0,1,1,1
+Greensprings Hwy and 24th Ave S,1496,0,1,1,1
+Greensprings Hwy and O'Reilly Auto Parts,1497,0,1,1,1
+Valley Ave and Beacon Pkwy E,1498,0,1,1,1
+Beacon Pkwy E and TASC,1499,0,1,1,1
+Beacon Pkwy E and Beacon Pkwy W,1500,0,1,1,1
+Beacon Pkwy E and Valley Ave,1501,0,1,1,1
+Palisades Blvd and Palisades Dr,1502,0,1,1,1
+Oxmoor Rd  and Greensprings Hwy,1504,0,1,1,1
+Oxmoor Rd and Scott St,1505,0,1,1,1
+Oxmoor Rd and Edgeknoll St,1506,0,1,1,1
+OXMOOR ROAD & BARBER COURT,1507,0,1,1,1
+West Valley Ave and Robert Jemison Dr,1509,0,1,1,1
+Bagby Drive and Goodwin Crest Dr,1511,0,1,1,1
+Goodwin Crest Bldg,1512,0,1,1,1
+Goodwin Crest Dr and Bagby Dr,1513,0,1,1,1
+Bagby Dr and West Valley Ave,1514,0,1,1,1
+Valley Ave & Greensprings Hwy,1515,0,1,1,1
+Palisades Blvd near Speedy Cash,1516,0,1,1,1
+Beacon Pkwy W and Valley Ave,1519,0,1,1,1
+Beacon Pkwy E and Beacon Pkwy W,1520,0,1,1,1
+Beacon Pkwy and 500 Address,1521,0,1,1,1
+Beacon Pkwy E and 200 Address,1523,0,1,1,1
+Valley Ave and Greensprings Hwy,1525,0,1,1,1
+Greensprings Hwy and Goodwill (IB),1526,0,1,1,1
+Greensprings Hwy and 21st Ave (IB),1527,0,1,1,1
+Greensprings Ave and 4th Place (IB),1528,0,1,1,1
+Greensprings Ave and 19th Terr S,1529,0,1,1,1
+6th St S and Idlewild Cir,1530,0,1,1,1
+IDLEWILD CIRCLE (IB),1531,0,1,1,1
+10th St S and 14th Ave S,1532,0,1,1,1
+14th Ave and 11th Street,1533,0,1,1,1
+11th Place and 14th Ave,1534,0,1,1,1
+14th Ave S and 12th St,1535,0,1,1,1
+12th St S and 16th Ave S,1536,0,1,1,1
+16th Ave S and 13th St S,1537,0,1,1,1
+16th Ave S and 15th St,1538,0,1,1,1
+15th St S and 15th Ave,1539,0,1,1,1
+15th St S and 14th Ave,1540,0,1,1,1
+15th St S and 11th Ave,1541,0,1,1,1
+4th Ave S and R Arrington Jr Blvd,1542,0,1,1,1
+4th Ave S and 23rd St S,1543,0,1,1,1
+4th Ave S and 27th St S,1544,0,1,1,1
+4th Ave S and 29th St S,1545,0,1,1,1
+4th Ave S and 32nd St S,1546,0,1,1,1
+4th Ave S and 34th St S,1548,0,1,1,1
+3rd Ave S and 36th St S,1549,0,1,1,1
+3rd Ave S and 38th St,1550,0,1,1,1
+3rd Ave S and 39th St,1551,0,1,1,1
+3rd Ave S and 41st St,1552,0,1,1,1
+3rd Ave S and 42nd St S,1553,0,1,1,1
+3rd Ave S near Workshops Inc,1554,0,1,1,1
+3RD AVE SO & 43RD ST,1555,0,1,1,1
+3rd Ave S and 44th St S,1556,0,1,1,1
+3rd Ave S and 5th Ave S,1557,0,1,1,1
+3rd Ave S and 47th St S,1558,0,1,1,1
+5th Ave S and 48th St,1559,0,1,1,1
+5th Ave S and 50th St,1560,0,1,1,1
+5th Ave S and 53rd St,1561,0,1,1,1
+1st Ave S and 55th St,1562,0,1,1,1
+1st Ave S and 57th St,1563,0,1,1,1
+Georgia Rd and 59th St,1564,0,1,1,1
+Georgia Rd and 59th Way,1565,0,1,1,1
+Georgia Rd and 63rd St,1566,0,1,1,1
+Georgia Rd and 64th Pl,1567,0,1,1,1
+Georgia Rd and Brussels Ave,1568,0,1,1,1
+Georgia Rd and Gate City Elemen School,1569,0,1,1,1
+Georgia Rd and Glasglow Ave,1570,0,1,1,1
+Georgia Rd and Havre Ave,1571,0,1,1,1
+GEORGIA ROAD & KIMBERLY AVENUE,1574,0,1,1,1
+Kimberly Ave & 67th St S,1575,0,1,1,1
+Kimberly Ave & Joppa Ave,1576,0,1,1,1
+London Ave and 73rd St,1577,0,1,1,1
+Oporto Madrid Blvd and 73rd St,1578,0,1,1,1
+Oporto Madrid Blvd and 66th St,1579,0,1,1,1
+Oporto Madrid Blvd and Sunrise Dr,1580,0,1,1,1
+Montclair Rd and Oporto Way,1583,0,1,1,1
+Brussels Ave and Chester Ave,1598,0,1,1,1
+BRUSSELS CIRCLE & DUBLIN,1599,0,1,1,1
+664 Brussels Circle and Chester Ave,1600,0,1,1,1
+EASTWOOD WALMART,1607,0,1,1,1
+Oporto Madrid Blvd and Sunrise Dr,1608,0,1,1,1
+Oporto Madrid Blvd and 67th St S,1609,0,1,1,1
+73rd St S and Oporto Madrid Blvd (IB),1610,0,1,1,1
+London Ave and Higdon Rd,1611,0,1,1,1
+Georgia Rd and Interlaken Ave,1617,0,1,1,1
+Georgia Rd and Glasgow Ave (IB),1618,0,1,1,1
+Georgia Rd and Exeter Ave S,1619,0,1,1,1
+Georgia Rd and Brussels Ave (IB),1620,0,1,1,1
+Georgia Rd and 64th Pl S (IB),1621,0,1,1,1
+Georgia Rd and 63rd St S (IB),1622,0,1,1,1
+Georgia Rd and 61st St,1623,0,1,1,1
+Georgia Rd and 59th St S (IB),1624,0,1,1,1
+1st Ave S and 57th St S,1625,0,1,1,1
+1st Ave S and 55th St S (IB),1626,0,1,1,1
+1st Ave S and 53rd St,1627,0,1,1,1
+3rd Ave S and 50th St S,1628,0,1,1,1
+5th Ave S and 49th St,1629,0,1,1,1
+3rd Ave S and 48th St S,1630,0,1,1,1
+5th Ave S and 47th St S,1631,0,1,1,1
+5th Ave S and 45th St,1632,0,1,1,1
+3RD AVE S AND 43RD ST (IB),1633,0,1,1,1
+3rd Ave S and Workshops Inc (IB),1634,0,1,1,1
+3rd Ave S and 41st St S,1635,0,1,1,1
+3rd Ave S and 39th St S,1636,0,1,1,1
+3rd Ave S and 38th St S,1637,0,1,1,1
+3rd Ave S and 35th St S (Career Center),1638,0,1,1,1
+3rd  Ave and 34th St S (AIDB),1639,0,1,1,1
+3rd Ave S and 32nd St,1640,0,1,1,1
+3rd Ave and 30th St,1641,0,1,1,1
+3rd Ave S and 27th St,1642,0,1,1,1
+3rd Ave S and 24th St S,1643,0,1,1,1
+3rd Ave S and 23rd St S,1644,0,1,1,1
+18th St N and 6th Ave,1649,0,1,1,1
+8th Ave N and 19th St N,1650,0,1,1,1
+19th St N and 10th Ave N,1651,0,1,1,1
+19th St N Near 1201 Address,1652,0,1,1,1
+19th St N and 13th Ave N,1653,0,1,1,1
+11th Ave and 19th St N,1656,0,1,1,1
+11th Ave and 19th St,1691,0,1,1,1
+19th St N and 8th Ave N,1692,0,1,1,1
+8th Ave N & 28th St N,1695,0,1,1,1
+8th Ave N & 31st St N,1696,0,1,1,1
+31st St N and R Arrington Jr Blvd,1697,0,1,1,1
+R Arrington Jr Blvd & 34th St N,1698,0,1,1,1
+R Arrington Jr Blvd & 37th St N,1699,0,1,1,1
+R Arrington Jr Blvd & 39th St N,1700,0,1,1,1
+Richard Arrington Jr Blvd & Coosa St,1701,0,1,1,1
+R Arrington Jr Blvd & 41st St N,1702,0,1,1,1
+R Arrington Jr Blvd & 42nd Pl N,1703,0,1,1,1
+R Arrington Jr Blvd & 44th St N,1704,0,1,1,1
+R Arrington Jr Blvd & 44th Pl N,1705,0,1,1,1
+R Arrington Jr Blvd & 45th St N,1706,0,1,1,1
+R Arrington Jr & 46th St N,1707,0,1,1,1
+R Arrington Jr Blvd & 47th St N,1708,0,1,1,1
+R Arrington Jr Blvd & 48th St N,1709,0,1,1,1
+Richard Arrington Blvd and 48th St N (IB,1735,0,1,1,1
+Richard Arrington Blvd and 47th St N (IB,1736,0,1,1,1
+Richard Arrington Blvd and 46th St N (IB,1737,0,1,1,1
+Richard Arrington Blvd and 45th St N (IB,1738,0,1,1,1
+Richard Arrington Blvd and 44th Pl N (IB,1739,0,1,1,1
+Richard Arrington Blvd and 44th St N,1740,0,1,1,1
+Richard Arrington Blvd and 41st St N (IB,1741,0,1,1,1
+R Arrington Jr Blvd & 40th Pl St N,1742,0,1,1,1
+R Arrington Jr Blvd and Coosa St,1743,0,1,1,1
+R Arrington Jr Blvd and Appalachee St,1744,0,1,1,1
+R Arrington Jr Blvd N and 37th Pl,1745,0,1,1,1
+R Arrington Jr Blvd N and 36th Way,1746,0,1,1,1
+Richard Arrington Blvd and 34th St N (IB,1747,0,1,1,1
+31st St and 8th Ave N,1748,0,1,1,1
+8th Ave N nearside 30th St N,1749,0,1,1,1
+24th St N and 6th Ave N,1751,0,1,1,1
+24th St N and 4th Ave N (IB),1752,0,1,1,1
+5th Ave N and 24th St N,1754,0,1,1,1
+24th St N and 7th Ave N,1755,0,1,1,1
+24th St N and Richard Arrington Jr. Blvd,1756,0,1,1,1
+24th St and 11th Ave N,1757,0,1,1,1
+24th St and 12th Ave N,1758,0,1,1,1
+12th Ave N and 25th St N,1759,0,1,1,1
+12th Ave N and 27th St N,1760,0,1,1,1
+12th Ave N and 28th St N,1761,0,1,1,1
+12th Ave N and 29th St N,1762,0,1,1,1
+12th Ave N and 30th St N,1763,0,1,1,1
+12th Ave N and 31st St N,1764,0,1,1,1
+31st St N and 15th Ave N,1765,0,1,1,1
+15th Ave N and 32nd St N,1766,0,1,1,1
+15th Ave N and 33rd St N,1767,0,1,1,1
+Norwood Blvd and 34th St,1768,0,1,1,1
+Norwood Blvd and 35th St,1769,0,1,1,1
+Norwood Blvd and 36th St N,1770,0,1,1,1
+Norwood Blvd and Vanderbilt Rd,1771,0,1,1,1
+10TH AVE & COOSA ST,1773,0,1,1,1
+Coosa St and 11th Ave N,1774,0,1,1,1
+Coosa St and 12th Ave N,1775,0,1,1,1
+East Lake Blvd and Vanderbilt Rd,1776,0,1,1,1
+Vanderbilt Rd and 35th St N,1777,0,1,1,1
+Vanderbilt Rd and 37th Ave N,1778,0,1,1,1
+Vanderbilt Rd and 40th St N,1779,0,1,1,1
+41st Ave and 39th St N,1780,0,1,1,1
+41st Ave and 40th St N,1781,0,1,1,1
+41st Ave and 41st St N,1782,0,1,1,1
+41st Ave and 42nd St N,1783,0,1,1,1
+43RD ST & 43RD PLACE,1784,0,1,1,1
+43rd Pl and 44th Ave,1785,0,1,1,1
+44th Ave N and 43rd St,1786,0,1,1,1
+44th Ave N and 42nd St,1787,0,1,1,1
+42nd St N and 41st Ave N,1788,0,1,1,1
+41st Ave N and 40th Pl N,1789,0,1,1,1
+40th Pl and 43rd Ave,1790,0,1,1,1
+40th Pl and 44th Ave,1791,0,1,1,1
+40th Pl and 49th Ct N,1792,0,1,1,1
+49th Ct N and Jefferson Ave,1793,0,1,1,1
+Jefferson Ave and Cedar St,1794,0,1,1,1
+Jefferson Ave and Spring St,1795,0,1,1,1
+Jefferson Ave and Jackson St (By Conveni,1796,0,1,1,1
+Cedar St and Bell Ave,1797,0,1,1,1
+Cedar St and Fulton Ave,1798,0,1,1,1
+Cedar St and Jackson Blvd,1799,0,1,1,1
+Jackson Blvd and Hanover St,1800,0,1,1,1
+Jackson Blvd and Elm St,1801,0,1,1,1
+Jackson Blvd and Thomason Ave,1802,0,1,1,1
+Jackson Blvd and East Lake Blvd,1803,0,1,1,1
+Jackson Blvd and East Lake Blvd (IB),1805,0,1,1,1
+Jackson Blvd and Elm St,1806,0,1,1,1
+Jackson Blvd and Cedar St,1807,0,1,1,1
+49th Ct and 40th Pl N,1808,0,1,1,1
+40th Pl N and Hale Ave,1809,0,1,1,1
+41st Ave and 39th St N,1810,0,1,1,1
+Vanderbilt Rd and 40th Ave,1811,0,1,1,1
+Vanderbilt Rd and 37th Ave,1812,0,1,1,1
+Vanderbilt Rd and East Lake Blvd (IB),1813,0,1,1,1
+Coosa St and 12th Ave N (IB),1814,0,1,1,1
+Coosa St and 11th Ave N (IB),1815,0,1,1,1
+Vanderbilt Rd and 12th Ave N,1817,0,1,1,1
+Vanderbilt Rd and Norwood Blvd,1818,0,1,1,1
+Norwood Blvd and 36th St,1819,0,1,1,1
+Norwood Blvd and 35h St,1820,0,1,1,1
+Norwood Blvd and 34th St,1821,0,1,1,1
+Norwood Blvd and 33rd St,1822,0,1,1,1
+Norwood Blvd and 32nd St N,1823,0,1,1,1
+15th Ave N and 31st St,1824,0,1,1,1
+31st St N and 13th Ave N,1825,0,1,1,1
+31st St N and 12th Ave N,1826,0,1,1,1
+12th Ave N and 30th St,1827,0,1,1,1
+12th Ave N and 29th St,1828,0,1,1,1
+12th Ave N and 27th St,1829,0,1,1,1
+12th Ave N and Carraway Blvd (Rally's),1830,0,1,1,1
+12th Ave N and 24th St N,1831,0,1,1,1
+24th St N and 11th Ave N (IB),1832,0,1,1,1
+6th Ave N and 24th St N,1833,0,1,1,1
+18th St N and 7th Ave,1834,0,1,1,1
+8th Ave and R Arrington Jr Blvd,1835,0,1,1,1
+8th Ave and 22nd St N,1836,0,1,1,1
+24th St N and 8th Ave N,1837,0,1,1,1
+Carraway Blvd and 12th Ave N,1838,0,1,1,1
+Carraway Blvd and 15th Ave N,1839,0,1,1,1
+Carraway Blvd and 16th Ave N,1840,0,1,1,1
+Carraway Blvd and 17th Ave N,1841,0,1,1,1
+Carraway Blvd and 19th Ave N,1842,0,1,1,1
+Carraway Blvd and 21st Ave N,1843,0,1,1,1
+Carraway Blvd and Finley Blvd,1844,0,1,1,1
+30TH AVENUE & 27TH ST,1845,0,1,1,1
+27th St N and 31st Ave N,1846,0,1,1,1
+31st Ave and 28th St N,1847,0,1,1,1
+28th St and 30th Ave N,1848,0,1,1,1
+29th Ave and 29th St N,1849,0,1,1,1
+29th Ave and 30th St N,1850,0,1,1,1
+29th Ave and Shuttleworth Dr.,1852,0,1,1,1
+29th Ave and 33rd St,1853,0,1,1,1
+33rd St and 27th Court N,1854,0,1,1,1
+33rd St and 27th Ave N,1855,0,1,1,1
+34th St and 28th Ave N,1856,0,1,1,1
+34th St and 29th Ave N,1857,0,1,1,1
+34th St and 31st Ave N,1858,0,1,1,1
+34th St and 32nd Ave N,1859,0,1,1,1
+34th St and 33rd Ave N,1860,0,1,1,1
+33rd Ave and 33rd Pl N,1861,0,1,1,1
+33rd Ave and 32nd Pl N,1862,0,1,1,1
+33rd Ave and Shuttleworth Dr.,1863,0,1,1,1
+Shuttleworth Dr and 33rd Terrace N,1864,0,1,1,1
+Shuttleworth Dr. and 32nd Pl N,1865,0,1,1,1
+Shuttleworth Dr. and 33rd St N,1866,0,1,1,1
+Shuttleworth and 33rd Pl N,1867,0,1,1,1
+Shuttleworth and 34th Terrace N,1868,0,1,1,1
+Shuttleworth and 41st St N,1869,0,1,1,1
+43rd Ave and 36th St N,1870,0,1,1,1
+43RD AVENUE & 37TH ST,1871,0,1,1,1
+37th St and 42nd Ave,1872,0,1,1,1
+42nd Ave and 36th St N,1873,0,1,1,1
+42nd Ave and Shuttleworth Dr.,1874,0,1,1,1
+Shuttleworth Dr. and 34th Pl N,1875,0,1,1,1
+Shuttlesworth Dr and 33rd St N,1876,0,1,1,1
+Shuttleworth Dr. and 33rd Ave N,1877,0,1,1,1
+33rd Ave N and 32nd St N,1878,0,1,1,1
+33rd Ave N and 32nd Pl N,1879,0,1,1,1
+34th St N and 31st Ave N,1880,0,1,1,1
+34th St N and 28th Ave N,1881,0,1,1,1
+34th St and 27th Ave N,1882,0,1,1,1
+33rd St and 28th Ave N,1883,0,1,1,1
+29th Ave and 32nd St N,1884,0,1,1,1
+29th Ave N and 30th St N,1886,0,1,1,1
+29th Ave N and 29th St N,1887,0,1,1,1
+28th St N and 30th Ave N (IB),1888,0,1,1,1
+31st Ave N and Birmingham Towers,1889,0,1,1,1
+27th St and 31st Ave N.,1890,0,1,1,1
+27th St N and 30th Ave N,1891,0,1,1,1
+Carraway Blvd and Finley Blvd (IB),1892,0,1,1,1
+Carraway Blvd and 21st Ave N (IB),1893,0,1,1,1
+Carraway Blvd and 19th Ave N (IB),1894,0,1,1,1
+Carraway Blvd and 16th Ave N (IB),1895,0,1,1,1
+Carraway Blvd and 12th Ave N (IB),1896,0,1,1,1
+12th Ave N and 25th St N (IB),1897,0,1,1,1
+24th Street and Richard Arrington Blvd,1898,0,1,1,1
+8TH AVE & 24TH ST,1899,0,1,1,1
+1st Ave and 66th St N,1912,0,1,1,1
+1ST AVENUE & 68TH ST,1913,0,1,1,1
+ROEBUCK SHOPPING CENTER,1925,0,1,1,1
+Pkwy East and Orchard Dr,1926,0,1,1,1
+Pkwy East and Crow Dr,1927,0,1,1,1
+Huffman Rd farside Roebuck Dr,1928,0,1,1,1
+Huffman Rd Near Cornerstone School (outb,1929,0,1,1,1
+Huffman Rd and Springville Rd,1930,0,1,1,1
+Huffman Rd and Centerpoint Pkwy (Jet Pep,1931,0,1,1,1
+Centerpoint Pkwy and Cheyenne Blvd,1932,0,1,1,1
+Centerpoint Pkwy and 13th Ave NE,1933,0,1,1,1
+Centerpoint Pkwy and 14th Ave NE,1934,0,1,1,1
+Centerpoint Pkwy and Lake Dr,1935,0,1,1,1
+Centerpoint Pkwy and 15th Terrace NE,1936,0,1,1,1
+Centerpoint Pkwy and 16th Ave NE (near S,1937,0,1,1,1
+Centerpoint Pkwy and Polly Reed Rd,1938,0,1,1,1
+Centerpoint Pkwy and 19th Ct NE,1939,0,1,1,1
+Centerpoint Pkwy and 21st Ave NE,1940,0,1,1,1
+CENTERPOINT PKWY & 23RD AVE,1941,0,1,1,1
+23rd Ave NW and 3rd St NW,1942,0,1,1,1
+23rd Ave NW and 4th St NW,1943,0,1,1,1
+23rd Ave NW and 5th Pl NW,1944,0,1,1,1
+23rd Ave NW and 7th St,1945,0,1,1,1
+23rd Ave NW and Carson Rd,1946,0,1,1,1
+Carson Rd and 23rd Terrace NW,1947,0,1,1,1
+Carson Rd and 24th Ave NW,1948,0,1,1,1
+JEFFERSON STATE COLLEGE,1949,0,1,1,1
+Sunhill Rd and 7th St NW,1950,0,1,1,1
+Sunhill Rd and 6th St NW,1951,0,1,1,1
+Sunhill Rd and 5th Pl NW,1952,0,1,1,1
+Sunhill Rd and 4th St NW,1953,0,1,1,1
+25th Ave NW and 1st Pl NW,1954,0,1,1,1
+25th Ave NW and Centerpoint Pkwy,1955,0,1,1,1
+Centerpoint Pkwy and 23rd Terrace NW,1956,0,1,1,1
+23RD AVE & CENTERPOINT PKWY,1957,0,1,1,1
+Centerpoint Parkway and 22nd Ave NW,1958,0,1,1,1
+Centerpoint Pkwy and 20th Ave NW,1959,0,1,1,1
+Centerpoint Parkway and Polly Reed Rd (I,1960,0,1,1,1
+Centerpoint Pkwy and 1st St (Applebee's),1961,0,1,1,1
+Centerpoint Parkway and Lake Drive (IB),1962,0,1,1,1
+Centerpoint Pkwy and 14th Ave NW (Cathed,1963,0,1,1,1
+Centerpoint Parkway and 13th Ave NE (IB),1964,0,1,1,1
+Centerpoint Pkwy and Hiawatha Dr,1965,0,1,1,1
+Centerpoint Pkwy and Huffman Rd,1966,0,1,1,1
+Huffman Rd and Springville Rd,1967,0,1,1,1
+Huffman Rd and Cornerstone Inbound,1968,0,1,1,1
+Roebuck Dr and Huffman Rd,1969,0,1,1,1
+Parkway East and Gene Reed Rd,1970,0,1,1,1
+Pkwy East Near Burger King,1971,0,1,1,1
+Parkway East and Red Lane Rd,1972,0,1,1,1
+Red Lane Rd and Aaron Dr,1973,0,1,1,1
+RED LANE ROAD AND WALMART,1974,0,1,1,1
+1st Ave N and 68th St N (IB),1985,0,1,1,1
+66th St N and 1st Ave N,1986,0,1,1,1
+1st Ave N and 57th St,2017,0,1,1,1
+1st Ave N and 60th St N,2019,0,1,1,1
+1st Ave N and 64th St N,2020,0,1,1,1
+1st Ave N and 65th St N,2021,0,1,1,1
+68th St S and Division Ave,2022,0,1,1,1
+68th St S and 1st Ave S,2023,0,1,1,1
+2nd Ave S and 68th St,2024,0,1,1,1
+2nd Ave S and 70th St S,2025,0,1,1,1
+2nd Ave S and 71st St S,2026,0,1,1,1
+2nd Ave S and 73rd Ave S,2027,0,1,1,1
+2nd Ave S and Oporto Madrid Blvd,2028,0,1,1,1
+2nd Ave S near Village Market,2029,0,1,1,1
+2nd Ave S and 78th St,2030,0,1,1,1
+2nd Ave S and 79th St,2031,0,1,1,1
+2nd Ave S and 81st St S,2032,0,1,1,1
+2nd Ave S and 82nd St,2033,0,1,1,1
+85th St S and 2nd Ave S,2038,0,1,1,1
+Red Oak Rd and Pkwy East,2039,0,1,1,1
+Pkwy East and 89th St N,2040,0,1,1,1
+Pkwy East and Roebuck Blvd,2041,0,1,1,1
+Parkway East and 4th Ave S,2042,0,1,1,1
+Pkwy East and Roebuck Blvd (Post Office),2043,0,1,1,1
+Parkway East and Shopping Center Dr,2044,0,1,1,1
+RED LANE & SHOPPING CENTER,2045,0,1,1,1
+Red Lane Rd and Aaron Dr (Walmart),2046,0,1,1,1
+Parkway East and Planet Fitness,2048,0,1,1,1
+Parkway East and Roebuck Blvd,2051,0,1,1,1
+1st Ave N and 87th St N,2052,0,1,1,1
+85th St S and 2nd Ave S (IB),2053,0,1,1,1
+2nd Ave S and 82nd St,2057,0,1,1,1
+2ND AVE SO & 80TH ST,2058,0,1,1,1
+2nd Ave S and 79th St,2059,0,1,1,1
+2nd Ave S and 78th St,2060,0,1,1,1
+2nd Ave S and Oporto Madrid Blvd (IB),2061,0,1,1,1
+2nd Ave S and 76th St,2062,0,1,1,1
+2nd Ave S and 73rd St,2063,0,1,1,1
+2nd Ave S and 71st St,2064,0,1,1,1
+2nd Ave S and 70th St,2065,0,1,1,1
+2nd Ave S and 68th St,2066,0,1,1,1
+68th St S and 1st Ave S (IB),2067,0,1,1,1
+68th St S and Division Ave (IB),2068,0,1,1,1
+1st Ave N and 65th St N,2069,0,1,1,1
+1st Ave N and 60th St N,2070,0,1,1,1
+1st Ave N and 59th St N,2071,0,1,1,1
+20th St S and 3rd Ave S,2084,0,1,1,1
+Highland Ave & 20th St So,2085,0,1,1,1
+Highland Ave and R Arrington Jr Blvd,2086,0,1,1,1
+VESTAVIA CITY CENTER,2087,0,1,1,1
+HIGHWAY 31 SO & MCDONALDS,2088,0,1,1,1
+Hwy 31 and Vesthaven Rd,2089,0,1,1,1
+VESTAVIA-WALMART,2090,0,1,1,1
+Hwy 31 and Massey Rd,2091,0,1,1,1
+Hwy 31 and Vestavia Pkwy,2092,0,1,1,1
+ARBY'S-MCGUIRE,2093,0,1,1,1
+Hwy 31 and Southland Drive,2094,0,1,1,1
+Hwy 31 and Old Columbiana Rd (Hoover Vil,2095,0,1,1,1
+HOOVER COURT,2096,0,1,1,1
+Hwy 31 and New Patton Chapel Rd (Hoover,2097,0,1,1,1
+GALLERIA,2098,0,1,1,1
+Lorna Rd Nearside Data Dr. (Best Buy),2099,0,1,1,1
+Lorna Rd and Centennial Drive,2100,0,1,1,1
+Lorna Rd and Lornaridge Lane (Jacks),2101,0,1,1,1
+LORNA TOWN SQUARE,2102,0,1,1,1
+Lorna Rd and Little Valley Rd,2103,0,1,1,1
+Hwy 31 and Buena Vista Dr. (Quality Inn),2104,0,1,1,1
+OLD TOWNE PLAZA,2105,0,1,1,1
+Hwy 31 and Massey Rd (IB),2106,0,1,1,1
+Hwy 31 near Neighborhood Walmart,2107,0,1,1,1
+Hwy 31 and Old Montgomery Hwy (Sprouts),2108,0,1,1,1
+Canyon Rd and Hwy 31,2109,0,1,1,1
+Hwy 31 and Kentucky Ave,2110,0,1,1,1
+Highland Ave and 21st Pl S,2111,0,1,1,1
+Highland and RAJ Blvd,2112,0,1,1,1
+20th St S and 3rd Ave S,2113,0,1,1,1
+4th Ave N & 17th St N,2114,0,1,1,1
+4th Ave N & 16th St N,2115,0,1,1,1
+4th Ave N & 13th St N,2117,0,1,1,1
+4th Ave N & 11th St N,2118,0,1,1,1
+4th Ave N & 9th St N,2119,0,1,1,1
+Graymont Ave N & 7th St N,2121,0,1,1,1
+Graymont Ave N & 6th St N,2122,0,1,1,1
+Graymont Ave N & 4th St N,2123,0,1,1,1
+Graymont Ave N & 3rd St N,2124,0,1,1,1
+Graymont Ave N & 1st St N,2125,0,1,1,1
+Graymont Ave N & Center St,2126,0,1,1,1
+Graymont Ave and 3rd St W,2128,0,1,1,1
+Graymont Ave & 5th St W,2129,0,1,1,1
+Graymont Ave & 7th St W,2131,0,1,1,1
+Graymont Ave & Arkadelphia Rd,2132,0,1,1,1
+Graymont Ave & 10th St W,2133,0,1,1,1
+Graymont Ave & 12th St W,2134,0,1,1,1
+Graymont Ave & 15th St,2136,0,1,1,1
+Graymont Ave & 16th St,2137,0,1,1,1
+Pike Rd and Decatur Ave,2139,0,1,1,1
+Pike Rd and Cullman Ave (IB),2171,0,1,1,1
+Pike Rd and Decatur Ave (IB),2172,0,1,1,1
+Pike Rd and Eufaula Ave,2173,0,1,1,1
+Graymont Ave and 1637 address,2174,0,1,1,1
+Graymont Ave and 16th St W,2175,0,1,1,1
+Graymont Ave & Bush Blvd,2177,0,1,1,1
+Graymont Ave and 12th St W,2178,0,1,1,1
+Graymont Ave and 11th St W,2179,0,1,1,1
+GRAYMONT AND PRINCETON PKWY,2181,0,1,1,1
+Graymont Ave and 7th St,2182,0,1,1,1
+Graymont Ave and 5th Pl,2183,0,1,1,1
+Graymont Ave and 3rd St,2184,0,1,1,1
+Graymont Ave and Jasper Rd (Elyton Villa,2185,0,1,1,1
+Graymont Ave and Center St (IB),2186,0,1,1,1
+Graymont Ave and 1st St N (IB),2187,0,1,1,1
+Graymont Ave and 2nd St N,2188,0,1,1,1
+Graymont Ave and 4th St N (IB),2189,0,1,1,1
+Graymont Ave and 6th St N (IB),2190,0,1,1,1
+Graymont Ave and 9th St N (IB),2191,0,1,1,1
+5th Ave N and 12th St N,2192,0,1,1,1
+5th Ave N and 14th St N,2193,0,1,1,1
+5th Ave N and 15th St N,2194,0,1,1,1
+18th St S and 27th Ave S,2195,0,1,1,1
+WILDWOOD WALMART,2210,0,1,1,1
+Lakeshore Pkwy and Wildwood Pkwy,2212,0,1,1,1
+Lakeshore Pkwy and Wildwood Cir,2213,0,1,1,1
+Lakeshore Pkwy and John Carroll Dr,2214,0,1,1,1
+Lakeshore Pkwy and West Oxmoor Rd,2215,0,1,1,1
+London Pkwy and Fortis College,2217,0,1,1,1
+London Pkwy and Lakeshore Pkwy,2218,0,1,1,1
+UNITED CEREBRAL PALSY,2219,0,1,1,1
+Wenonah Oxmoor Rd Near Precision Grindin,2220,0,1,1,1
+Wenonah Oxmoor Rd and Ostlin Dr,2221,0,1,1,1
+Wenonah Oxmoor Rd and WebBCircle,2222,0,1,1,1
+Wenonah Oxmoor Rd and Goss St,2223,0,1,1,1
+Wenonah Oxmoor Rd and Cammack Rd,2224,0,1,1,1
+Wenonah Oxmoor Rd and Oxmoor Pl,2225,0,1,1,1
+Wenonah Oxmoor Rd and Tom Martin Dr,2226,0,1,1,1
+Tom Martin Dr and Media Service Bldg,2227,0,1,1,1
+INTERNAL REVENUE SERVICE,2228,0,1,1,1
+Tom Martin Dr Near 757 Address,2229,0,1,1,1
+Tom Martin Dr and Lakeshore Pkwy,2230,0,1,1,1
+Lakeshore Pkwy and West Oxmoor Rd (IB),2231,0,1,1,1
+John Carroll Dr and Lakeshore Pkwy,2232,0,1,1,1
+Lakeshore Pkwy and Wildwood Cir,2233,0,1,1,1
+INDUSTRIAL LANE BOOKS A MILLION,2234,0,1,1,1
+28TH AVE & 18TH ST,2251,0,1,1,1
+19th St N and 14th Ave N,2252,0,1,1,1
+19th St N and 14th Ct N,2253,0,1,1,1
+14th Ct N and 18th St N,2254,0,1,1,1
+18th Ave N Midblock 16th St and 15th St,2255,0,1,1,1
+16th St N and 16th Ct,2256,0,1,1,1
+FINLEY BYPASS & 16TH STREET,2258,0,1,1,1
+16th St N and 25th Ave N,2259,0,1,1,1
+16th St N and 26th Ave N,2260,0,1,1,1
+16th St N and 29th Ave N,2261,0,1,1,1
+16th St N and 30th Ave N,2262,0,1,1,1
+16th St N and 33rd St N,2263,0,1,1,1
+4th St W and 34th Ave W,2264,0,1,1,1
+4th St W and 36th Terrace,2265,0,1,1,1
+4th St W and 37th Court W,2266,0,1,1,1
+4th St W and 38th St,2267,0,1,1,1
+38th Ave W and 2nd St W,2268,0,1,1,1
+38th Ave W and 1st Pl W,2269,0,1,1,1
+1st St W and 39th Ave W,2270,0,1,1,1
+40th Ave and Center St,2271,0,1,1,1
+Daniel Payne Hwy and Church St,2272,0,1,1,1
+Daniel Payne Dr and 24th St N,2273,0,1,1,1
+24th St N and 39th Ct N,2274,0,1,1,1
+24th St N and 39th Ave N,2275,0,1,1,1
+24th St N and 36th Ave N,2276,0,1,1,1
+24th St N and 35th Ave N,2277,0,1,1,1
+24th St N and 33rd Ave N,2278,0,1,1,1
+24th St N and 32nd Ave N,2279,0,1,1,1
+24th St N and 31st Ave N,2280,0,1,1,1
+30th Ave N and 25th St N,2281,0,1,1,1
+27th St N and 34th Ave N,2282,0,1,1,1
+27th St N and 35th Ave N,2283,0,1,1,1
+35th Ave N and 28th St N,2284,0,1,1,1
+35th Ave N and 28th Pl N,2285,0,1,1,1
+29th St N and 40th Ave N,2286,0,1,1,1
+29th St N and 41st Ave N,2287,0,1,1,1
+42nd Ave N and 29th Pl N,2288,0,1,1,1
+42nd Ave and 30th St N,2289,0,1,1,1
+29th St N and 40th Ave N,2297,0,1,1,1
+35th Ave N and 28th St N,2298,0,1,1,1
+27th St N and 34th Ave N,2299,0,1,1,1
+27th St N and 32nd Ave N,2300,0,1,1,1
+30th Ave N and 24th St N,2301,0,1,1,1
+24th St N and 32nd St N,2302,0,1,1,1
+24th St N and 34th Ave N,2303,0,1,1,1
+24th St N and 35th St N,2304,0,1,1,1
+24th St and 39th Ave N,2305,0,1,1,1
+24th St N and 39th Court N (IB),2306,0,1,1,1
+Daniel Payne Ct and Trax Dr,2307,0,1,1,1
+40th Ave W and Center St,2308,0,1,1,1
+1st St W and 39th Ave,2309,0,1,1,1
+1st St W and 38th Ave,2310,0,1,1,1
+38th Ave W and 2nd St W (IB),2311,0,1,1,1
+38th Ave W and 4th St W,2312,0,1,1,1
+4th St W and 37th Ct W,2313,0,1,1,1
+4th St W and 3rd St W,2314,0,1,1,1
+4th St W and 35th Ave W,2315,0,1,1,1
+4th St and 34th Ave W,2316,0,1,1,1
+33rd Ave N and 16th St N,2317,0,1,1,1
+16th St N and 30th Ave N,2318,0,1,1,1
+16th St N and 27th Ave N,2319,0,1,1,1
+16th St N and 26th Ave N,2320,0,1,1,1
+16th St N and 24th Ave N,2321,0,1,1,1
+16th St and Finley Blvd,2322,0,1,1,1
+16th St N and 19th Ave N,2323,0,1,1,1
+16th St N and 16th Ct N,2324,0,1,1,1
+18th St N and 15th Ave N (IB),2325,0,1,1,1
+18th St N and 14th Ct N,2326,0,1,1,1
+14th Ct N and 19th Ave N,2327,0,1,1,1
+19th St N and 14th Ave N (IB),2328,0,1,1,1
+19th St N and 13th Ave N,2329,0,1,1,1
+Ensley 5 Points W Ave & Warrior Rd,2342,0,1,1,1
+Ave Q & Warrior Rd,2345,0,1,1,1
+Ave P & Warrior Rd,2346,0,1,1,1
+Ave O & Warrior Rd,2347,0,1,1,1
+Ave N & Warrior Rd,2348,0,1,1,1
+Ave L & 40th St,2349,0,1,1,1
+Ave K & 40th St,2350,0,1,1,1
+Court I & 40th St,2351,0,1,1,1
+52nd St and Ave D,2361,0,1,1,1
+Ave D & 54th St,2362,0,1,1,1
+55th St and Ave E,2363,0,1,1,1
+Myron Massey Blvd & 55th Pl,2364,0,1,1,1
+Myron Massey Blvd & 54th St (Miles Colle,2365,0,1,1,1
+Myron Massey Blvd & 60th St,2366,0,1,1,1
+Western Hills Mall (IB),2381,0,1,1,1
+Terrace Ct and Ave D,2382,0,1,1,1
+66th St and Ave C (IB),2385,0,1,1,1
+Myron Massey Blvd and 55 St (IB),2391,0,1,1,1
+55th St and Ave D,2395,0,1,1,1
+55th St and Ave C,2396,0,1,1,1
+Ave C and 52nd St (IB),2397,0,1,1,1
+Ave C and Valley Rd,2398,0,1,1,1
+Ave K & 40th St,2406,0,1,1,1
+Ave M & 40th St,2407,0,1,1,1
+Ave N & Warrior Rd,2408,0,1,1,1
+Ave O & Warrior Rd,2409,0,1,1,1
+Ave P & Warrior Rd,2410,0,1,1,1
+Terrace R & Warrior Rd,2411,0,1,1,1
+Ave T & Warrior Rd,2412,0,1,1,1
+20th St S and 12th Ave S,2428,0,1,1,1
+20th St S and 13th Ave S,2429,0,1,1,1
+20th St S and 14th Ave S,2430,0,1,1,1
+R.A.J. Blvd and 16th Ave S,2431,0,1,1,1
+R Arrington Jr Blvd and Valley Ave,2433,0,1,1,1
+R.A.J. Blvd and Rosedale Dr,2434,0,1,1,1
+18th St S and 29th Ave S,2435,0,1,1,1
+18th St. S and Oxmoor Rd,2436,0,1,1,1
+Oxmoor Rd and Firefighter Ln,2437,0,1,1,1
+Oxmoor Rd and Cook St.,2438,0,1,1,1
+Oxmoor Rd and Independence Dr.,2439,0,1,1,1
+BROOKWOOD MALL,2441,0,1,1,1
+Brookwood Blvd and Brookwood Med Cntr Dr,2442,0,1,1,1
+BROOKWOOD HOSPITAL,2443,0,1,1,1
+Independence Dr. and Oxmoor Rd.,2446,0,1,1,1
+18th St S and 27th Ave,2447,0,1,1,1
+18th St S and Rosedale Dr,2448,0,1,1,1
+R.A.J. Blvd. and 21st Ave S,2449,0,1,1,1
+14TH AVE S & 20TH ST,2450,0,1,1,1
+3rd Ave N and 2nd St N,2494,0,1,1,1
+3rd Ave W and Center St,2495,0,1,1,1
+3rd Ave W and 1st St W,2496,0,1,1,1
+3rd Ave W and 3rd St,2497,0,1,1,1
+3rd Ave W and 6th St W,2498,0,1,1,1
+3rd Ave W and Princeton Pkwy,2499,0,1,1,1
+3rd Ave W and 11th St W,2500,0,1,1,1
+3rd Ave W and 15th St,2501,0,1,1,1
+3rd Ave W and 17th St,2502,0,1,1,1
+3rd Ave and Fayette Ave,2503,0,1,1,1
+3rd Ave W and 30th St,2504,0,1,1,1
+Bess Rd and LomBAve,2505,0,1,1,1
+Bessemer Rd and Ensley Ave (RTE 45),2507,0,1,1,1
+Bess Rd and Ave V,2508,0,1,1,1
+Bessemer Rd and Ave U,2509,0,1,1,1
+Bess Rd and Ave T,2510,0,1,1,1
+Bessemer Rd and Court S,2511,0,1,1,1
+Bess Rd and Terrace R,2512,0,1,1,1
+Bess Rd and Ave Q,2513,0,1,1,1
+Bessemer Rd and Ave P,2514,0,1,1,1
+Bessemer Rd and Court O,2515,0,1,1,1
+Bess Rd and Ave O,2516,0,1,1,1
+Birwood Rd & Western Hill,2527,0,1,1,1
+Aaron Aronov Dr and Bessemer Super Hwy,2529,0,1,1,1
+Bessemer Super Hwy and Grant St,2530,0,1,1,1
+Bessemer Super Hwy and JCCEO Bldg,2531,0,1,1,1
+BESSEMER SUPER HWY VALHALLA,2532,0,1,1,1
+Bessemer Super Hwy and Wilkes Blvd,2533,0,1,1,1
+Bessemer Super Hwy and Roosevelt St,2534,0,1,1,1
+Bessemer Super Hwy and Harmer St,2535,0,1,1,1
+9th Ave and Harmony Dr,2536,0,1,1,1
+Bessemer Super Hwy and 33rd St,2537,0,1,1,1
+Bessemer Super Hwy and 28th St,2538,0,1,1,1
+Bessemer Super Hwy and 27th St,2539,0,1,1,1
+Bessemer Super Hwy and 24th St,2540,0,1,1,1
+Bessemer Super Hwy and 22nd St,2541,0,1,1,1
+4TH AVE & 18TH ST BESSEMER,2542,0,1,1,1
+4th Ave and 13th St,2543,0,1,1,1
+4TH AVE & 11TH ST JONESBORO,2544,0,1,1,1
+4TH AVE & 9TH ST JONESBORO,2545,0,1,1,1
+9th St Nearside 2nd Ave,2546,0,1,1,1
+9th St Nearside Alabama Ave,2547,0,1,1,1
+9th St Nearside Hall Ave,2548,0,1,1,1
+9th St Nearside Clarendon,2549,0,1,1,1
+9th St Nearside Dartmouth,2550,0,1,1,1
+Fairfax Nearside 8th St,2551,0,1,1,1
+Fairfax Nearside Bryant St,2552,0,1,1,1
+Fairfax Nearside Center St,2553,0,1,1,1
+Fairfax Nearside Ray St,2554,0,1,1,1
+FAIRFAX & OWENS,2555,0,1,1,1
+Owen Ave and Ray St,2556,0,1,1,1
+Owen Ave Nearside Center St,2557,0,1,1,1
+Center St Nearside Ash Ave,2558,0,1,1,1
+Center St Nearside Norwood Ave,2559,0,1,1,1
+Center St Nearside Chestnut Ave,2560,0,1,1,1
+1st St Farside Alabama Ave,2561,0,1,1,1
+1st St N and 2nd Ave N,2562,0,1,1,1
+4th Ave Nearside Lakeridge Ave,2563,0,1,1,1
+4th St Nearside 3rd St,2564,0,1,1,1
+4th St Nearside 5th St,2565,0,1,1,1
+4th St Nearside 7th St,2566,0,1,1,1
+4th Ave N and 10th St,2567,0,1,1,1
+4th St Nearside 11th St,2568,0,1,1,1
+4th St Nearside 13th St,2569,0,1,1,1
+4th Ave & 16th St Bessemer,2570,0,1,1,1
+4th Ave & 17th St Bessemer,2571,0,1,1,1
+17th St & 1st Ave Bessemer,2572,0,1,1,1
+1ST AVE & 19TH ST BESSEMER,2573,0,1,1,1
+19th St and 2nd Ave No,2574,0,1,1,1
+19th St N and 9th Ave N,2575,0,1,1,1
+9th St and 23rd St,2576,0,1,1,1
+9th Ave N and 24th St,2577,0,1,1,1
+9th St and 26th St,2578,0,1,1,1
+9th St and 28th St,2579,0,1,1,1
+9th St and 32nd St,2580,0,1,1,1
+9th St and 33rd St,2581,0,1,1,1
+9th St and 5th St,2582,0,1,1,1
+9th St and Selma Rd,2583,0,1,1,1
+9th St and Brewer Ave,2584,0,1,1,1
+Bessemer Super Hwy and Jesse Owens Ave,2585,0,1,1,1
+Bessemer Super Hwy and Malcolm Ave,2586,0,1,1,1
+Bess Super Hwy and Wilkes Blvd (IB),2588,0,1,1,1
+Bess Super Hwy and Cairo Ave,2589,0,1,1,1
+Bess Super Hwy and Jcceo (IB),2590,0,1,1,1
+Bess Super Hwy and Grant St (IB),2591,0,1,1,1
+Bessemer Rd and Ave O,2601,0,1,1,1
+Bess Rd and Court O (IB),2602,0,1,1,1
+Bess Rd and Ave P Ens,2603,0,1,1,1
+Bess Rd and Ave R,2604,0,1,1,1
+Bessemer Rd and Terrace R,2605,0,1,1,1
+Bess Rd and Ave S,2606,0,1,1,1
+Bess Rd and Terrace S,2607,0,1,1,1
+Bessemer Rd and Ave T,2608,0,1,1,1
+Bessemer Rd and Ave V,2609,0,1,1,1
+Bessemer Rd and Ensley Ave (45 IB),2610,0,1,1,1
+Bessemer Rd and LomBAve,2611,0,1,1,1
+3rd Ave W and Fayette St,2612,0,1,1,1
+3rd Ave W and 15th Street West,2613,0,1,1,1
+3rd Ave West and 11th Street West,2614,0,1,1,1
+3rd Ave W and 9th St,2615,0,1,1,1
+3rd Ave W and Princeton Pkwy (IB),2616,0,1,1,1
+3rd Ave W and 6th St W,2617,0,1,1,1
+3rd Ave W and 3rd St W,2618,0,1,1,1
+3RD AVE & CENTER ST,2619,0,1,1,1
+3rd Ave N and 4th St,2620,0,1,1,1
+3rd Ave N and 5th St,2621,0,1,1,1
+3rd Ave N and 7th St,2622,0,1,1,1
+DENNISON & MARTIN LUTHER KING,2634,0,1,1,1
+MLK Jr Dr and Mason Ave,2635,0,1,1,1
+MLK Jr Dr and Montevallo Rd,2636,0,1,1,1
+Mayfield Ave and 12th Pl,2637,0,1,1,1
+Mayfield Ave and 13th Way SW,2638,0,1,1,1
+Mayfield Ave and 14th St SW,2639,0,1,1,1
+14th Pl SW and 1445 Address,2640,0,1,1,1
+ARTHUR SHORES & HUGH DENMAN,2641,0,1,1,1
+16th St W and 1562 Address,2642,0,1,1,1
+Jackson Ave and 16th St SW,2643,0,1,1,1
+Jackson Ave and 15th St SW,2644,0,1,1,1
+Jackson Ave and 14th Way SW,2645,0,1,1,1
+Matt Leonard Dr and 15th St,2646,0,1,1,1
+Matt Leonard Dr and 16th Pl SW,2647,0,1,1,1
+Matt Leonard Dr and 16th Way SW,2648,0,1,1,1
+Matt Leonard Dr and 17th Pl SW,2649,0,1,1,1
+Matt Leonard Dr and Ishkooda Rd,2650,0,1,1,1
+Tempest Dr and Century Dr,2651,0,1,1,1
+ELECTRA & GOLDENPINES,2652,0,1,1,1
+Electra Dr and Tempest Dr,2653,0,1,1,1
+Tempest Dr & Ishkooda Rd,2654,0,1,1,1
+Matt Leonard Dr and 17th Place SW,2655,0,1,1,1
+Matt Leonard Dr and 16th Way SW (IB),2656,0,1,1,1
+Matt Leonard Dr and 16th Place SW,2657,0,1,1,1
+Matt Leonard Dr and 15th St,2658,0,1,1,1
+Jackson Ave & 14th Way SW,2659,0,1,1,1
+Jackson Ave & 15th Pl SW,2660,0,1,1,1
+16th St SW & A Shores Dr,2661,0,1,1,1
+16th St SW & 1552 Adress,2662,0,1,1,1
+Hugh Denman and Arthur Shores,2663,0,1,1,1
+Mayfield Ave & 14th Pl SW,2665,0,1,1,1
+Mayfield Ave and 14th St SW,2666,0,1,1,1
+Mayfield Ave and 13th Way SW (IB),2667,0,1,1,1
+Mayfield Ave and 13th St SW,2668,0,1,1,1
+Mayfield Ave and Montevallo Rd,2669,0,1,1,1
+MLK Jr Dr and Nassau Ave,2670,0,1,1,1
+Martin Luther King Dr and Mason Ave (IB),2671,0,1,1,1
+6th Ave N & 17th St N,2785,0,1,1,1
+Highland Ave and 11th Ct S (Western),2786,0,1,1,1
+20th St S and 7th Ave S,2787,0,1,1,1
+BJCC SHERATON HOTEL UPTOWN DISTRICT,2793,0,1,1,1
+8th Ave N & Birmingham Museum of Art,2794,0,1,1,1
+BIRMINGHAM CITY HALL,2795,0,1,1,1
+20th St N and 6th Ave N,2796,0,1,1,1
+20th St N and 3rd Ave N,2798,0,1,1,1
+20th St N and 2nd Ave N,2799,0,1,1,1
+20th St N and 1st Ave N,2800,0,1,1,1
+20th St and Highland Ave,2806,0,1,1,1
+20th St and 1st Ave N,2807,0,1,1,1
+20th St and 2nd Ave N,2808,0,1,1,1
+20th St N and 3rd Ave N,2809,0,1,1,1
+20th St and 4th Ave N,2810,0,1,1,1
+20th St N and 5th Ave N,2811,0,1,1,1
+City Hall Crosswalk,2812,0,1,1,1
+8th Ave N and Linn Park,2813,0,1,1,1
+24th St N and 2nd Ave N,2821,0,1,1,1
+5TH AVE N & 17TH ST N,2826,0,1,1,1
+11th Ave and 19th St S,2833,0,1,1,1
+Cotton Ave and 7th Ave SW,2870,0,1,1,1
+Columbiana Rd and Greensprings Hwy,2897,0,1,1,1
+Hwy 280 Near Mtn Brook Center,2898,0,1,1,1
+Summit Pkwy and Summit Place,2899,0,1,1,1
+THE SUMMIT,2900,0,1,1,1
+MARRIOTT GRANDVIEW,2901,0,1,1,1
+Grandview Pkwy Near Crowne Plaza Apts.,2902,0,1,1,1
+Grandview Pkwy and Hwy 280,2903,0,1,1,1
+Colonnade Pkwy and Blue Lake Dr,2904,0,1,1,1
+COLONNADE,2905,0,1,1,1
+Colonnade Pkwy & Comfort Inn,2906,0,1,1,1
+Colonnade Pkwy and Cahaba River Rd,2907,0,1,1,1
+Cahaba River Rd and Old 280 Ct (Fire Sta,2908,0,1,1,1
+CHICK-FIL-A,2909,0,1,1,1
+Hwy 280 and Inverness Pkwy,2910,0,1,1,1
+Hwy 280 and Inverness Plaza,2911,0,1,1,1
+Valleydale Rd and Inverness Corner Shopp,2912,0,1,1,1
+Hwy 280 and Meadowbrook Rd,2913,0,1,1,1
+HWY 280 & SUPER WALMART,2914,0,1,1,1
+Hwy 280 and Cahaba Beach Rd (Home Depot),2915,0,1,1,1
+Hwy 280 Near Chipotle Mexican Grill,2916,0,1,1,1
+Hwy 280 and Grandview Parkway,2918,0,1,1,1
+Grandview Pkwy Near Crowne Plaza Apts,2919,0,1,1,1
+Marriot,2920,0,1,1,1
+Cahaba River Rd and Colony Park Dr (Chev,2922,0,1,1,1
+Cahaba River Rd and Colonnade Pkwy,2923,0,1,1,1
+Colonnade Pkwy and Blue Lake Dr (IB),2924,0,1,1,1
+Colonnade Center,2925,0,1,1,1
+Colonnade Pkwy and Colonnade Dr,2926,0,1,1,1
+Hwy 280 and Green Valley Rd (Whole Foods,2927,0,1,1,1
+Hwy 280 and Cherokee Rd,2928,0,1,1,1
+Hwy 280 and Brook Manor Dr (Mtn Brook Pl,2929,0,1,1,1
+Kimberly Ave & Joppa Ave (IB),3155,0,1,1,1
+Kimberly Ave & 67th St S (IB),3156,0,1,1,1
+KIMBERLY AVENUE & GEORGIA RD,3157,0,1,1,1
+Cotton Ave & 8th St SW,3165,0,1,1,1
+Cotton Ave & 8th St SW (IB),3166,0,1,1,1
+Academy Lane & Applebee's,3167,0,1,1,1
+Lorna Rd & Rocky Ridge Ranch Rd,3168,0,1,1,1
+SALVATION ARMY,3171,0,1,1,1
+Arkadelphia Rd & 11th Court (Chevron),3172,0,1,1,1
+30th St N and 41st Ct N,3238,0,1,1,1
+Aloft Homewood,3241,0,1,1,1
+29th Ave S and 18th St S,3242,0,1,1,1
+West Brownsville Park,3249,0,1,1,1
+Ave C & 52nd St,3299,0,1,1,1
+Ave F & 55th St,3311,0,1,1,1
+Terrace Ct & MLK Dr,3315,0,1,1,1
+Dollar Tree Aronov Ave,3326,0,1,1,1
+Miles College,3329,0,1,1,1
+Farrell Ave & Valley Rd,3337,0,1,1,1
+Fairfield Prep,3338,0,1,1,1
+CJ Donald Elementary,3339,0,1,1,1
+Tarrant City Shopping Center,3344,0,1,1,1
+Myron Massey & 66th St,3352,0,1,1,1
+Myron Massey & 64th Street,3353,0,1,1,1
+Court F & Jerry Coleman Street,3354,0,1,1,1
+Myron Massey Blvd & 61st St,3355,0,1,1,1
+AMAZON POWDER PLANT ROAD,3356,0,1,1,1
+Crossplex Transit Center,3600,0,1,1,1
+Rickwood Rising,3601,0,1,1,1
+Princeton,3602,0,1,1,1
+West End,3603,0,1,1,1
+North Titusville,3604,0,1,1,1
+Elmwood,3605,0,1,1,1
+Memorial Park,3607,0,1,1,1
+UABParkside,3608,0,1,1,1
+Children Hospital,3609,0,1,1,1
+Medical Center,3610,0,1,1,1
+Railroad Park,3611,0,1,1,1
+Central Station,3612,0,1,1,1
+Sloss Furnance,3613,0,1,1,1
+Avondale,3614,0,1,1,1
+North Avondale,3615,0,1,1,1
+West Woodlawn,3616,0,1,1,1
+Woodlawn Transit Center,3617,0,1,1,1
+WEST WOODLAWN (IB),3618,0,1,1,1
+NORTH AVONDALE (IB),3619,0,1,1,1
+AVONDALE (IB),3620,0,1,1,1
+SLOSS FURNANCE (IB),3621,0,1,1,1
+CENTRAL STATION (IB),3622,0,1,1,1
+RAILROAD PARK (IB),3623,0,1,1,1
+MEDICAL CENTER (IB),3624,0,1,1,1
+CHILDRENS HOSPITAL (IB),3625,0,1,1,1
+UABPARKSIDE (IB),3626,0,1,1,1
+MEMORIAL PARK (IB),3627,0,1,1,1
+TITUSVILLE (IB),3628,0,1,1,1
+ELMWOOD (IB),3629,0,1,1,1
+NORTH TITUSVILLE (IB),3630,0,1,1,1
+WESTEND (IB),3631,0,1,1,1
+PRINCETON (IB),3632,0,1,1,1
+RICKWOOD RISING (IB),3633,0,1,1,1
+Ave C & 51st Pl,3634,0,1,1,1
+Jerry Coleman St & Court F,3635,0,1,1,1
+Division & 85th St,3637,0,1,1,1
+Division Ave & 85th St,3645,0,1,1,1
+Arby's & Crestwood Blvd,5202,0,1,1,1
+Georgia Rd & 52nd Pl N,5203,0,1,1,1
+Georgia Rd & 53rd St N,5204,0,1,1,1
+Georgia Rd & 53rd St N,5205,0,1,1,1
+Georgia Rd & 52nd Pl N,5206,0,1,1,1
+8th Ave & 23rd St N,5207,0,1,1,1
+Kimberly Ave & Higdon Rd,5224,0,1,1,1
+Goldwire St SW & 6th Ave SW,5225,0,1,1,1
+Goldwire St SW & 10th Ave SW,5226,0,1,1,1

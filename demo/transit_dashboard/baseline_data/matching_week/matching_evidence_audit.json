@@ -1,0 +1,4058 @@
+{
+  "schema_version": 1,
+  "kind": "historical_matching_evidence_audit",
+  "status": "passed",
+  "created_at_utc": "2026-12-06T14:37:41.560898+00:00",
+  "native_identity_sha256": "3f9bbba7a5ab5cd83c2721bf84aceec8891d5f37f01b312bee08ea050ae00bdf",
+  "native_tick": 0,
+  "alpha": 0.75,
+  "detour_limit": 1.5,
+  "counts": {
+    "historical_requests": 1376,
+    "mapped_requests": 1056,
+    "native_routes": 9069,
+    "canonical_cached_routes": 9069,
+    "native_query_error_routes": 0,
+    "native_topology_roads": 128564,
+    "recomputed_lower_bounds": 475524,
+    "supported_ordered_bus_pairs": 58479,
+    "unique_historical_road_pairs": 276
+  },
+  "independent_summary": {
+    "requests": 1056,
+    "passengers": 1065,
+    "connecting_requests": 606,
+    "connecting_passengers": 607,
+    "direct_vehicle_miles": 4193.908679719672,
+    "connecting_policy_vehicle_miles": 2575.1574984108447,
+    "saved_vehicle_miles": 1618.7511813088279,
+    "saved_fraction": 0.3859767355299276
+  },
+  "per_od": [
+    {
+      "od": "[\"-176217156#68\",\"7753385#1\"]",
+      "direct_available": true,
+      "direct_m": 7438.334442420794,
+      "selected_microtransit_m": 7438.334442420794,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58476,
+      "native_evaluated_pairs": 3,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-182180774#32\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 5005.996915511188,
+      "selected_microtransit_m": 2849.5076187155464,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58444,
+      "native_evaluated_pairs": 35,
+      "native_error_pairs": 0,
+      "eligible_pairs": 14,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        58,
+        66
+      ]
+    },
+    {
+      "od": "[\"-183944459#5\",\"-8602054#1\"]",
+      "direct_available": true,
+      "direct_m": 15364.252493826167,
+      "selected_microtransit_m": 8957.108782810792,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58466,
+      "native_evaluated_pairs": 13,
+      "native_error_pairs": 0,
+      "eligible_pairs": 6,
+      "selected_occurrence": [
+        "gps-280-0-a25e42feba",
+        12,
+        21
+      ]
+    },
+    {
+      "od": "[\"-259322523#9\",\"-7783757#1\"]",
+      "direct_available": true,
+      "direct_m": 2511.4156651560234,
+      "selected_microtransit_m": 555.7809438605694,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58432,
+      "native_evaluated_pairs": 47,
+      "native_error_pairs": 0,
+      "eligible_pairs": 32,
+      "selected_occurrence": [
+        "gps-22-0-bc4bbfbfa8",
+        13,
+        25
+      ]
+    },
+    {
+      "od": "[\"-259346277#0\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 6179.779080770928,
+      "selected_microtransit_m": 1151.030481168519,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58226,
+      "native_evaluated_pairs": 253,
+      "native_error_pairs": 0,
+      "eligible_pairs": 163,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        32,
+        48
+      ]
+    },
+    {
+      "od": "[\"-331455199#16\",\"-7746447\"]",
+      "direct_available": true,
+      "direct_m": 7309.962310754913,
+      "selected_microtransit_m": 7309.962310754913,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-427463237#2\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 2832.989072440334,
+      "selected_microtransit_m": 2832.989072440334,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-606653606#2\",\"987559290#2\"]",
+      "direct_available": true,
+      "direct_m": 9479.209615529337,
+      "selected_microtransit_m": 3798.13943020019,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58012,
+      "native_evaluated_pairs": 467,
+      "native_error_pairs": 0,
+      "eligible_pairs": 241,
+      "selected_occurrence": [
+        "gps-3-1-96f8ae3d93",
+        0,
+        44
+      ]
+    },
+    {
+      "od": "[\"-646669096#2\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 4158.142174092641,
+      "selected_microtransit_m": 4158.142174092641,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-649797429#3\",\"7734470#2\"]",
+      "direct_available": true,
+      "direct_m": 9975.82927495588,
+      "selected_microtransit_m": 9975.82927495588,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-672349331#1\",\"7774222#1\"]",
+      "direct_available": true,
+      "direct_m": 1313.0621384181882,
+      "selected_microtransit_m": 858.8026405398014,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58476,
+      "native_evaluated_pairs": 3,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-14-1-4eac33f420",
+        32,
+        34
+      ]
+    },
+    {
+      "od": "[\"-672349331#3\",\"-48689130#1\"]",
+      "direct_available": true,
+      "direct_m": 5354.774973339117,
+      "selected_microtransit_m": 2445.216542024889,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58372,
+      "native_evaluated_pairs": 107,
+      "native_error_pairs": 0,
+      "eligible_pairs": 64,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        8,
+        14
+      ]
+    },
+    {
+      "od": "[\"-672349331#3\",\"107920513#2\"]",
+      "direct_available": true,
+      "direct_m": 1338.319663739723,
+      "selected_microtransit_m": 1338.319663739723,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-672349331#3\",\"1258458224\"]",
+      "direct_available": true,
+      "direct_m": 10991.430437846378,
+      "selected_microtransit_m": 5068.932951250238,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57843,
+      "native_evaluated_pairs": 636,
+      "native_error_pairs": 0,
+      "eligible_pairs": 327,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        8,
+        16
+      ]
+    },
+    {
+      "od": "[\"-672349331#3\",\"138812755#12\"]",
+      "direct_available": true,
+      "direct_m": 5049.201300313451,
+      "selected_microtransit_m": 2368.413288718206,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58385,
+      "native_evaluated_pairs": 94,
+      "native_error_pairs": 0,
+      "eligible_pairs": 53,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        8,
+        14
+      ]
+    },
+    {
+      "od": "[\"-683793292#1\",\"716608519#6\"]",
+      "direct_available": true,
+      "direct_m": 8422.615161506745,
+      "selected_microtransit_m": 2154.809630615031,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55885,
+      "native_evaluated_pairs": 2594,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1206,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        7,
+        17
+      ]
+    },
+    {
+      "od": "[\"-716608521#1\",\"7746452#2\"]",
+      "direct_available": true,
+      "direct_m": 8518.449731900731,
+      "selected_microtransit_m": 2847.5035303933782,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56310,
+      "native_evaluated_pairs": 2169,
+      "native_error_pairs": 0,
+      "eligible_pairs": 938,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        0,
+        9
+      ]
+    },
+    {
+      "od": "[\"-742123974\",\"-7777480#1\"]",
+      "direct_available": true,
+      "direct_m": 6672.452608125783,
+      "selected_microtransit_m": 3682.2806069639614,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58415,
+      "native_evaluated_pairs": 64,
+      "native_error_pairs": 0,
+      "eligible_pairs": 20,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        19,
+        25
+      ]
+    },
+    {
+      "od": "[\"-742123974\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 4541.726236396522,
+      "selected_microtransit_m": 4541.726236396522,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-751867117#3\",\"-7779541#1\"]",
+      "direct_available": true,
+      "direct_m": 21818.49149942237,
+      "selected_microtransit_m": 5223.034666741819,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55976,
+      "native_evaluated_pairs": 2503,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1380,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        3,
+        62
+      ]
+    },
+    {
+      "od": "[\"-751889836#6\",\"7744866#34\"]",
+      "direct_available": true,
+      "direct_m": 4402.016152735268,
+      "selected_microtransit_m": 4402.016152735268,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735127#2\",\"7777579#6\"]",
+      "direct_available": true,
+      "direct_m": 1957.4703587149618,
+      "selected_microtransit_m": 1957.4703587149618,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735537#1\",\"-7745271#3\"]",
+      "direct_available": true,
+      "direct_m": 3189.5861642414084,
+      "selected_microtransit_m": 3189.5861642414084,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735537#1\",\"-7768986#1\"]",
+      "direct_available": true,
+      "direct_m": 19623.757069882507,
+      "selected_microtransit_m": 19623.757069882507,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735537#1\",\"-7776176\"]",
+      "direct_available": true,
+      "direct_m": 11250.668216196214,
+      "selected_microtransit_m": 11250.668216196214,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735537#1\",\"662266081#28\"]",
+      "direct_available": true,
+      "direct_m": 4074.705656307264,
+      "selected_microtransit_m": 4074.705656307264,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7735602#1\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 4717.935883800055,
+      "selected_microtransit_m": 4717.935883800055,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7736098\",\"259770654#1\"]",
+      "direct_available": true,
+      "direct_m": 11419.173882452562,
+      "selected_microtransit_m": 6843.6001391607515,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58367,
+      "native_evaluated_pairs": 112,
+      "native_error_pairs": 0,
+      "eligible_pairs": 17,
+      "selected_occurrence": [
+        "gps-22-1-56a134bcdc",
+        0,
+        29
+      ]
+    },
+    {
+      "od": "[\"-7737718#8\",\"-7774774#8\"]",
+      "direct_available": true,
+      "direct_m": 16557.495692396973,
+      "selected_microtransit_m": 8256.576371654584,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 54223,
+      "native_evaluated_pairs": 4256,
+      "native_error_pairs": 0,
+      "eligible_pairs": 901,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        1,
+        47
+      ]
+    },
+    {
+      "od": "[\"-7741011#0\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 4148.971000028653,
+      "selected_microtransit_m": 4148.971000028653,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7741142#2\",\"351242881#31\"]",
+      "direct_available": true,
+      "direct_m": 22014.992323813236,
+      "selected_microtransit_m": 10103.356285966385,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56999,
+      "native_evaluated_pairs": 1480,
+      "native_error_pairs": 0,
+      "eligible_pairs": 702,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        17,
+        67
+      ]
+    },
+    {
+      "od": "[\"-7741142#2\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 3955.8155157709316,
+      "selected_microtransit_m": 2903.942016534951,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58475,
+      "native_evaluated_pairs": 4,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        58,
+        66
+      ]
+    },
+    {
+      "od": "[\"-7741758#7\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 1972.8658050122688,
+      "selected_microtransit_m": 1972.8658050122688,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7743073\",\"7778661#3\"]",
+      "direct_available": true,
+      "direct_m": 2740.8703348143763,
+      "selected_microtransit_m": 2740.8703348143763,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7743194#0\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 3858.7875040629583,
+      "selected_microtransit_m": 3858.7875040629583,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7743956#0\",\"378389348#9\"]",
+      "direct_available": true,
+      "direct_m": 24974.7238403311,
+      "selected_microtransit_m": 10836.708058889715,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 52849,
+      "native_evaluated_pairs": 5630,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2887,
+      "selected_occurrence": [
+        "gps-1-1-f0fb870a04",
+        3,
+        63
+      ]
+    },
+    {
+      "od": "[\"-7744650#1\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 1064.8208934083927,
+      "selected_microtransit_m": 1064.8208934083927,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7744918#13\",\"-7746459#0\"]",
+      "direct_available": true,
+      "direct_m": 6142.919122191073,
+      "selected_microtransit_m": 2979.9843307193382,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58267,
+      "native_evaluated_pairs": 212,
+      "native_error_pairs": 0,
+      "eligible_pairs": 138,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        23,
+        38
+      ]
+    },
+    {
+      "od": "[\"-7744918#13\",\"7734605#13\"]",
+      "direct_available": true,
+      "direct_m": 3161.906888042335,
+      "selected_microtransit_m": 789.6380889368565,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58381,
+      "native_evaluated_pairs": 98,
+      "native_error_pairs": 0,
+      "eligible_pairs": 74,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        23,
+        33
+      ]
+    },
+    {
+      "od": "[\"-7744918#13\",\"7738497#0\"]",
+      "direct_available": true,
+      "direct_m": 5488.24607016983,
+      "selected_microtransit_m": 2180.049261944902,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58203,
+      "native_evaluated_pairs": 276,
+      "native_error_pairs": 0,
+      "eligible_pairs": 148,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        23,
+        38
+      ]
+    },
+    {
+      "od": "[\"-7744918#13\",\"7769490#9\"]",
+      "direct_available": true,
+      "direct_m": 6376.341841542857,
+      "selected_microtransit_m": 1380.9310756739237,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57969,
+      "native_evaluated_pairs": 510,
+      "native_error_pairs": 0,
+      "eligible_pairs": 341,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        18,
+        34
+      ]
+    },
+    {
+      "od": "[\"-7745170\",\"-7774020#5\"]",
+      "direct_available": true,
+      "direct_m": 28195.45493983264,
+      "selected_microtransit_m": 19102.24933591762,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 54342,
+      "native_evaluated_pairs": 4137,
+      "native_error_pairs": 0,
+      "eligible_pairs": 92,
+      "selected_occurrence": [
+        "gps-3-1-96f8ae3d93",
+        1,
+        10
+      ]
+    },
+    {
+      "od": "[\"-7745271#3\",\"-7735537#1\"]",
+      "direct_available": true,
+      "direct_m": 2625.487655832462,
+      "selected_microtransit_m": 2625.487655832462,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7745578#1\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 5084.985067021776,
+      "selected_microtransit_m": 5084.985067021776,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58473,
+      "native_evaluated_pairs": 6,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7746447\",\"-331455199#16\"]",
+      "direct_available": true,
+      "direct_m": 12114.58092627293,
+      "selected_microtransit_m": 12114.58092627293,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7746452#2\",\"716608519#6\"]",
+      "direct_available": true,
+      "direct_m": 8319.093570264306,
+      "selected_microtransit_m": 1746.011826606013,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55786,
+      "native_evaluated_pairs": 2693,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1226,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        7,
+        17
+      ]
+    },
+    {
+      "od": "[\"-7746459#0\",\"-7744918#13\"]",
+      "direct_available": true,
+      "direct_m": 5620.005141699239,
+      "selected_microtransit_m": 2589.813844189346,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58320,
+      "native_evaluated_pairs": 159,
+      "native_error_pairs": 0,
+      "eligible_pairs": 96,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        6,
+        18
+      ]
+    },
+    {
+      "od": "[\"-7747038#1\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 1357.27041861239,
+      "selected_microtransit_m": 1357.27041861239,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7747041#1\",\"7783188#1\"]",
+      "direct_available": true,
+      "direct_m": 14416.010138445738,
+      "selected_microtransit_m": 6688.409424515092,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58141,
+      "native_evaluated_pairs": 338,
+      "native_error_pairs": 0,
+      "eligible_pairs": 115,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        6,
+        24
+      ]
+    },
+    {
+      "od": "[\"-7747071#2\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 4779.599407004529,
+      "selected_microtransit_m": 2837.413953506165,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58467,
+      "native_evaluated_pairs": 12,
+      "native_error_pairs": 0,
+      "eligible_pairs": 7,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        0,
+        11
+      ]
+    },
+    {
+      "od": "[\"-7747147#0\",\"7735406#1\"]",
+      "direct_available": true,
+      "direct_m": 14614.96122660937,
+      "selected_microtransit_m": 8934.964242265665,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57799,
+      "native_evaluated_pairs": 680,
+      "native_error_pairs": 0,
+      "eligible_pairs": 126,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        1,
+        27
+      ]
+    },
+    {
+      "od": "[\"-7747905#1\",\"-259346277#0\"]",
+      "direct_available": true,
+      "direct_m": 5100.460227535248,
+      "selected_microtransit_m": 806.4736038779903,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58338,
+      "native_evaluated_pairs": 141,
+      "native_error_pairs": 0,
+      "eligible_pairs": 79,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        27,
+        40
+      ]
+    },
+    {
+      "od": "[\"-7747905#1\",\"-7777839#4\"]",
+      "direct_available": true,
+      "direct_m": 8568.543619505424,
+      "selected_microtransit_m": 1939.730320456009,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57932,
+      "native_evaluated_pairs": 547,
+      "native_error_pairs": 0,
+      "eligible_pairs": 265,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        27,
+        51
+      ]
+    },
+    {
+      "od": "[\"-7747905#1\",\"-7781417\"]",
+      "direct_available": true,
+      "direct_m": 8442.210906914825,
+      "selected_microtransit_m": 8442.210906914825,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58469,
+      "native_evaluated_pairs": 10,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7747905#1\",\"-884230889#8\"]",
+      "direct_available": true,
+      "direct_m": 8858.119109722407,
+      "selected_microtransit_m": 1523.0056930540895,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57811,
+      "native_evaluated_pairs": 668,
+      "native_error_pairs": 0,
+      "eligible_pairs": 336,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        27,
+        51
+      ]
+    },
+    {
+      "od": "[\"-7747905#1\",\"7754363#0\"]",
+      "direct_available": true,
+      "direct_m": 1314.6232733479558,
+      "selected_microtransit_m": 1314.6232733479558,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7747905#1\",\"7777984#2\"]",
+      "direct_available": true,
+      "direct_m": 8628.603133908793,
+      "selected_microtransit_m": 8628.603133908793,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58467,
+      "native_evaluated_pairs": 12,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7748484#1\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 6306.398868138029,
+      "selected_microtransit_m": 6306.398868138029,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-775585157#0\",\"-7783791#4\"]",
+      "direct_available": true,
+      "direct_m": 3636.166561661813,
+      "selected_microtransit_m": 1047.2485050498053,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58280,
+      "native_evaluated_pairs": 199,
+      "native_error_pairs": 0,
+      "eligible_pairs": 72,
+      "selected_occurrence": [
+        "gps-90-1-440b36d372",
+        10,
+        23
+      ]
+    },
+    {
+      "od": "[\"-7758075#1\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 1035.7838514204072,
+      "selected_microtransit_m": 1035.7838514204072,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7762522#3\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 614.751408537451,
+      "selected_microtransit_m": 614.751408537451,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7763836\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 6709.119297220818,
+      "selected_microtransit_m": 3158.06291040337,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58359,
+      "native_evaluated_pairs": 120,
+      "native_error_pairs": 0,
+      "eligible_pairs": 69,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        55,
+        66
+      ]
+    },
+    {
+      "od": "[\"-7767029#4\",\"7745221#1\"]",
+      "direct_available": true,
+      "direct_m": 1504.1234144762352,
+      "selected_microtransit_m": 1123.2494137328365,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58477,
+      "native_evaluated_pairs": 2,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-22-0-ff6de39827",
+        53,
+        55
+      ]
+    },
+    {
+      "od": "[\"-7767612#11\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 7354.936294749496,
+      "selected_microtransit_m": 7354.936294749496,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7767735#0\",\"-7775087\"]",
+      "direct_available": true,
+      "direct_m": 12072.23865847848,
+      "selected_microtransit_m": 7391.227337457203,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58288,
+      "native_evaluated_pairs": 191,
+      "native_error_pairs": 0,
+      "eligible_pairs": 75,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        53,
+        70
+      ]
+    },
+    {
+      "od": "[\"-7768298#5\",\"-7773546#13\"]",
+      "direct_available": true,
+      "direct_m": 5063.706967482812,
+      "selected_microtransit_m": 5063.706967482812,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7768986#1\",\"-7735537#1\"]",
+      "direct_available": true,
+      "direct_m": 20503.10810723646,
+      "selected_microtransit_m": 20503.10810723646,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7768993#1\",\"870847350#1\"]",
+      "direct_available": true,
+      "direct_m": 13287.223508989184,
+      "selected_microtransit_m": 9122.114705181279,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58206,
+      "native_evaluated_pairs": 273,
+      "native_error_pairs": 0,
+      "eligible_pairs": 21,
+      "selected_occurrence": [
+        "gps-1-0-eef4582d8b",
+        54,
+        55
+      ]
+    },
+    {
+      "od": "[\"-7769390#2\",\"7746945#2\"]",
+      "direct_available": true,
+      "direct_m": 12106.155849769491,
+      "selected_microtransit_m": 5353.839596616839,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58081,
+      "native_evaluated_pairs": 398,
+      "native_error_pairs": 0,
+      "eligible_pairs": 243,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        17,
+        46
+      ]
+    },
+    {
+      "od": "[\"-7769418#0\",\"7742696#4\"]",
+      "direct_available": true,
+      "direct_m": 21704.067144969817,
+      "selected_microtransit_m": 9659.713578129675,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56773,
+      "native_evaluated_pairs": 1706,
+      "native_error_pairs": 0,
+      "eligible_pairs": 667,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        21,
+        68
+      ]
+    },
+    {
+      "od": "[\"-7769490#9\",\"-7744918#13\"]",
+      "direct_available": true,
+      "direct_m": 5650.813083869604,
+      "selected_microtransit_m": 1411.9872724850754,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58153,
+      "native_evaluated_pairs": 326,
+      "native_error_pairs": 0,
+      "eligible_pairs": 211,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        9,
+        23
+      ]
+    },
+    {
+      "od": "[\"-7770029#3\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 7830.667709705553,
+      "selected_microtransit_m": 7830.667709705553,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58478,
+      "native_evaluated_pairs": 1,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771004#0\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 3991.275177883279,
+      "selected_microtransit_m": 3991.275177883279,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771234#2\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 4801.871840027952,
+      "selected_microtransit_m": 4801.871840027952,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"-7747089#0\"]",
+      "direct_available": true,
+      "direct_m": 2765.263857207386,
+      "selected_microtransit_m": 1808.8268451823133,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58398,
+      "native_evaluated_pairs": 81,
+      "native_error_pairs": 0,
+      "eligible_pairs": 25,
+      "selected_occurrence": [
+        "gps-1-0-705deb1fd8",
+        23,
+        28
+      ]
+    },
+    {
+      "od": "[\"-7771864#13\",\"-7769026#2\"]",
+      "direct_available": true,
+      "direct_m": 1289.2169124836928,
+      "selected_microtransit_m": 1289.2169124836928,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"-7770361#0\"]",
+      "direct_available": true,
+      "direct_m": 1825.573887229195,
+      "selected_microtransit_m": 1825.573887229195,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58474,
+      "native_evaluated_pairs": 5,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"7734773#2\"]",
+      "direct_available": true,
+      "direct_m": 3028.5539875274244,
+      "selected_microtransit_m": 1953.4956048220042,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58443,
+      "native_evaluated_pairs": 36,
+      "native_error_pairs": 0,
+      "eligible_pairs": 22,
+      "selected_occurrence": [
+        "gps-3-0-b945db443c",
+        22,
+        28
+      ]
+    },
+    {
+      "od": "[\"-7771864#13\",\"7739670\"]",
+      "direct_available": true,
+      "direct_m": 3230.083967051066,
+      "selected_microtransit_m": 2155.025584345646,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58447,
+      "native_evaluated_pairs": 32,
+      "native_error_pairs": 0,
+      "eligible_pairs": 16,
+      "selected_occurrence": [
+        "gps-3-0-b945db443c",
+        22,
+        28
+      ]
+    },
+    {
+      "od": "[\"-7771864#13\",\"7743066#7\"]",
+      "direct_available": true,
+      "direct_m": 1839.8980022001947,
+      "selected_microtransit_m": 1839.8980022001947,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"7774105#2\"]",
+      "direct_available": true,
+      "direct_m": 3161.5427758380147,
+      "selected_microtransit_m": 3161.5427758380147,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"7775165\"]",
+      "direct_available": true,
+      "direct_m": 3766.5537860317418,
+      "selected_microtransit_m": 3766.5537860317418,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"7780451#4\"]",
+      "direct_available": true,
+      "direct_m": 577.1611814168182,
+      "selected_microtransit_m": 577.1611814168182,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771864#13\",\"7780451#5\"]",
+      "direct_available": true,
+      "direct_m": 711.7639418680566,
+      "selected_microtransit_m": 711.7639418680566,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7771871#1\",\"870847350#1\"]",
+      "direct_available": true,
+      "direct_m": 13396.41834714681,
+      "selected_microtransit_m": 9231.309543338904,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58222,
+      "native_evaluated_pairs": 257,
+      "native_error_pairs": 0,
+      "eligible_pairs": 21,
+      "selected_occurrence": [
+        "gps-1-0-eef4582d8b",
+        54,
+        55
+      ]
+    },
+    {
+      "od": "[\"-7773546#13\",\"-7768298#5\"]",
+      "direct_available": true,
+      "direct_m": 5030.880787914405,
+      "selected_microtransit_m": 5030.880787914405,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7773546#13\",\"-7774202#0\"]",
+      "direct_available": true,
+      "direct_m": 5121.0972701327355,
+      "selected_microtransit_m": 5121.0972701327355,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7773546#13\",\"7735946#0\"]",
+      "direct_available": true,
+      "direct_m": 6386.730887030534,
+      "selected_microtransit_m": 6386.730887030534,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7773546#13\",\"7736968#5\"]",
+      "direct_available": true,
+      "direct_m": 6618.36223194579,
+      "selected_microtransit_m": 6618.36223194579,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58471,
+      "native_evaluated_pairs": 8,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7773546#13\",\"7781801#1\"]",
+      "direct_available": true,
+      "direct_m": 1606.8306199086178,
+      "selected_microtransit_m": 1191.7606611496449,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58478,
+      "native_evaluated_pairs": 1,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-7-1-db0edcfc51",
+        6,
+        10
+      ]
+    },
+    {
+      "od": "[\"-7774020#5\",\"259906313#0\"]",
+      "direct_available": true,
+      "direct_m": 9009.593709086268,
+      "selected_microtransit_m": 9009.593709086268,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7774202#0\",\"-7773546#13\"]",
+      "direct_available": true,
+      "direct_m": 4798.22086739619,
+      "selected_microtransit_m": 4798.22086739619,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7774294#3\",\"7770782#4\"]",
+      "direct_available": true,
+      "direct_m": 14269.200953531918,
+      "selected_microtransit_m": 10100.250765400613,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58282,
+      "native_evaluated_pairs": 197,
+      "native_error_pairs": 0,
+      "eligible_pairs": 17,
+      "selected_occurrence": [
+        "gps-1-0-eef4582d8b",
+        54,
+        55
+      ]
+    },
+    {
+      "od": "[\"-7774774#8\",\"-7737718#8\"]",
+      "direct_available": true,
+      "direct_m": 15871.635195480076,
+      "selected_microtransit_m": 8768.14142034201,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56072,
+      "native_evaluated_pairs": 2407,
+      "native_error_pairs": 0,
+      "eligible_pairs": 627,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        0,
+        41
+      ]
+    },
+    {
+      "od": "[\"-7775043#1\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 5870.958371834638,
+      "selected_microtransit_m": 4280.461215597383,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58475,
+      "native_evaluated_pairs": 4,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        0,
+        11
+      ]
+    },
+    {
+      "od": "[\"-7775087\",\"-7767735#0\"]",
+      "direct_available": true,
+      "direct_m": 11901.990041330078,
+      "selected_microtransit_m": 6487.729322327324,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58300,
+      "native_evaluated_pairs": 179,
+      "native_error_pairs": 0,
+      "eligible_pairs": 115,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        4,
+        18
+      ]
+    },
+    {
+      "od": "[\"-7776176\",\"-7735537#1\"]",
+      "direct_available": true,
+      "direct_m": 11252.76519070262,
+      "selected_microtransit_m": 11252.76519070262,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7776926#0\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 781.9551516558395,
+      "selected_microtransit_m": 781.9551516558395,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7777480#1\",\"-742123974\"]",
+      "direct_available": true,
+      "direct_m": 6052.561329301692,
+      "selected_microtransit_m": 3245.1106842469317,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58453,
+      "native_evaluated_pairs": 26,
+      "native_error_pairs": 0,
+      "eligible_pairs": 16,
+      "selected_occurrence": [
+        "gps-45-0-1640e71884",
+        34,
+        37
+      ]
+    },
+    {
+      "od": "[\"-7777579#6\",\"7777579#6\"]",
+      "direct_available": true,
+      "direct_m": 2623.9912240680183,
+      "selected_microtransit_m": 2623.9912240680183,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7777839#4\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 8785.816839966315,
+      "selected_microtransit_m": 2500.0545156013486,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58012,
+      "native_evaluated_pairs": 467,
+      "native_error_pairs": 0,
+      "eligible_pairs": 255,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        24,
+        48
+      ]
+    },
+    {
+      "od": "[\"-7778584\",\"378389348#9\"]",
+      "direct_available": true,
+      "direct_m": 21322.213629414804,
+      "selected_microtransit_m": 14201.085826144186,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57337,
+      "native_evaluated_pairs": 1142,
+      "native_error_pairs": 0,
+      "eligible_pairs": 62,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        0,
+        41
+      ]
+    },
+    {
+      "od": "[\"-7779323\",\"259311997#2\"]",
+      "direct_available": true,
+      "direct_m": 6621.071356171709,
+      "selected_microtransit_m": 1790.590455556733,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58095,
+      "native_evaluated_pairs": 384,
+      "native_error_pairs": 0,
+      "eligible_pairs": 201,
+      "selected_occurrence": [
+        "gps-31-1-2da9dd629d",
+        17,
+        29
+      ]
+    },
+    {
+      "od": "[\"-7779541#1\",\"-751867117#3\"]",
+      "direct_available": true,
+      "direct_m": 21615.364616373925,
+      "selected_microtransit_m": 5976.549220513967,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56586,
+      "native_evaluated_pairs": 1893,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1086,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        14,
+        68
+      ]
+    },
+    {
+      "od": "[\"-7779541#1\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 4290.274728786507,
+      "selected_microtransit_m": 4290.274728786507,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7779772\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 3894.256444099914,
+      "selected_microtransit_m": 3894.256444099914,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58477,
+      "native_evaluated_pairs": 2,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780888#0\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 3294.4352508069687,
+      "selected_microtransit_m": 3294.4352508069687,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"-7735602#1\"]",
+      "direct_available": true,
+      "direct_m": 5073.434279360476,
+      "selected_microtransit_m": 5073.434279360476,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"-7743194#0\"]",
+      "direct_available": true,
+      "direct_m": 4246.240833160538,
+      "selected_microtransit_m": 4246.240833160538,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"-7747038#1\"]",
+      "direct_available": true,
+      "direct_m": 1577.5288464947703,
+      "selected_microtransit_m": 1577.5288464947703,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"-7771234#2\"]",
+      "direct_available": true,
+      "direct_m": 5257.959338683123,
+      "selected_microtransit_m": 5257.959338683123,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"-7780888#0\"]",
+      "direct_available": true,
+      "direct_m": 3164.4019648510343,
+      "selected_microtransit_m": 3164.4019648510343,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-7780957#5\",\"7727759#0\"]",
+      "direct_available": true,
+      "direct_m": 5903.707185825294,
+      "selected_microtransit_m": 4101.374906776029,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58461,
+      "native_evaluated_pairs": 18,
+      "native_error_pairs": 0,
+      "eligible_pairs": 6,
+      "selected_occurrence": [
+        "gps-6-1-c9871d7679",
+        20,
+        24
+      ]
+    },
+    {
+      "od": "[\"-7780972#0\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 5446.380244460816,
+      "selected_microtransit_m": 3512.674725284996,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58137,
+      "native_evaluated_pairs": 342,
+      "native_error_pairs": 0,
+      "eligible_pairs": 16,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        31,
+        40
+      ]
+    },
+    {
+      "od": "[\"-7781417\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 9682.923176772603,
+      "selected_microtransit_m": 6381.077528663834,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58425,
+      "native_evaluated_pairs": 54,
+      "native_error_pairs": 0,
+      "eligible_pairs": 15,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        24,
+        48
+      ]
+    },
+    {
+      "od": "[\"-7782119#3\",\"7778661#3\"]",
+      "direct_available": true,
+      "direct_m": 1927.7173457415752,
+      "selected_microtransit_m": 1927.7173457415752,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-850322597#17\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 4187.534233194972,
+      "selected_microtransit_m": 1728.404750198215,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58424,
+      "native_evaluated_pairs": 55,
+      "native_error_pairs": 0,
+      "eligible_pairs": 28,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        58,
+        66
+      ]
+    },
+    {
+      "od": "[\"-8607389#3\",\"378389348#9\"]",
+      "direct_available": true,
+      "direct_m": 15177.768481334148,
+      "selected_microtransit_m": 5227.974765370529,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58386,
+      "native_evaluated_pairs": 93,
+      "native_error_pairs": 0,
+      "eligible_pairs": 40,
+      "selected_occurrence": [
+        "gps-280-1-4a518d338e",
+        1,
+        15
+      ]
+    },
+    {
+      "od": "[\"-8607432#33\",\"-8607846#1\"]",
+      "direct_available": true,
+      "direct_m": 2419.6627803422934,
+      "selected_microtransit_m": 2419.6627803422934,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"-8608216\",\"378389348#9\"]",
+      "direct_available": true,
+      "direct_m": 19145.99136726484,
+      "selected_microtransit_m": 10062.898468951402,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58195,
+      "native_evaluated_pairs": 284,
+      "native_error_pairs": 0,
+      "eligible_pairs": 153,
+      "selected_occurrence": [
+        "gps-31-1-2da9dd629d",
+        1,
+        17
+      ]
+    },
+    {
+      "od": "[\"-884230889#8\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 8975.003519318063,
+      "selected_microtransit_m": 2457.049370396425,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57972,
+      "native_evaluated_pairs": 507,
+      "native_error_pairs": 0,
+      "eligible_pairs": 294,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        20,
+        48
+      ]
+    },
+    {
+      "od": "[\"106529366#9\",\"-427463237#2\"]",
+      "direct_available": true,
+      "direct_m": 2394.740531299154,
+      "selected_microtransit_m": 2394.740531299154,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"-646669096#2\"]",
+      "direct_available": true,
+      "direct_m": 4402.470273488885,
+      "selected_microtransit_m": 4402.470273488885,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"-7744650#1\"]",
+      "direct_available": true,
+      "direct_m": 1580.1170599035447,
+      "selected_microtransit_m": 1580.1170599035447,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"-7748484#1\"]",
+      "direct_available": true,
+      "direct_m": 6254.194163039933,
+      "selected_microtransit_m": 6254.194163039933,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"-7770029#3\"]",
+      "direct_available": true,
+      "direct_m": 7404.477595654423,
+      "selected_microtransit_m": 7404.477595654423,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"-7771004#0\"]",
+      "direct_available": true,
+      "direct_m": 4487.397530307871,
+      "selected_microtransit_m": 4487.397530307871,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"7742465#2\"]",
+      "direct_available": true,
+      "direct_m": 3789.9254446936616,
+      "selected_microtransit_m": 3789.9254446936616,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"7745447\"]",
+      "direct_available": true,
+      "direct_m": 6708.031819286145,
+      "selected_microtransit_m": 6708.031819286145,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"7769519#8\"]",
+      "direct_available": true,
+      "direct_m": 2331.148143594495,
+      "selected_microtransit_m": 2331.148143594495,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"106529366#9\",\"7781550#2\"]",
+      "direct_available": true,
+      "direct_m": 9609.258722350567,
+      "selected_microtransit_m": 9609.258722350567,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"1111706610#1\",\"-7746452#2\"]",
+      "direct_available": true,
+      "direct_m": 809.0879272970706,
+      "selected_microtransit_m": 809.0879272970706,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"1134525705#42\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 10824.62703477625,
+      "selected_microtransit_m": 5642.577093038402,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57957,
+      "native_evaluated_pairs": 522,
+      "native_error_pairs": 0,
+      "eligible_pairs": 201,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        0,
+        22
+      ]
+    },
+    {
+      "od": "[\"1258458224\",\"-672349331#2\"]",
+      "direct_available": true,
+      "direct_m": 10508.85602933357,
+      "selected_microtransit_m": 5007.335772746758,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57952,
+      "native_evaluated_pairs": 527,
+      "native_error_pairs": 0,
+      "eligible_pairs": 254,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        1,
+        7
+      ]
+    },
+    {
+      "od": "[\"129230189#6\",\"7745232#6\"]",
+      "direct_available": true,
+      "direct_m": 4049.979424177507,
+      "selected_microtransit_m": 1213.1102741556556,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58435,
+      "native_evaluated_pairs": 44,
+      "native_error_pairs": 0,
+      "eligible_pairs": 27,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        23,
+        31
+      ]
+    },
+    {
+      "od": "[\"1360718878#0\",\"7736098\"]",
+      "direct_available": true,
+      "direct_m": 12103.2684351471,
+      "selected_microtransit_m": 12103.2684351471,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"165419504#10\",\"7733281#0\"]",
+      "direct_available": true,
+      "direct_m": 20968.59197798679,
+      "selected_microtransit_m": 3567.0245655111266,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57213,
+      "native_evaluated_pairs": 1266,
+      "native_error_pairs": 0,
+      "eligible_pairs": 594,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        3,
+        31
+      ]
+    },
+    {
+      "od": "[\"165419554#5\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 4250.719029343246,
+      "selected_microtransit_m": 2322.6118554369664,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58037,
+      "native_evaluated_pairs": 442,
+      "native_error_pairs": 0,
+      "eligible_pairs": 122,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        5,
+        11
+      ]
+    },
+    {
+      "od": "[\"165419555#1\",\"7746452#3\"]",
+      "direct_available": true,
+      "direct_m": 3515.806893991656,
+      "selected_microtransit_m": 1331.7849576824212,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58293,
+      "native_evaluated_pairs": 186,
+      "native_error_pairs": 0,
+      "eligible_pairs": 67,
+      "selected_occurrence": [
+        "gps-90-0-2b81725322",
+        0,
+        13
+      ]
+    },
+    {
+      "od": "[\"176219161#23\",\"683793292#1\"]",
+      "direct_available": true,
+      "direct_m": 2778.5444652647707,
+      "selected_microtransit_m": 1885.42066796071,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58459,
+      "native_evaluated_pairs": 20,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-14-0-3c04d8fe0f",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"176260099#13\",\"7777579#6\"]",
+      "direct_available": true,
+      "direct_m": 9957.812482455402,
+      "selected_microtransit_m": 6414.806084839751,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58440,
+      "native_evaluated_pairs": 39,
+      "native_error_pairs": 0,
+      "eligible_pairs": 26,
+      "selected_occurrence": [
+        "gps-5-0-a948a064c2",
+        10,
+        17
+      ]
+    },
+    {
+      "od": "[\"259311997#2\",\"-7779323\"]",
+      "direct_available": true,
+      "direct_m": 7285.337291442293,
+      "selected_microtransit_m": 2186.4853004961674,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57921,
+      "native_evaluated_pairs": 558,
+      "native_error_pairs": 0,
+      "eligible_pairs": 362,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        0,
+        16
+      ]
+    },
+    {
+      "od": "[\"259314454#7\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 4393.205720474103,
+      "selected_microtransit_m": 2460.3337993218374,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58040,
+      "native_evaluated_pairs": 439,
+      "native_error_pairs": 0,
+      "eligible_pairs": 113,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        5,
+        11
+      ]
+    },
+    {
+      "od": "[\"259333888#9\",\"7746452#2\"]",
+      "direct_available": true,
+      "direct_m": 3610.199567641305,
+      "selected_microtransit_m": 1713.8399894795484,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58295,
+      "native_evaluated_pairs": 184,
+      "native_error_pairs": 0,
+      "eligible_pairs": 56,
+      "selected_occurrence": [
+        "gps-90-0-2b81725322",
+        2,
+        13
+      ]
+    },
+    {
+      "od": "[\"259770653#0\",\"7736098\"]",
+      "direct_available": true,
+      "direct_m": 11252.423664753205,
+      "selected_microtransit_m": 8121.9411724909805,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58422,
+      "native_evaluated_pairs": 57,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-22-0-ff6de39827",
+        31,
+        57
+      ]
+    },
+    {
+      "od": "[\"259770654#1\",\"-7736098\"]",
+      "direct_available": true,
+      "direct_m": 11628.894490637238,
+      "selected_microtransit_m": 8285.643710383796,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58368,
+      "native_evaluated_pairs": 111,
+      "native_error_pairs": 0,
+      "eligible_pairs": 4,
+      "selected_occurrence": [
+        "gps-22-0-ff6de39827",
+        31,
+        57
+      ]
+    },
+    {
+      "od": "[\"259906313#0\",\"-7774020#5\"]",
+      "direct_available": true,
+      "direct_m": 9044.119912542732,
+      "selected_microtransit_m": 9044.119912542732,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"259970300#9\",\"-259322523#9\"]",
+      "direct_available": true,
+      "direct_m": 2932.980900888834,
+      "selected_microtransit_m": 408.9577917610972,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58196,
+      "native_evaluated_pairs": 283,
+      "native_error_pairs": 0,
+      "eligible_pairs": 183,
+      "selected_occurrence": [
+        "gps-22-0-ff6de39827",
+        1,
+        12
+      ]
+    },
+    {
+      "od": "[\"314574985#10\",\"48689144#8\"]",
+      "direct_available": true,
+      "direct_m": 19624.813441594855,
+      "selected_microtransit_m": 12031.098259442879,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57949,
+      "native_evaluated_pairs": 530,
+      "native_error_pairs": 0,
+      "eligible_pairs": 110,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        18,
+        41
+      ]
+    },
+    {
+      "od": "[\"351242881#31\",\"-7741142#2\"]",
+      "direct_available": true,
+      "direct_m": 20829.5159984625,
+      "selected_microtransit_m": 10591.30521092967,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57130,
+      "native_evaluated_pairs": 1349,
+      "native_error_pairs": 0,
+      "eligible_pairs": 598,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        6,
+        57
+      ]
+    },
+    {
+      "od": "[\"378389348#9\",\"-7746932#0\"]",
+      "direct_available": true,
+      "direct_m": 14415.499802253073,
+      "selected_microtransit_m": 14415.499802253073,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58436,
+      "native_evaluated_pairs": 43,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"378389348#9\",\"-7778584\"]",
+      "direct_available": true,
+      "direct_m": 20825.694244247075,
+      "selected_microtransit_m": 14336.089340171786,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57919,
+      "native_evaluated_pairs": 560,
+      "native_error_pairs": 0,
+      "eligible_pairs": 42,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        1,
+        47
+      ]
+    },
+    {
+      "od": "[\"378389348#9\",\"-8607389#3\"]",
+      "direct_available": true,
+      "direct_m": 15026.65708058838,
+      "selected_microtransit_m": 4850.2821347713125,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58388,
+      "native_evaluated_pairs": 91,
+      "native_error_pairs": 0,
+      "eligible_pairs": 28,
+      "selected_occurrence": [
+        "gps-280-0-a25e42feba",
+        12,
+        25
+      ]
+    },
+    {
+      "od": "[\"378389348#9\",\"-8608216\"]",
+      "direct_available": true,
+      "direct_m": 18870.043786458864,
+      "selected_microtransit_m": 10565.39811471674,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58244,
+      "native_evaluated_pairs": 235,
+      "native_error_pairs": 0,
+      "eligible_pairs": 103,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        13,
+        31
+      ]
+    },
+    {
+      "od": "[\"378389348#9\",\"7741442\"]",
+      "direct_available": true,
+      "direct_m": 13630.142206169616,
+      "selected_microtransit_m": 3706.810803624322,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58150,
+      "native_evaluated_pairs": 329,
+      "native_error_pairs": 0,
+      "eligible_pairs": 255,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        13,
+        30
+      ]
+    },
+    {
+      "od": "[\"48689144#8\",\"314574985#10\"]",
+      "direct_available": true,
+      "direct_m": 19196.82318617658,
+      "selected_microtransit_m": 11944.982050672772,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58158,
+      "native_evaluated_pairs": 321,
+      "native_error_pairs": 0,
+      "eligible_pairs": 105,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        1,
+        23
+      ]
+    },
+    {
+      "od": "[\"544532820#1\",\"751568772#21\"]",
+      "direct_available": true,
+      "direct_m": 10972.857781546418,
+      "selected_microtransit_m": 10972.857781546418,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"662266081#28\",\"-7735537#1\"]",
+      "direct_available": true,
+      "direct_m": 4478.190478119744,
+      "selected_microtransit_m": 4478.190478119744,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"672349331#3\",\"-672349331#3\"]",
+      "direct_available": true,
+      "direct_m": 279.80034326465903,
+      "selected_microtransit_m": 279.80034326465903,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"683793292#1\",\"259333888#9\"]",
+      "direct_available": true,
+      "direct_m": 3627.235123407538,
+      "selected_microtransit_m": 1299.1597106024974,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58276,
+      "native_evaluated_pairs": 203,
+      "native_error_pairs": 0,
+      "eligible_pairs": 104,
+      "selected_occurrence": [
+        "gps-90-1-440b36d372",
+        9,
+        21
+      ]
+    },
+    {
+      "od": "[\"716608519#6\",\"-138812699#17\"]",
+      "direct_available": true,
+      "direct_m": 8166.796446048307,
+      "selected_microtransit_m": 2520.9574008429945,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56414,
+      "native_evaluated_pairs": 2065,
+      "native_error_pairs": 0,
+      "eligible_pairs": 983,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        37,
+        54
+      ]
+    },
+    {
+      "od": "[\"716608519#6\",\"-775585157#0\"]",
+      "direct_available": true,
+      "direct_m": 8571.98832444124,
+      "selected_microtransit_m": 2864.4481232881353,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56266,
+      "native_evaluated_pairs": 2213,
+      "native_error_pairs": 0,
+      "eligible_pairs": 936,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        0,
+        9
+      ]
+    },
+    {
+      "od": "[\"716608519#6\",\"1111706610#1\"]",
+      "direct_available": true,
+      "direct_m": 8407.478108451178,
+      "selected_microtransit_m": 2761.639063245866,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56318,
+      "native_evaluated_pairs": 2161,
+      "native_error_pairs": 0,
+      "eligible_pairs": 939,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        37,
+        54
+      ]
+    },
+    {
+      "od": "[\"716608519#6\",\"128488853#2\"]",
+      "direct_available": true,
+      "direct_m": 8283.506279012898,
+      "selected_microtransit_m": 2637.667233807587,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56354,
+      "native_evaluated_pairs": 2125,
+      "native_error_pairs": 0,
+      "eligible_pairs": 956,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        37,
+        54
+      ]
+    },
+    {
+      "od": "[\"716608519#6\",\"716608519#6\"]",
+      "direct_available": true,
+      "direct_m": 21.57,
+      "selected_microtransit_m": 21.57,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"716608519#6\",\"7746452#2\"]",
+      "direct_available": true,
+      "direct_m": 8353.855935172436,
+      "selected_microtransit_m": 2682.909733665082,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56260,
+      "native_evaluated_pairs": 2219,
+      "native_error_pairs": 0,
+      "eligible_pairs": 973,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        0,
+        9
+      ]
+    },
+    {
+      "od": "[\"751568772#21\",\"544532820#1\"]",
+      "direct_available": true,
+      "direct_m": 11023.843244848784,
+      "selected_microtransit_m": 11023.843244848784,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"751568772#21\",\"8608380#1\"]",
+      "direct_available": true,
+      "direct_m": 10904.677885201856,
+      "selected_microtransit_m": 10904.677885201856,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"753841163#0\",\"7778661#3\"]",
+      "direct_available": true,
+      "direct_m": 4229.957283998985,
+      "selected_microtransit_m": 4229.957283998985,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"767702415#2\",\"672349331#3\"]",
+      "direct_available": true,
+      "direct_m": 2537.969188848011,
+      "selected_microtransit_m": 1248.6145411342302,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58402,
+      "native_evaluated_pairs": 77,
+      "native_error_pairs": 0,
+      "eligible_pairs": 35,
+      "selected_occurrence": [
+        "gps-14-0-3c04d8fe0f",
+        4,
+        12
+      ]
+    },
+    {
+      "od": "[\"767702415#2\",\"683793292#1\"]",
+      "direct_available": true,
+      "direct_m": 2119.4810402714375,
+      "selected_microtransit_m": 842.1916102460333,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58403,
+      "native_evaluated_pairs": 76,
+      "native_error_pairs": 0,
+      "eligible_pairs": 31,
+      "selected_occurrence": [
+        "gps-14-0-3c04d8fe0f",
+        4,
+        12
+      ]
+    },
+    {
+      "od": "[\"769380821#7\",\"7740024#0\"]",
+      "direct_available": true,
+      "direct_m": 8226.35537889428,
+      "selected_microtransit_m": 3141.918385496019,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58033,
+      "native_evaluated_pairs": 446,
+      "native_error_pairs": 0,
+      "eligible_pairs": 197,
+      "selected_occurrence": [
+        "gps-14-1-4eac33f420",
+        9,
+        33
+      ]
+    },
+    {
+      "od": "[\"7727759#0\",\"-7780957#5\"]",
+      "direct_available": true,
+      "direct_m": 5881.991360807242,
+      "selected_microtransit_m": 4093.8324431422043,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58470,
+      "native_evaluated_pairs": 9,
+      "native_error_pairs": 0,
+      "eligible_pairs": 6,
+      "selected_occurrence": [
+        "gps-6-0-8c1135bb91",
+        28,
+        33
+      ]
+    },
+    {
+      "od": "[\"7734470#2\",\"-649797429#3\"]",
+      "direct_available": true,
+      "direct_m": 10869.829222730858,
+      "selected_microtransit_m": 10869.829222730858,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7734605#13\",\"-7744918#13\"]",
+      "direct_available": true,
+      "direct_m": 2951.151622247622,
+      "selected_microtransit_m": 1054.6882514343195,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58436,
+      "native_evaluated_pairs": 43,
+      "native_error_pairs": 0,
+      "eligible_pairs": 31,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        11,
+        18
+      ]
+    },
+    {
+      "od": "[\"7735406#1\",\"-7747147#0\"]",
+      "direct_available": true,
+      "direct_m": 14836.689930027298,
+      "selected_microtransit_m": 8936.16747739183,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57425,
+      "native_evaluated_pairs": 1054,
+      "native_error_pairs": 0,
+      "eligible_pairs": 214,
+      "selected_occurrence": [
+        "gps-45-0-fd8b339a48",
+        28,
+        50
+      ]
+    },
+    {
+      "od": "[\"7735587#7\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 994.852036347778,
+      "selected_microtransit_m": 994.852036347778,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7735946#0\",\"-7773546#13\"]",
+      "direct_available": true,
+      "direct_m": 6011.523183203599,
+      "selected_microtransit_m": 6011.523183203599,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7736098\",\"1360718878#0\"]",
+      "direct_available": true,
+      "direct_m": 12932.487627364568,
+      "selected_microtransit_m": 12932.487627364568,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7736098\",\"259770653#0\"]",
+      "direct_available": true,
+      "direct_m": 11593.419331163532,
+      "selected_microtransit_m": 7018.399406818846,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58362,
+      "native_evaluated_pairs": 117,
+      "native_error_pairs": 0,
+      "eligible_pairs": 15,
+      "selected_occurrence": [
+        "gps-22-1-56a134bcdc",
+        0,
+        29
+      ]
+    },
+    {
+      "od": "[\"7736968#5\",\"-7773546#13\"]",
+      "direct_available": true,
+      "direct_m": 5701.493026821094,
+      "selected_microtransit_m": 5701.493026821094,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7738497#0\",\"-7744918#13\"]",
+      "direct_available": true,
+      "direct_m": 6000.631360530648,
+      "selected_microtransit_m": 2905.993628220282,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58261,
+      "native_evaluated_pairs": 218,
+      "native_error_pairs": 0,
+      "eligible_pairs": 98,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        6,
+        18
+      ]
+    },
+    {
+      "od": "[\"7739124#21\",\"165419555#1\"]",
+      "direct_available": true,
+      "direct_m": 3183.7535757240503,
+      "selected_microtransit_m": 861.678154028075,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58304,
+      "native_evaluated_pairs": 175,
+      "native_error_pairs": 0,
+      "eligible_pairs": 61,
+      "selected_occurrence": [
+        "gps-90-1-440b36d372",
+        10,
+        23
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"-7741758#7\"]",
+      "direct_available": true,
+      "direct_m": 2918.7215905199264,
+      "selected_microtransit_m": 2918.7215905199264,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58451,
+      "native_evaluated_pairs": 28,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7739779#15\",\"-7745578#1\"]",
+      "direct_available": true,
+      "direct_m": 5289.219432073399,
+      "selected_microtransit_m": 5289.219432073399,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58476,
+      "native_evaluated_pairs": 3,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7739779#15\",\"-7762522#3\"]",
+      "direct_available": true,
+      "direct_m": 1515.6806268045968,
+      "selected_microtransit_m": 1515.6806268045968,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7739779#15\",\"-7780972#0\"]",
+      "direct_available": true,
+      "direct_m": 5319.458164339589,
+      "selected_microtransit_m": 3653.070200794308,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58315,
+      "native_evaluated_pairs": 164,
+      "native_error_pairs": 0,
+      "eligible_pairs": 5,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"165419554#5\"]",
+      "direct_available": true,
+      "direct_m": 5027.008896206939,
+      "selected_microtransit_m": 2068.351209205912,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57635,
+      "native_evaluated_pairs": 844,
+      "native_error_pairs": 0,
+      "eligible_pairs": 242,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"259314454#7\"]",
+      "direct_available": true,
+      "direct_m": 4809.961897959309,
+      "selected_microtransit_m": 1854.558545765307,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57743,
+      "native_evaluated_pairs": 736,
+      "native_error_pairs": 0,
+      "eligible_pairs": 253,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"7744303#11\"]",
+      "direct_available": true,
+      "direct_m": 2769.0298097402238,
+      "selected_microtransit_m": 1254.0027662626117,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58370,
+      "native_evaluated_pairs": 109,
+      "native_error_pairs": 0,
+      "eligible_pairs": 32,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        11,
+        14
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"7755971#0\"]",
+      "direct_available": true,
+      "direct_m": 5334.330463149304,
+      "selected_microtransit_m": 3968.895405079602,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58420,
+      "native_evaluated_pairs": 59,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        2,
+        13
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"871046332#1\"]",
+      "direct_available": true,
+      "direct_m": 3253.660166755719,
+      "selected_microtransit_m": 1545.2891616884576,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58241,
+      "native_evaluated_pairs": 238,
+      "native_error_pairs": 0,
+      "eligible_pairs": 80,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"7739779#15\",\"871081436#6\"]",
+      "direct_available": true,
+      "direct_m": 5078.608461836146,
+      "selected_microtransit_m": 2123.2051096421446,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57728,
+      "native_evaluated_pairs": 751,
+      "native_error_pairs": 0,
+      "eligible_pairs": 248,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        6,
+        12
+      ]
+    },
+    {
+      "od": "[\"7740024#0\",\"769380821#7\"]",
+      "direct_available": true,
+      "direct_m": 7940.080289616369,
+      "selected_microtransit_m": 3696.979770715494,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58236,
+      "native_evaluated_pairs": 243,
+      "native_error_pairs": 0,
+      "eligible_pairs": 135,
+      "selected_occurrence": [
+        "gps-14-0-3c04d8fe0f",
+        10,
+        30
+      ]
+    },
+    {
+      "od": "[\"7741442\",\"378389348#9\"]",
+      "direct_available": true,
+      "direct_m": 14114.757068725437,
+      "selected_microtransit_m": 4824.769018536364,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58197,
+      "native_evaluated_pairs": 282,
+      "native_error_pairs": 0,
+      "eligible_pairs": 199,
+      "selected_occurrence": [
+        "gps-31-1-2da9dd629d",
+        6,
+        17
+      ]
+    },
+    {
+      "od": "[\"7742465#2\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 5489.381623718913,
+      "selected_microtransit_m": 3952.9807389496264,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58477,
+      "native_evaluated_pairs": 2,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-31-1-2da9dd629d",
+        0,
+        4
+      ]
+    },
+    {
+      "od": "[\"7742696#4\",\"-7769418#0\"]",
+      "direct_available": true,
+      "direct_m": 22348.73786996466,
+      "selected_microtransit_m": 10392.484389578389,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56365,
+      "native_evaluated_pairs": 2114,
+      "native_error_pairs": 0,
+      "eligible_pairs": 767,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        3,
+        55
+      ]
+    },
+    {
+      "od": "[\"7744169#0\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 2121.2460394533773,
+      "selected_microtransit_m": 2121.2460394533773,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-182180774#32\"]",
+      "direct_available": true,
+      "direct_m": 4218.819381071243,
+      "selected_microtransit_m": 2589.330748391113,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58467,
+      "native_evaluated_pairs": 12,
+      "native_error_pairs": 0,
+      "eligible_pairs": 5,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        11,
+        18
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"-7741142#2\"]",
+      "direct_available": true,
+      "direct_m": 3530.8029458131596,
+      "selected_microtransit_m": 3530.8029458131596,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-7742449\"]",
+      "direct_available": true,
+      "direct_m": 5568.758571643487,
+      "selected_microtransit_m": 4091.665578650224,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58474,
+      "native_evaluated_pairs": 5,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        11,
+        18
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"-7747071#2\"]",
+      "direct_available": true,
+      "direct_m": 5303.296951338719,
+      "selected_microtransit_m": 2356.6295112440357,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58431,
+      "native_evaluated_pairs": 48,
+      "native_error_pairs": 0,
+      "eligible_pairs": 31,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        65,
+        73
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"-7763836\"]",
+      "direct_available": true,
+      "direct_m": 6732.696228126305,
+      "selected_microtransit_m": 3268.2904758510704,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58378,
+      "native_evaluated_pairs": 101,
+      "native_error_pairs": 0,
+      "eligible_pairs": 61,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        11,
+        20
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"-7767612#11\"]",
+      "direct_available": true,
+      "direct_m": 7251.593212979073,
+      "selected_microtransit_m": 7251.593212979073,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-7775043#1\"]",
+      "direct_available": true,
+      "direct_m": 6434.295237465542,
+      "selected_microtransit_m": 4521.38728910088,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58444,
+      "native_evaluated_pairs": 35,
+      "native_error_pairs": 0,
+      "eligible_pairs": 5,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        65,
+        73
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"-7776926#0\"]",
+      "direct_available": true,
+      "direct_m": 1323.7068251573787,
+      "selected_microtransit_m": 1323.7068251573787,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-7779541#1\"]",
+      "direct_available": true,
+      "direct_m": 3438.895945457605,
+      "selected_microtransit_m": 3438.895945457605,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-7779772\"]",
+      "direct_available": true,
+      "direct_m": 3668.1563512768657,
+      "selected_microtransit_m": 3668.1563512768657,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744187#15\",\"-850322597#17\"]",
+      "direct_available": true,
+      "direct_m": 4485.017961291492,
+      "selected_microtransit_m": 2014.658182048849,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58436,
+      "native_evaluated_pairs": 43,
+      "native_error_pairs": 0,
+      "eligible_pairs": 24,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        11,
+        18
+      ]
+    },
+    {
+      "od": "[\"7744187#15\",\"7777502#2\"]",
+      "direct_available": true,
+      "direct_m": 4776.731929824911,
+      "selected_microtransit_m": 4776.731929824911,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58474,
+      "native_evaluated_pairs": 5,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7744303#11\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 2879.9606343986907,
+      "selected_microtransit_m": 1497.746673660718,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58362,
+      "native_evaluated_pairs": 117,
+      "native_error_pairs": 0,
+      "eligible_pairs": 42,
+      "selected_occurrence": [
+        "gps-100-1-d8b7828af0",
+        3,
+        6
+      ]
+    },
+    {
+      "od": "[\"7744866#34\",\"-751889836#6\"]",
+      "direct_available": true,
+      "direct_m": 3971.9814633342266,
+      "selected_microtransit_m": 3971.9814633342266,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7745221#1\",\"-7767029#4\"]",
+      "direct_available": true,
+      "direct_m": 923.2394946522816,
+      "selected_microtransit_m": 923.2394946522816,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7745221#1\",\"7747922#15\"]",
+      "direct_available": true,
+      "direct_m": 2981.9776816051963,
+      "selected_microtransit_m": 2981.9776816051963,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7745232#6\",\"129230189#6\"]",
+      "direct_available": true,
+      "direct_m": 4335.118933343067,
+      "selected_microtransit_m": 1146.2878916864836,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58402,
+      "native_evaluated_pairs": 77,
+      "native_error_pairs": 0,
+      "eligible_pairs": 42,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        41,
+        54
+      ]
+    },
+    {
+      "od": "[\"7745447\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 6599.96804073123,
+      "selected_microtransit_m": 4949.2304179513285,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58478,
+      "native_evaluated_pairs": 1,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        27,
+        30
+      ]
+    },
+    {
+      "od": "[\"7745521#1\",\"7751538#5\"]",
+      "direct_available": true,
+      "direct_m": 19763.90505030939,
+      "selected_microtransit_m": 10064.800418167859,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56989,
+      "native_evaluated_pairs": 1490,
+      "native_error_pairs": 0,
+      "eligible_pairs": 323,
+      "selected_occurrence": [
+        "gps-22-1-56a134bcdc",
+        0,
+        41
+      ]
+    },
+    {
+      "od": "[\"7746452#2\",\"-751867117#5\"]",
+      "direct_available": true,
+      "direct_m": 1020.7472387711779,
+      "selected_microtransit_m": 1020.7472387711779,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58477,
+      "native_evaluated_pairs": 2,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7746452#2\",\"-7783791#4\"]",
+      "direct_available": true,
+      "direct_m": 3778.1649512848667,
+      "selected_microtransit_m": 984.0419604202109,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58256,
+      "native_evaluated_pairs": 223,
+      "native_error_pairs": 0,
+      "eligible_pairs": 87,
+      "selected_occurrence": [
+        "gps-90-1-440b36d372",
+        9,
+        23
+      ]
+    },
+    {
+      "od": "[\"7746452#2\",\"1110473870\"]",
+      "direct_available": true,
+      "direct_m": 4146.61244136032,
+      "selected_microtransit_m": 2895.278826635512,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58424,
+      "native_evaluated_pairs": 55,
+      "native_error_pairs": 0,
+      "eligible_pairs": 10,
+      "selected_occurrence": [
+        "gps-280-1-4a518d338e",
+        20,
+        24
+      ]
+    },
+    {
+      "od": "[\"7746452#2\",\"716608519#6\"]",
+      "direct_available": true,
+      "direct_m": 8573.141458377942,
+      "selected_microtransit_m": 1977.2125457599452,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55793,
+      "native_evaluated_pairs": 2686,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1214,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        7,
+        17
+      ]
+    },
+    {
+      "od": "[\"7746452#2\",\"7746452#3\"]",
+      "direct_available": true,
+      "direct_m": 138.53032468340174,
+      "selected_microtransit_m": 138.53032468340174,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7746452#3\",\"-183945766#1\"]",
+      "direct_available": true,
+      "direct_m": 8902.40667333992,
+      "selected_microtransit_m": 1355.1798974955716,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55296,
+      "native_evaluated_pairs": 3183,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1598,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        7,
+        17
+      ]
+    },
+    {
+      "od": "[\"7746452#3\",\"716608519#6\"]",
+      "direct_available": true,
+      "direct_m": 8523.59113369454,
+      "selected_microtransit_m": 1927.6622210765436,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55792,
+      "native_evaluated_pairs": 2687,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1210,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        7,
+        17
+      ]
+    },
+    {
+      "od": "[\"7746452#3\",\"7735917#0\"]",
+      "direct_available": true,
+      "direct_m": 9484.637878657224,
+      "selected_microtransit_m": 4879.910042123156,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58175,
+      "native_evaluated_pairs": 304,
+      "native_error_pairs": 0,
+      "eligible_pairs": 137,
+      "selected_occurrence": [
+        "gps-14-0-3c04d8fe0f",
+        12,
+        36
+      ]
+    },
+    {
+      "od": "[\"7746452#3\",\"7746452#2\"]",
+      "direct_available": true,
+      "direct_m": 327.6013527155172,
+      "selected_microtransit_m": 327.6013527155172,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7746945#2\",\"-7769390#2\"]",
+      "direct_available": true,
+      "direct_m": 11768.335761386861,
+      "selected_microtransit_m": 5850.060727039764,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58028,
+      "native_evaluated_pairs": 451,
+      "native_error_pairs": 0,
+      "eligible_pairs": 269,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        24,
+        53
+      ]
+    },
+    {
+      "od": "[\"7747922#15\",\"7745221#1\"]",
+      "direct_available": true,
+      "direct_m": 2689.0811351466587,
+      "selected_microtransit_m": 2689.0811351466587,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7750248#23\",\"-7754520#18\"]",
+      "direct_available": true,
+      "direct_m": 24816.35023320716,
+      "selected_microtransit_m": 15870.095356610476,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57226,
+      "native_evaluated_pairs": 1253,
+      "native_error_pairs": 0,
+      "eligible_pairs": 201,
+      "selected_occurrence": [
+        "gps-40-0-39a2364773",
+        1,
+        47
+      ]
+    },
+    {
+      "od": "[\"7750248#25\",\"7734587#10\"]",
+      "direct_available": true,
+      "direct_m": 16686.245984867193,
+      "selected_microtransit_m": 3021.389738987413,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57756,
+      "native_evaluated_pairs": 723,
+      "native_error_pairs": 0,
+      "eligible_pairs": 446,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        3,
+        31
+      ]
+    },
+    {
+      "od": "[\"7751041#0\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 8362.08884552737,
+      "selected_microtransit_m": 3775.159801606886,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57964,
+      "native_evaluated_pairs": 515,
+      "native_error_pairs": 0,
+      "eligible_pairs": 208,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        0,
+        22
+      ]
+    },
+    {
+      "od": "[\"7751538#5\",\"7745521#1\"]",
+      "direct_available": true,
+      "direct_m": 20253.249581294305,
+      "selected_microtransit_m": 11242.908677449752,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56979,
+      "native_evaluated_pairs": 1500,
+      "native_error_pairs": 0,
+      "eligible_pairs": 443,
+      "selected_occurrence": [
+        "gps-22-0-ff6de39827",
+        5,
+        57
+      ]
+    },
+    {
+      "od": "[\"7751538#5\",\"892600786#20\"]",
+      "direct_available": true,
+      "direct_m": 27578.07166885128,
+      "selected_microtransit_m": 11860.873570043763,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56443,
+      "native_evaluated_pairs": 2036,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1086,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        4,
+        62
+      ]
+    },
+    {
+      "od": "[\"7753385#1\",\"-176217156#68\"]",
+      "direct_available": true,
+      "direct_m": 7539.143841665837,
+      "selected_microtransit_m": 7539.143841665837,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7753402#1\",\"7768358#15\"]",
+      "direct_available": true,
+      "direct_m": 27911.815378603453,
+      "selected_microtransit_m": 17216.308717703552,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 55522,
+      "native_evaluated_pairs": 2957,
+      "native_error_pairs": 0,
+      "eligible_pairs": 615,
+      "selected_occurrence": [
+        "gps-3-1-96f8ae3d93",
+        6,
+        43
+      ]
+    },
+    {
+      "od": "[\"7754363#0\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 2461.252884926817,
+      "selected_microtransit_m": 1793.268155308042,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58476,
+      "native_evaluated_pairs": 3,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        44,
+        48
+      ]
+    },
+    {
+      "od": "[\"7755971#0\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 5602.6642755324365,
+      "selected_microtransit_m": 3395.0570384455054,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58238,
+      "native_evaluated_pairs": 241,
+      "native_error_pairs": 0,
+      "eligible_pairs": 17,
+      "selected_occurrence": [
+        "gps-40-1-b0dee5d86e",
+        29,
+        40
+      ]
+    },
+    {
+      "od": "[\"7767561#0\",\"7777579#6\"]",
+      "direct_available": true,
+      "direct_m": 9575.694974967528,
+      "selected_microtransit_m": 7180.820881240672,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58465,
+      "native_evaluated_pairs": 14,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-5-0-a948a064c2",
+        6,
+        17
+      ]
+    },
+    {
+      "od": "[\"7767596#7\",\"7753402#1\"]",
+      "direct_available": true,
+      "direct_m": 31476.934099452996,
+      "selected_microtransit_m": 17226.346582591585,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57732,
+      "native_evaluated_pairs": 747,
+      "native_error_pairs": 0,
+      "eligible_pairs": 339,
+      "selected_occurrence": [
+        "gps-1-1-e3b0f9184c",
+        0,
+        23
+      ]
+    },
+    {
+      "od": "[\"7768349#1\",\"-7750941#0\"]",
+      "direct_available": true,
+      "direct_m": 20963.084881451097,
+      "selected_microtransit_m": 9829.544359972891,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 54899,
+      "native_evaluated_pairs": 3580,
+      "native_error_pairs": 0,
+      "eligible_pairs": 871,
+      "selected_occurrence": [
+        "gps-5-1-a4075a8469",
+        2,
+        31
+      ]
+    },
+    {
+      "od": "[\"7768358#15\",\"7753402#1\"]",
+      "direct_available": true,
+      "direct_m": 27260.090063351403,
+      "selected_microtransit_m": 14442.910853956157,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56069,
+      "native_evaluated_pairs": 2410,
+      "native_error_pairs": 0,
+      "eligible_pairs": 422,
+      "selected_occurrence": [
+        "gps-3-0-b945db443c",
+        3,
+        44
+      ]
+    },
+    {
+      "od": "[\"7769519#8\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 2769.9656852303033,
+      "selected_microtransit_m": 2041.948583329232,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58478,
+      "native_evaluated_pairs": 1,
+      "native_error_pairs": 0,
+      "eligible_pairs": 1,
+      "selected_occurrence": [
+        "gps-31-0-07f227ac86",
+        29,
+        30
+      ]
+    },
+    {
+      "od": "[\"7769849#0\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 7881.486788136123,
+      "selected_microtransit_m": 2880.4286526487417,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58109,
+      "native_evaluated_pairs": 370,
+      "native_error_pairs": 0,
+      "eligible_pairs": 201,
+      "selected_occurrence": [
+        "gps-45-1-52d8b36d49",
+        0,
+        22
+      ]
+    },
+    {
+      "od": "[\"7774222#0\",\"767702415#2\"]",
+      "direct_available": true,
+      "direct_m": 1014.8202151174498,
+      "selected_microtransit_m": 569.5658490711689,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58472,
+      "native_evaluated_pairs": 7,
+      "native_error_pairs": 0,
+      "eligible_pairs": 3,
+      "selected_occurrence": [
+        "gps-90-1-440b36d372",
+        10,
+        12
+      ]
+    },
+    {
+      "od": "[\"7774781#1\",\"-742123974\"]",
+      "direct_available": true,
+      "direct_m": 4511.041250199538,
+      "selected_microtransit_m": 4511.041250199538,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7774781#1\",\"-7741011#0\"]",
+      "direct_available": true,
+      "direct_m": 4033.145201373663,
+      "selected_microtransit_m": 4033.145201373663,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7774781#1\",\"-7758075#1\"]",
+      "direct_available": true,
+      "direct_m": 702.9132035557118,
+      "selected_microtransit_m": 702.9132035557118,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7774781#1\",\"1134525705#42\"]",
+      "direct_available": true,
+      "direct_m": 11348.582736240789,
+      "selected_microtransit_m": 4914.5317077015225,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56998,
+      "native_evaluated_pairs": 1481,
+      "native_error_pairs": 0,
+      "eligible_pairs": 677,
+      "selected_occurrence": [
+        "gps-45-0-fd8b339a48",
+        38,
+        68
+      ]
+    },
+    {
+      "od": "[\"7774781#1\",\"7735587#7\"]",
+      "direct_available": true,
+      "direct_m": 781.8118915160443,
+      "selected_microtransit_m": 781.8118915160443,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7774781#1\",\"7744169#0\"]",
+      "direct_available": true,
+      "direct_m": 1891.4085065611664,
+      "selected_microtransit_m": 1891.4085065611664,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7774781#1\",\"7751041#0\"]",
+      "direct_available": true,
+      "direct_m": 7600.059614555033,
+      "selected_microtransit_m": 2770.5455024805783,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58040,
+      "native_evaluated_pairs": 439,
+      "native_error_pairs": 0,
+      "eligible_pairs": 202,
+      "selected_occurrence": [
+        "gps-45-0-fd8b339a48",
+        38,
+        53
+      ]
+    },
+    {
+      "od": "[\"7774781#1\",\"7769849#0\"]",
+      "direct_available": true,
+      "direct_m": 7485.156051025126,
+      "selected_microtransit_m": 2713.5713542014555,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 57904,
+      "native_evaluated_pairs": 575,
+      "native_error_pairs": 0,
+      "eligible_pairs": 229,
+      "selected_occurrence": [
+        "gps-45-0-fd8b339a48",
+        38,
+        51
+      ]
+    },
+    {
+      "od": "[\"7774781#1\",\"7780051#0\"]",
+      "direct_available": true,
+      "direct_m": 5768.171503371315,
+      "selected_microtransit_m": 5768.171503371315,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58473,
+      "native_evaluated_pairs": 6,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7777502#2\",\"7744187#15\"]",
+      "direct_available": true,
+      "direct_m": 4160.879130738408,
+      "selected_microtransit_m": 3103.939178221846,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58468,
+      "native_evaluated_pairs": 11,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        59,
+        66
+      ]
+    },
+    {
+      "od": "[\"7777579#6\",\"-7735127#2\"]",
+      "direct_available": true,
+      "direct_m": 3906.822579690849,
+      "selected_microtransit_m": 3906.822579690849,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7777579#6\",\"-7777579#6\"]",
+      "direct_available": true,
+      "direct_m": 2608.616570449203,
+      "selected_microtransit_m": 2608.616570449203,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7777579#6\",\"176260099#13\"]",
+      "direct_available": true,
+      "direct_m": 11411.239491109909,
+      "selected_microtransit_m": 8053.771207078959,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58459,
+      "native_evaluated_pairs": 20,
+      "native_error_pairs": 0,
+      "eligible_pairs": 14,
+      "selected_occurrence": [
+        "gps-5-1-a4075a8469",
+        2,
+        6
+      ]
+    },
+    {
+      "od": "[\"7777579#6\",\"7767561#0\"]",
+      "direct_available": true,
+      "direct_m": 10749.199560215771,
+      "selected_microtransit_m": 10749.199560215771,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7777984#2\",\"-7747905#1\"]",
+      "direct_available": true,
+      "direct_m": 9765.097595792644,
+      "selected_microtransit_m": 7041.964123606281,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58456,
+      "native_evaluated_pairs": 23,
+      "native_error_pairs": 0,
+      "eligible_pairs": 4,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        24,
+        48
+      ]
+    },
+    {
+      "od": "[\"7778661#3\",\"-7743073\"]",
+      "direct_available": true,
+      "direct_m": 3025.349252829377,
+      "selected_microtransit_m": 3025.349252829377,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7778661#3\",\"-7782119#3\"]",
+      "direct_available": true,
+      "direct_m": 1501.2840656643666,
+      "selected_microtransit_m": 1501.2840656643666,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7778661#3\",\"753841163#0\"]",
+      "direct_available": true,
+      "direct_m": 4177.766463925853,
+      "selected_microtransit_m": 4177.766463925853,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7780051#0\",\"7774781#1\"]",
+      "direct_available": true,
+      "direct_m": 5512.41258798135,
+      "selected_microtransit_m": 5512.41258798135,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58468,
+      "native_evaluated_pairs": 11,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7780077#0\",\"874650616#0\"]",
+      "direct_available": true,
+      "direct_m": 4837.673484621691,
+      "selected_microtransit_m": 4837.673484621691,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7781342#0\",\"7745221#1\"]",
+      "direct_available": true,
+      "direct_m": 1958.8133576903983,
+      "selected_microtransit_m": 1958.8133576903983,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7781550#2\",\"106529366#9\"]",
+      "direct_available": true,
+      "direct_m": 10456.837884834329,
+      "selected_microtransit_m": 10456.837884834329,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7781801#1\",\"-7773546#13\"]",
+      "direct_available": true,
+      "direct_m": 1771.470153395439,
+      "selected_microtransit_m": 933.2808048953445,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58475,
+      "native_evaluated_pairs": 4,
+      "native_error_pairs": 0,
+      "eligible_pairs": 2,
+      "selected_occurrence": [
+        "gps-7-0-e19913b029",
+        15,
+        18
+      ]
+    },
+    {
+      "od": "[\"7782395#4\",\"7782395#4\"]",
+      "direct_available": true,
+      "direct_m": 106.68,
+      "selected_microtransit_m": 106.68,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"7783188#1\",\"-7747041#1\"]",
+      "direct_available": true,
+      "direct_m": 14735.827047821504,
+      "selected_microtransit_m": 8761.372009038496,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58141,
+      "native_evaluated_pairs": 338,
+      "native_error_pairs": 0,
+      "eligible_pairs": 93,
+      "selected_occurrence": [
+        "gps-25-0-07f4c53b05",
+        53,
+        68
+      ]
+    },
+    {
+      "od": "[\"825022311#6\",\"769537007#9\"]",
+      "direct_available": true,
+      "direct_m": 20433.851692658794,
+      "selected_microtransit_m": 13734.382957311413,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58383,
+      "native_evaluated_pairs": 96,
+      "native_error_pairs": 0,
+      "eligible_pairs": 7,
+      "selected_occurrence": [
+        "gps-280-0-a25e42feba",
+        12,
+        25
+      ]
+    },
+    {
+      "od": "[\"8608380#1\",\"751568772#21\"]",
+      "direct_available": true,
+      "direct_m": 10595.107649610847,
+      "selected_microtransit_m": 10595.107649610847,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58479,
+      "native_evaluated_pairs": 0,
+      "native_error_pairs": 0,
+      "eligible_pairs": 0,
+      "selected_occurrence": null
+    },
+    {
+      "od": "[\"870847350#1\",\"-7768993#1\"]",
+      "direct_available": true,
+      "direct_m": 13581.733707322532,
+      "selected_microtransit_m": 8142.068925974673,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58371,
+      "native_evaluated_pairs": 108,
+      "native_error_pairs": 0,
+      "eligible_pairs": 11,
+      "selected_occurrence": [
+        "gps-1-1-6b6bc243fc",
+        2,
+        7
+      ]
+    },
+    {
+      "od": "[\"870847350#1\",\"-7771871#1\"]",
+      "direct_available": true,
+      "direct_m": 13222.149170752615,
+      "selected_microtransit_m": 7782.484389404758,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58404,
+      "native_evaluated_pairs": 75,
+      "native_error_pairs": 0,
+      "eligible_pairs": 15,
+      "selected_occurrence": [
+        "gps-1-1-6b6bc243fc",
+        2,
+        7
+      ]
+    },
+    {
+      "od": "[\"871046332#1\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 3354.8641724998524,
+      "selected_microtransit_m": 1729.8814730559898,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58133,
+      "native_evaluated_pairs": 346,
+      "native_error_pairs": 0,
+      "eligible_pairs": 143,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        5,
+        11
+      ]
+    },
+    {
+      "od": "[\"871081436#6\",\"7739779#15\"]",
+      "direct_available": true,
+      "direct_m": 4251.953208436609,
+      "selected_microtransit_m": 2320.55528088169,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 58060,
+      "native_evaluated_pairs": 419,
+      "native_error_pairs": 0,
+      "eligible_pairs": 122,
+      "selected_occurrence": [
+        "gps-100-0-3dd7505dbd",
+        5,
+        11
+      ]
+    },
+    {
+      "od": "[\"892600786#20\",\"7751538#5\"]",
+      "direct_available": true,
+      "direct_m": 27101.201697452863,
+      "selected_microtransit_m": 12058.105587180155,
+      "supported_pairs": 58479,
+      "bound_excluded_pairs": 56839,
+      "native_evaluated_pairs": 1640,
+      "native_error_pairs": 0,
+      "eligible_pairs": 891,
+      "selected_occurrence": [
+        "gps-25-1-7ec724edbe",
+        14,
+        67
+      ]
+    }
+  ],
+  "definitions": {
+    "minimum": "Minimum native-returned feeder route mileage among every supported ordered pattern pair passing the two distance budgets.",
+    "vehicle_mileage": "One unpooled occupied route per historical request per taxi leg; excludes bus, pickup/deadhead, charging, and dispatch effects.",
+    "native_error": "Explicit native per-row error with known native road endpoints; no claim that all error reasons prove graph disconnection.",
+    "lower_bound": "All saved values recomputed from hashed raw native physical-road topology; full endpoint lengths, connectors/permissions relaxed."
+  },
+  "file_sha256": {
+    "../../baseline.py": "8216716841d54b3a2fc1a6928b063bef224b929f1e23bf4f22f269ac227db969",
+    "fleet_mileage_reference.json": "6c48ec7beac95c97c0484bb41e596cae72346530cfb3082f719a9fc7e0c32a5a",
+    "historical_trips.json": "7d497b2f8cd2b70602d06c6ad527c13f6d623e6c536c8830ec506f613eb2e03c",
+    "matching_inputs.json.gz": "1900228203d22a2c4496e2a4d9594daf186a6bb22961f687181e1fc804687717",
+    "matching_results.json.gz": "b50dff1cceb8f849e03e39ddd86c1a68dac255337f4dcdbda0c55e0d8564f32b",
+    "native_lower_bounds.json.gz": "594dc7cccfb6dafa0a89b76b7e33d9ccdfe0cd90c36c988dcd122f344e963335",
+    "native_route_table.json.gz": "2f3249ff08ca6ed9e318c9b38b9a0439f8432a9431bf2fead9045628c095325c",
+    "native_routes/batch-000000.json.gz": "c9dc173938f93fc0bfd6704b5d7442e8b830925126005db2ff7a44c11f94ee3f",
+    "native_routes/batch-000001.json.gz": "ff069efb219ca8c087a355eb151e45fe7294bae063d0617a8c6ea18922a4b180",
+    "native_routes/batch-000002.json.gz": "dfc4bbc3880352dbbbf4434af9d0acebe85a26bb3529756bce77107fece8f7e7",
+    "native_routes/batch-000003.json.gz": "6fb7fbcf816683e3c4fec90cc949e00df6fe7f7db6802a72c0c7a7ec11748f62",
+    "native_routes/batch-000004.json.gz": "42a64c040a13997e7a2e4eead805cd617f464110ad4cadb24bca88ba633bcc10",
+    "native_routes/batch-000005.json.gz": "0fb40dc00fb80232aff3dd24c907d60d616b6c3f82315b37d485ad1b540246bc",
+    "native_routes/batch-000006.json.gz": "e6d1a8aedf94520655a5db260aa5d5da7ecea1f888908ebef1d6e2803c8f9119",
+    "native_routes/batch-000007.json.gz": "ebb4c2c78b08944e52292bb9e635b56bc60df721630f1a633b09aacb5c5b2937",
+    "native_routes/batch-000008.json.gz": "80eb34749c27b424ed7f22bd34e6d8e2ccefa9b840334e870d57fc251cd440ec",
+    "native_routes/batch-000009.json.gz": "f1436cdd47d5f6550ea9ebf1f53dd0823a39a29ca1601ff9991974995fbc133a",
+    "native_routes/batch-000010.json.gz": "5ffe92ddb86ad6328d8ca7d994fc6a0b08c5b37b9bf473bcb7ea44f13813f6cc",
+    "native_routes/batch-000011.json.gz": "981f23e3edf8a8426274e7bcdf060931102b19cf24fc0d0378eedffd3dc43085",
+    "native_routes/batch-000012.json.gz": "2329fa30368292b89c31b64b8dbec083e91da563e6d76739621fc8d9c699a5ce",
+    "native_routes/batch-000013.json.gz": "4cc2ea8fad4194639d0fc27adf1b42a85bc25b345450e0fc324b405df19f46f8",
+    "native_routes/batch-000014.json.gz": "cb5bf11c576a97caf6eb511689e6057e46112b6c032dda78d4ba2a7bc56f15ca",
+    "native_routes/batch-000015.json.gz": "e592ce02f381e764197be1b6d0c2d76b9ad64eafa9a551c20d9efb7d24f2a8f7",
+    "native_routes/batch-000016.json.gz": "b1667ba098a8995b0cf459964bb9ff48a681bb17bcec2eb68dd0bc5de709f19c",
+    "native_routes/batch-000017.json.gz": "74611f2e7d6527747686606fbf6acef7aaf42d6c1cc16e20117e4550afbc7225",
+    "native_routes/batch-000018.json.gz": "5f60a2be3257684b22be45fe4e8adcd1429e5e66941038da2bc88a81bc8876de",
+    "native_routes/batch-000019.json.gz": "e80dcb1dbfc58042200813c390eb4b55bf882dcac15dc1b638be64cd9428f5d4",
+    "native_routes/batch-000020.json.gz": "ec80c815c6ff4a0863d110bfd8810282056d682a581f88edb1694457d43ce005",
+    "native_routes/batch-000021.json.gz": "d5a901bfae2ac2333ab624cd5059e457539f97a8e58e9afe5fd1009276beb0c0",
+    "native_routes/batch-000022.json.gz": "d3b7da4f1b37aaee672ca59e450eac597bfd49ac0dc74be57028613e51bb3fce",
+    "native_routes/batch-000023.json.gz": "698c6a28b1b51fb67ae7f317f40c84d4cbd45b431b3150e5aa0eb8f9b8854f11",
+    "native_routes/batch-000024.json.gz": "219b7d03d7e5c87028bde696f5fb3bd41e05798093d8ad9a01a031f0b11a3ae2",
+    "native_routes/batch-000025.json.gz": "883060ba6cb669238ea74a5861dc9d4559b6620c984908b32be7881ee11c4bff",
+    "native_routes/batch-000026.json.gz": "f26bc1b90633464c0d15af5ba3b1b8a454b32d8e5499c3b081e17592f07fb62f",
+    "native_routes/batch-000027.json.gz": "a0e87b41562076fce6b6b935a6859e5f83a3d0a1a3da2e49686c34afa95e55de",
+    "native_routes/batch-000028.json.gz": "a72f901f762cf2fca5eb2baa6f37bf843b22e1e76e51d9d781b112f47e99384e",
+    "native_routes/batch-000029.json.gz": "2bf0abec6af876bac6737381fa08e8c57cd5eeddba401f244f9671af21980d97",
+    "native_routes/batch-000030.json.gz": "b58aef83a449a5064f2cd4c7e8916df87d9787f960a785415f0031b9fa2ec40b",
+    "native_routes/batch-000031.json.gz": "efba55a2aad2c4514d1c82654ab045105e606a2e26bcaff30dfa1990dd1d1f7d",
+    "native_routes/batch-000032.json.gz": "0b2e30108f2654c21a964d49517930837b7fdb4780c1ee558a2be7246c7b19fe",
+    "native_routes/batch-000033.json.gz": "a7a5082786dc320b07c0da66366b1d853543ba3d6ec6af6e2f4bcba9baa38bf5",
+    "native_routes/batch-000034.json.gz": "d31ee0488698265c8a9d3ef93bafd881f21d6237d8a002c64a633fd91fe8c681",
+    "native_routes/batch-000035.json.gz": "e616371bb050ecbc9e9b917cfb4cefe30a25806bbc4e95bfabe6e9615d7d6996",
+    "native_routes/batch-000036.json.gz": "3910aa04c5e7616527ee98fb9e9286d0d936ca573c7ff40fe2d8f70da3fa9e1e",
+    "native_routes/batch-000037.json.gz": "7c5d53290cd25dc14dfdd05ff092bad3f964e80553a29a843a14a8c9ea552f81",
+    "native_routes/batch-000038.json.gz": "71659d7d852278a871f60a729f54ba16754c7d39daa8388ef9f055de6bc8f7ea",
+    "native_routes/batch-000039.json.gz": "52300c9cadefe0f6247a6ca89986e078f935de9cb2d822cf9a3e40c853106df6",
+    "native_routes/batch-000040.json.gz": "99cba42d4b18432178f53964af04049e6035caf44e502a31c1a120e93cb0a701",
+    "native_routes/batch-000041.json.gz": "bf1407741ef5e40d4ae4062129862c398fd352dffca4fa4cd954be083ddede94",
+    "native_routes/batch-000042.json.gz": "dd5aa6f174ee50f75fcb3727555be50085e012c2bd4235591e60b88e0d6c0bf3",
+    "native_routes/batch-000043.json.gz": "552a3f6d3040a1fcf21e30f91b733e611f567ab18bd2ea0aac3eedb150223423",
+    "native_routes/batch-000044.json.gz": "7b6ba6045c32f52c7ee16e3118c859e4f2a9cacc44dae91dd41b18307b8884b4",
+    "native_routes/batch-000045.json.gz": "4080127207b5d2ed6d4aed65ee7e9aa4961c3c9d4dfe2703902b405f9669643c",
+    "native_routes/batch-000046.json.gz": "1017b2d2250d5055b75aebde52bb847b0a14eebdf7b6f43d4608993ae334ad0d",
+    "native_routes/batch-000047.json.gz": "e9fd619825cbfe89e89c63efefbf604b8d7ba334def473edeaf72a6a7c8631f0",
+    "native_routes/batch-000048.json.gz": "c654a17495559243421790cafef76c0ba3b46ca75f045141703e70d31b552c9e",
+    "native_routes/batch-000049.json.gz": "b4747a00691a36467c80528008bd0891a016634d7c22dd47638afc5ef6b45d7c",
+    "native_routes/batch-000050.json.gz": "7f07225ae32cfa5fc7374393db841fb28bcebb3db561e08222672cfb199bc3b3",
+    "native_routes/batch-000051.json.gz": "7b4f79663407b548fd9596bbbdabcde42bc55810d8176129c029bedbc6cb25d8",
+    "native_routes/batch-000052.json.gz": "f1632719e0fa4556fbe6b1312c7e4119ba2e7455a411e53024db4f2e29fc0ad9",
+    "native_routes/batch-000053.json.gz": "6bf8bc2b623043d470ed602a649704a8c377d66bc36ff75d78f485a0ab802772",
+    "native_routes/batch-000054.json.gz": "d85d769d32b6c428457ad9a19b41bf68d139793d4b7f5eaa9702cf6eb361c14c",
+    "native_routes/batch-000055.json.gz": "b2e2263664e3cc6b4b079b8cb5ec94540bf1ce9bf6d33e5d6a127b342d0d30b8",
+    "native_routes/batch-000056.json.gz": "4ace34e023622b031a7c9e190abfec148cfe71cc39b8652279c81e9db14ec543",
+    "native_routes/batch-000057.json.gz": "6af57cb04df3dc407a73c1089180bf8986111777bb6d0b22d43ce0aaff802782",
+    "native_routes/batch-000058.json.gz": "336c72926a62c5252959251a8aaaddf89a7662dd6ae886c1c46edb2e861a7b7e",
+    "native_routes/batch-000059.json.gz": "611bd965f5e4b5e00d89dada64fad8b731bcf851790f2fef1ef721621cc1b7c1",
+    "native_routes/batch-000060.json.gz": "7035fbc3c6af19e13d75bcd26fc48d8bb7f09fec859e7c6f82486a6bd1fca044",
+    "native_routes/batch-000061.json.gz": "b63748b45c2bc7a8b3c8366a3e31d710dc5a7019a383785663f5aee35e27fd3a",
+    "native_routes/batch-000062.json.gz": "5aaa5f48b164f960b0d19dc5ac75b8b9ed7acdfff6a1fbafe95e0405e2701c21",
+    "native_routes/batch-000063.json.gz": "34b84cc5ddeca3eccfec06cf11e7b2717482460e5415916301db5c04c719fb9c",
+    "native_routes/batch-000064.json.gz": "a7d520e6f7b9875979d9eba785b29a9575ca727677236d3174f1368732d4dd4d",
+    "native_routes/batch-000065.json.gz": "13e9abc6735c687af355eacd818ff09ac3a41cafce8207f9ef0f6f35250fef39",
+    "native_routes/batch-000066.json.gz": "7ccb1cf106708f52eab9270be2fdaffef83d8fd46fb7c99bbf56c1e863118b18",
+    "native_routes/batch-000067.json.gz": "b78966bc6d0acd17683549383b0c3f9dcf8f2ec2b0a2b0b67e7f3f3006ba55ab",
+    "native_routes/batch-000068.json.gz": "0e2eb4ab68051200317d50e0d784839fa14ee2cb49c3cabe7040b44a6e65807e",
+    "native_routes/batch-000069.json.gz": "226e759d53694dc4833882e414fe648b74512e53d0da2e020f0031b852ddc89c",
+    "native_routes/batch-000070.json.gz": "a2a64e1135f1b6a1a75e2e5c66c0e4c3ed85b6a330c5b8bc3add4f832f7488f7",
+    "native_routes/batch-000071.json.gz": "a3710450fbedd37825df9ff71315401f35bfc131d010474c29f640ea57c2b321",
+    "native_routes/manifest.json": "30b238d4b1d9b905f7a251534c3241f91b5db48ff6b20f62a04d640f63787772",
+    "native_routes/requests.json.gz": "12090977890aa5ef3094b8c9ce86ad99b97062689a330943376ce0a0141c52f7",
+    "native_routes/routing_topology.json.gz": "69a8678cb4b622490ac8c618e8f4705329d6bf4fb832b8855b94d92f92ddcd22",
+    "python_planner_reference.json.gz": "2aa7f5e84516288ee22a4f0b6961c285671c66b197953a1ef2f85d2f4517592a",
+    "route_geometry.json.gz": "848f3b51c374083f3287d17061b26d661ebf7f687a24eb0b1235adeb6dbc5785",
+    "source_manifest.json": "3b05cea24d105f1ecf440f1878e5ad7295b0e2ae279ea663f018d192bb534751",
+    "../../matching_analysis.py": "004127dd37b2c5b7459c10ab4e2a8199dd7700048bf4966c1336296654aa1ee5",
+    "../../matching_bounds.py": "dd3c2c492bac3c37c0b84b699ae3ee08962236c20f2e0cc35d09cd7a5fe089c1",
+    "../../matching_routes.py": "d31ffe448fe296f273dd73afabdd0e38453291875f6a6394753e23ab57cddccb",
+    "../../prepare_historical_matching_week.py": "e629ee0d99750ca710ac036202ac1de9e0162700586f7b336d41fb6eda06cca6",
+    "../../verify_matching_evidence.py": "66d6d3f7c63b49ed8501c11382ee9c536f17ecd25e2da551fc1ec3fe65e4ea85",
+    "../../../../models/query_APIs/query_routing.py": "cf7eaf6517d32cf26eff8059330aba2e5d15b28d3bbe933ab95ccece57cda682",
+    "../../../../utils/transit_intermodal.py": "45bf3c859e67902bcd3f4c1bcb2d2c35c200dcedfb21b5a1485ee33529cf8351",
+    "../../../../utils/transit_observed.py": "51d694fca11dc66bae6fb520f8354c3c7fef3bd9e9dec49afd24005bad46f1e5"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": "Original passengers; final destination completion required",
+  "scenarios": {
+    "baseline": {
+      "served_passengers_by_path": {
+        "direct": 863
+      },
+      "completed_requests_by_path": {
+        "direct": 841
+      },
+      "abandoned_passengers_by_stage": {
+        "direct": 697
+      },
+      "generated_passengers": 1560,
+      "served_passengers": 863
+    },
+    "intermodal": {
+      "served_passengers_by_path": {
+        "connecting": 243,
+        "direct": 516,
+        "recovery": 35
+      },
+      "completed_requests_by_path": {
+        "connecting": 238,
+        "direct": 509,
+        "recovery": 33
+      },
+      "abandoned_passengers_by_stage": {
+        "bus": 223,
+        "direct": 307,
+        "access": 192,
+        "transfer": 31,
+        "egress": 10,
+        "recovery": 3
+      },
+      "generated_passengers": 1560,
+      "served_passengers": 794
+    }
+  }
+}

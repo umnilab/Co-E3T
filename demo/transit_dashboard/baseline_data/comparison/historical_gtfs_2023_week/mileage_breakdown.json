@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "status": "verified",
+  "comparison_id": "transit-comparison-week-20261204",
+  "distance_unit": "miles",
+  "scenarios": {
+    "baseline": {
+      "available": true,
+      "strategy": "door_to_door",
+      "fleet_size": 20,
+      "simulated_seconds": 604800.0,
+      "original_requests": 825,
+      "categories": [
+        {
+          "key": "occupied",
+          "label": "Carrying passengers",
+          "completed_legs": 811,
+          "unfinished_legs": 0,
+          "distance_meters": 6887940.57216863,
+          "energy_kwh": 1456.5743155173168,
+          "distance_miles": 4279.967845388325,
+          "share_percent": 37.55034233397488
+        },
+        {
+          "key": "pickup",
+          "label": "Driving to pickup",
+          "completed_legs": 811,
+          "unfinished_legs": 0,
+          "distance_meters": 10801319.476064106,
+          "energy_kwh": 2297.3075042641135,
+          "distance_miles": 6711.628760578289,
+          "share_percent": 58.88454462334866
+        },
+        {
+          "key": "charging_outbound",
+          "label": "Driving to charge",
+          "completed_legs": 97,
+          "unfinished_legs": 0,
+          "distance_meters": 324742.4377245438,
+          "energy_kwh": 67.05700805846355,
+          "distance_miles": 201.78559569895796,
+          "share_percent": 1.770368019172219
+        },
+        {
+          "key": "charging_return",
+          "label": "Returning from charging",
+          "completed_legs": 97,
+          "unfinished_legs": 0,
+          "distance_meters": 329213.9643932768,
+          "energy_kwh": 63.921903519018045,
+          "distance_miles": 204.5640735562296,
+          "share_percent": 1.7947450235042348
+        },
+        {
+          "key": "cruising",
+          "label": "Cruising without an assignment",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        },
+        {
+          "key": "relocation",
+          "label": "Other relocation",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        },
+        {
+          "key": "parking",
+          "label": "Parked or held idle",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        }
+      ],
+      "total_vehicle_mileage_miles": 11397.946276142407,
+      "total_deadhead_mileage_miles": 7117.978430229327,
+      "no_cruising_observed": true,
+      "idle_policy": {
+        "external_dispatch": true,
+        "external_repositioning": true,
+        "curbside_hold_enabled": true,
+        "automatic_charging_enabled": true
+      },
+      "reconciliation": {
+        "verified": true,
+        "log_total_miles": 11397.946275221802,
+        "log_empty_miles": 7117.978429833477,
+        "total_error_miles": 9.206050890497863e-07,
+        "empty_error_miles": 3.9585029298905283e-07,
+        "tolerance_miles": 0.0001,
+        "completed_log_rows": 1816,
+        "unfinished_log_rows": 0
+      },
+      "evidence": [
+        {
+          "path": "output/transit-comparison-week-20261204/baseline/metrics.json",
+          "sha256": "6cf23623646f13dead94bff9c31eab95098678128fdb662a919a1b4c6cf33f2c"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/baseline/configuration.json",
+          "sha256": "d201197c35d07422688af802bebeded88784f3f1177127dba4c9c21c84fdfd47"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/baseline/experiment.json",
+          "sha256": "3ca52540aff668a844e19a23b221ebef538d0dabe4f89132067511075f6536b6"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/baseline/native_run.json",
+          "sha256": "ff1cb23f880c32370e0409f01527806cfbc2a8923d2c858eafa18ee33b835360"
+        },
+        {
+          "path": "output/transit_calibration_db51c3a9e7_20261204_150206_seed_42/data/Data.properties",
+          "sha256": "f676c2e955cf4a0163ab79724cf618fae03b8cc6ea7b12fa247ffa6656ba151a"
+        },
+        {
+          "path": "output/transit_calibration_db51c3a9e7_20261204_150206_seed_42/agg_output/0_0/EVLog-2026-12-04-02-02-24.csv",
+          "sha256": "c194f8df5b861550a36275a16c5510256c69127ccf1d71eacd9b4ab274f5765b"
+        },
+        {
+          "path": "output/transit_calibration_db51c3a9e7_20261204_150206_seed_42/agg_output/0_0/UnfinishedTripLog-2026-12-04-02-02-24.csv",
+          "sha256": "7f6ab4679aa5a4c3e4363a39ffb2a3d483d364ad81ef802173eae83112ce9eb6"
+        }
+      ]
+    },
+    "intermodal": {
+      "available": true,
+      "strategy": "intermodal",
+      "fleet_size": 20,
+      "simulated_seconds": 604800.0,
+      "original_requests": 825,
+      "categories": [
+        {
+          "key": "occupied",
+          "label": "Carrying passengers",
+          "completed_legs": 1009,
+          "unfinished_legs": 0,
+          "distance_meters": 5293893.780594243,
+          "energy_kwh": 1140.964992938659,
+          "distance_miles": 3289.473090025652,
+          "share_percent": 29.851785230192363
+        },
+        {
+          "key": "pickup",
+          "label": "Driving to pickup",
+          "completed_legs": 1009,
+          "unfinished_legs": 0,
+          "distance_meters": 12069553.286928356,
+          "energy_kwh": 2644.7401281728507,
+          "distance_miles": 7499.672715670705,
+          "share_percent": 68.05911253196771
+        },
+        {
+          "key": "charging_outbound",
+          "label": "Driving to charge",
+          "completed_legs": 97,
+          "unfinished_legs": 0,
+          "distance_meters": 177795.98838454884,
+          "energy_kwh": 39.783933038827406,
+          "distance_miles": 110.47730527752229,
+          "share_percent": 1.0025753972437192
+        },
+        {
+          "key": "charging_return",
+          "label": "Returning from charging",
+          "completed_legs": 97,
+          "unfinished_legs": 0,
+          "distance_meters": 192683.87600696785,
+          "energy_kwh": 41.43076243611627,
+          "distance_miles": 119.72820975936024,
+          "share_percent": 1.0865268405962158
+        },
+        {
+          "key": "cruising",
+          "label": "Cruising without an assignment",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        },
+        {
+          "key": "relocation",
+          "label": "Other relocation",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        },
+        {
+          "key": "parking",
+          "label": "Parked or held idle",
+          "completed_legs": 0,
+          "unfinished_legs": 0,
+          "distance_meters": 0.0,
+          "energy_kwh": 0.0,
+          "distance_miles": 0.0,
+          "share_percent": 0.0
+        }
+      ],
+      "total_vehicle_mileage_miles": 11019.351322388497,
+      "total_deadhead_mileage_miles": 7729.878231892359,
+      "no_cruising_observed": true,
+      "idle_policy": {
+        "external_dispatch": true,
+        "external_repositioning": true,
+        "curbside_hold_enabled": true,
+        "automatic_charging_enabled": true
+      },
+      "reconciliation": {
+        "verified": true,
+        "log_total_miles": 11019.351320733238,
+        "log_empty_miles": 7729.878230707586,
+        "total_error_miles": 1.6552585293538868e-06,
+        "empty_error_miles": 1.1847723726532422e-06,
+        "tolerance_miles": 0.0001,
+        "completed_log_rows": 2212,
+        "unfinished_log_rows": 0
+      },
+      "evidence": [
+        {
+          "path": "output/transit-comparison-week-20261204/intermodal/metrics.json",
+          "sha256": "ec12478f0ee213714c3d0aece7e0bee8094f5ed0c58e1c3ba68bb474da054416"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/intermodal/configuration.json",
+          "sha256": "23bda996e78c892026fe848cd6157ea14ef5ae3304afd181da211c7a9480c4da"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/intermodal/experiment.json",
+          "sha256": "cef3e20b065fbb18514aad0c3ed2389f518c78f42c67b67acbb3bca6ef5aa24f"
+        },
+        {
+          "path": "output/transit-comparison-week-20261204/intermodal/native_run.json",
+          "sha256": "72e1e0be9afd64cd618153cf637dca2c9e892508d861b194d998af0509258035"
+        },
+        {
+          "path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/data/Data.properties",
+          "sha256": "33f077e5f93b99be06e41fd71a957399a9a499b33ffa71c929c541c174fc91a1"
+        },
+        {
+          "path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/agg_output/0_0/EVLog-2026-12-04-03-00-02.csv",
+          "sha256": "e45c65e91b09a94b4a85609d6e02f85ffdf92a06f11dd76e6d395858913a0355"
+        },
+        {
+          "path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/agg_output/0_0/UnfinishedTripLog-2026-12-04-03-00-02.csv",
+          "sha256": "7f6ab4679aa5a4c3e4363a39ffb2a3d483d364ad81ef802173eae83112ce9eb6"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "scope": "Only the isolated trial's microtransit taxis; fixed buses are excluded.",
+    "pickup": "Native pickup-leg travel. Reserved seats are not physical occupancy; the empty-mileage reconciliation verifies this decomposition.",
+    "charging_return": "Native relocation legs originating at a negative charging-station ID.",
+    "parking": "Curbside or reserved-space holding contributes no driven mileage. Vacant time can accumulate while parked.",
+    "energy_kwh": "Native net trip consumption; charging input is not consumption, and regenerative values can be negative."
+  },
+  "limitations": [
+    "These are the prior completed comparison runs, not new outcomes under a changed supply model.",
+    "Trip-state totals do not explain route choice, optimal pickup distance, or passenger waiting time.",
+    "Distance reconciliation is required; missing logs or pooled pickup occupancy are not silently labeled as empty travel."
+  ]
+}

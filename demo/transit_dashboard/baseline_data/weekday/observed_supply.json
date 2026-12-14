@@ -1,0 +1,2201 @@
+{
+  "schema_version": 1,
+  "status": "verified",
+  "source_workbook": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+  "source_sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+  "network_sha256": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+  "model_sha256": "6034aa0c39abb0f83d500e60064a6ddb921422b368b7ef99e96407208183c0af",
+  "data_audit_sha256": "cda755893ac77d0193e4abc6b6d573a816eacbeadd6dfc993419ea7f3ce819ef",
+  "script_sha256": "f72114e40b9cbe2415b2ddcef4e25c5efbe8df819d8a6bc4fd1096acee869b3f",
+  "period": {
+    "start": "2022-07-01",
+    "end": "2023-06-30",
+    "weekday_only": true,
+    "days": 261
+  },
+  "definition": "Distinct Vehicle IDs linked to at least one request attempt or completed attempt on each source weekday, including zero-completion weekdays.",
+  "cohorts": {
+    "full_assigned": {
+      "requests": 121045,
+      "requests_missing_vehicle_id": 53920,
+      "splits": {
+        "annual": {
+          "days": 261,
+          "mean": 18.99616858237548,
+          "median": 20,
+          "min": 0,
+          "max": 31,
+          "days_at_least_17": 237,
+          "days_at_least_19": 193,
+          "histogram": {
+            "0": 2,
+            "7": 5,
+            "9": 2,
+            "11": 1,
+            "12": 1,
+            "13": 3,
+            "14": 2,
+            "15": 2,
+            "16": 6,
+            "17": 12,
+            "18": 32,
+            "19": 58,
+            "20": 71,
+            "21": 40,
+            "22": 18,
+            "23": 3,
+            "25": 1,
+            "26": 1,
+            "31": 1
+          }
+        },
+        "train": {
+          "days": 196,
+          "mean": 19.102040816326532,
+          "median": 20.0,
+          "min": 0,
+          "max": 31,
+          "days_at_least_17": 179,
+          "days_at_least_19": 151,
+          "histogram": {
+            "0": 2,
+            "7": 5,
+            "11": 1,
+            "12": 1,
+            "13": 2,
+            "14": 1,
+            "15": 1,
+            "16": 4,
+            "17": 7,
+            "18": 21,
+            "19": 38,
+            "20": 59,
+            "21": 34,
+            "22": 16,
+            "23": 2,
+            "25": 1,
+            "31": 1
+          }
+        },
+        "retrospective_apr_jun": {
+          "days": 65,
+          "mean": 18.676923076923078,
+          "median": 19,
+          "min": 9,
+          "max": 26,
+          "days_at_least_17": 58,
+          "days_at_least_19": 42,
+          "histogram": {
+            "9": 2,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 2,
+            "17": 5,
+            "18": 11,
+            "19": 20,
+            "20": 12,
+            "21": 6,
+            "22": 2,
+            "23": 1,
+            "26": 1
+          }
+        }
+      }
+    },
+    "full_completed": {
+      "requests": 63760,
+      "requests_missing_vehicle_id": 7,
+      "splits": {
+        "annual": {
+          "days": 261,
+          "mean": 18.988505747126435,
+          "median": 20,
+          "min": 0,
+          "max": 31,
+          "days_at_least_17": 237,
+          "days_at_least_19": 193,
+          "histogram": {
+            "0": 2,
+            "6": 1,
+            "7": 4,
+            "9": 2,
+            "11": 1,
+            "12": 1,
+            "13": 3,
+            "14": 2,
+            "15": 2,
+            "16": 6,
+            "17": 12,
+            "18": 32,
+            "19": 59,
+            "20": 70,
+            "21": 40,
+            "22": 18,
+            "23": 3,
+            "25": 1,
+            "26": 1,
+            "31": 1
+          }
+        },
+        "train": {
+          "days": 196,
+          "mean": 19.091836734693878,
+          "median": 20.0,
+          "min": 0,
+          "max": 31,
+          "days_at_least_17": 179,
+          "days_at_least_19": 151,
+          "histogram": {
+            "0": 2,
+            "6": 1,
+            "7": 4,
+            "11": 1,
+            "12": 1,
+            "13": 2,
+            "14": 1,
+            "15": 1,
+            "16": 4,
+            "17": 7,
+            "18": 21,
+            "19": 39,
+            "20": 58,
+            "21": 34,
+            "22": 16,
+            "23": 2,
+            "25": 1,
+            "31": 1
+          }
+        },
+        "retrospective_apr_jun": {
+          "days": 65,
+          "mean": 18.676923076923078,
+          "median": 19,
+          "min": 9,
+          "max": 26,
+          "days_at_least_17": 58,
+          "days_at_least_19": 42,
+          "histogram": {
+            "9": 2,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 2,
+            "17": 5,
+            "18": 11,
+            "19": 20,
+            "20": 12,
+            "21": 6,
+            "22": 2,
+            "23": 1,
+            "26": 1
+          }
+        }
+      }
+    },
+    "mapped_assigned": {
+      "requests": 81677,
+      "requests_missing_vehicle_id": 33581,
+      "splits": {
+        "annual": {
+          "days": 261,
+          "mean": 16.724137931034484,
+          "median": 17,
+          "min": 0,
+          "max": 21,
+          "days_at_least_17": 172,
+          "days_at_least_19": 51,
+          "histogram": {
+            "0": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "9": 2,
+            "10": 1,
+            "11": 2,
+            "12": 2,
+            "13": 4,
+            "14": 7,
+            "15": 13,
+            "16": 50,
+            "17": 61,
+            "18": 60,
+            "19": 31,
+            "20": 16,
+            "21": 4
+          }
+        },
+        "train": {
+          "days": 196,
+          "mean": 16.887755102040817,
+          "median": 17.0,
+          "min": 0,
+          "max": 21,
+          "days_at_least_17": 137,
+          "days_at_least_19": 47,
+          "histogram": {
+            "0": 2,
+            "5": 2,
+            "6": 2,
+            "7": 1,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 5,
+            "15": 8,
+            "16": 34,
+            "17": 43,
+            "18": 47,
+            "19": 28,
+            "20": 16,
+            "21": 3
+          }
+        },
+        "retrospective_apr_jun": {
+          "days": 65,
+          "mean": 16.23076923076923,
+          "median": 17,
+          "min": 7,
+          "max": 21,
+          "days_at_least_17": 35,
+          "days_at_least_19": 4,
+          "histogram": {
+            "7": 1,
+            "9": 1,
+            "11": 1,
+            "12": 1,
+            "13": 3,
+            "14": 2,
+            "15": 5,
+            "16": 16,
+            "17": 18,
+            "18": 13,
+            "19": 3,
+            "21": 1
+          }
+        }
+      }
+    },
+    "mapped_completed": {
+      "requests": 45445,
+      "requests_missing_vehicle_id": 3,
+      "splits": {
+        "annual": {
+          "days": 261,
+          "mean": 16.65134099616858,
+          "median": 17,
+          "min": 0,
+          "max": 21,
+          "days_at_least_17": 169,
+          "days_at_least_19": 50,
+          "histogram": {
+            "0": 2,
+            "5": 2,
+            "6": 4,
+            "9": 2,
+            "10": 1,
+            "11": 2,
+            "12": 2,
+            "13": 5,
+            "14": 6,
+            "15": 15,
+            "16": 51,
+            "17": 65,
+            "18": 54,
+            "19": 32,
+            "20": 15,
+            "21": 3
+          }
+        },
+        "train": {
+          "days": 196,
+          "mean": 16.806122448979593,
+          "median": 17.0,
+          "min": 0,
+          "max": 21,
+          "days_at_least_17": 135,
+          "days_at_least_19": 46,
+          "histogram": {
+            "0": 2,
+            "5": 2,
+            "6": 3,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 2,
+            "14": 4,
+            "15": 10,
+            "16": 34,
+            "17": 47,
+            "18": 42,
+            "19": 29,
+            "20": 15,
+            "21": 2
+          }
+        },
+        "retrospective_apr_jun": {
+          "days": 65,
+          "mean": 16.184615384615384,
+          "median": 17,
+          "min": 6,
+          "max": 21,
+          "days_at_least_17": 34,
+          "days_at_least_19": 4,
+          "histogram": {
+            "6": 1,
+            "9": 1,
+            "11": 1,
+            "12": 1,
+            "13": 3,
+            "14": 2,
+            "15": 5,
+            "16": 17,
+            "17": 18,
+            "18": 12,
+            "19": 3,
+            "21": 1
+          }
+        }
+      }
+    }
+  },
+  "daily": [
+    {
+      "date": "2022-07-01",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-07-04",
+      "full_assigned": 7,
+      "full_completed": 7,
+      "mapped_assigned": 5,
+      "mapped_completed": 5
+    },
+    {
+      "date": "2022-07-05",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-07-06",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 21,
+      "mapped_completed": 21
+    },
+    {
+      "date": "2022-07-07",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-07-08",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-07-11",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-07-12",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-07-13",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-07-14",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-07-15",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-07-18",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-07-19",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-07-20",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-07-21",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-07-22",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-07-25",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-07-26",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-07-27",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-07-28",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-07-29",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-08-01",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-02",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-08-03",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-08-04",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-08-05",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-08",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-09",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-10",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-11",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-12",
+      "full_assigned": 14,
+      "full_completed": 14,
+      "mapped_assigned": 13,
+      "mapped_completed": 13
+    },
+    {
+      "date": "2022-08-15",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-08-16",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-17",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-18",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-19",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-22",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-23",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-08-24",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-25",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-26",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-08-29",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-08-30",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-08-31",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-01",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-02",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-05",
+      "full_assigned": 7,
+      "full_completed": 7,
+      "mapped_assigned": 6,
+      "mapped_completed": 6
+    },
+    {
+      "date": "2022-09-06",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-07",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-09-08",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-09",
+      "full_assigned": 25,
+      "full_completed": 25,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-09-12",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-09-13",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-14",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-09-15",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-09-16",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-19",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-09-20",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-21",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-09-22",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-09-23",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-09-26",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-09-27",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-09-28",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-09-29",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-09-30",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-03",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-04",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-05",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-10-06",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-07",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-10-10",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-11",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-10-12",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-13",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-14",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-17",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-18",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-19",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-20",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-21",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-10-24",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-25",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-10-26",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-27",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-10-28",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-10-31",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-11-01",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-11-02",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-11-03",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-11-04",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-11-07",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-08",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-09",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-10",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-11-11",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2022-11-14",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-11-15",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-11-16",
+      "full_assigned": 23,
+      "full_completed": 23,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-11-17",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-11-18",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-21",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-22",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2022-11-23",
+      "full_assigned": 20,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-11-24",
+      "full_assigned": 0,
+      "full_completed": 0,
+      "mapped_assigned": 0,
+      "mapped_completed": 0
+    },
+    {
+      "date": "2022-11-25",
+      "full_assigned": 7,
+      "full_completed": 6,
+      "mapped_assigned": 5,
+      "mapped_completed": 5
+    },
+    {
+      "date": "2022-11-28",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-11-29",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-11-30",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-01",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-02",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-05",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-12-06",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-07",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-08",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-12-09",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-12",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-12-13",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-12-14",
+      "full_assigned": 31,
+      "full_completed": 31,
+      "mapped_assigned": 20,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2022-12-15",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-12-16",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2022-12-19",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2022-12-20",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2022-12-21",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-12-22",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2022-12-23",
+      "full_assigned": 13,
+      "full_completed": 13,
+      "mapped_assigned": 11,
+      "mapped_completed": 11
+    },
+    {
+      "date": "2022-12-26",
+      "full_assigned": 0,
+      "full_completed": 0,
+      "mapped_assigned": 0,
+      "mapped_completed": 0
+    },
+    {
+      "date": "2022-12-27",
+      "full_assigned": 11,
+      "full_completed": 11,
+      "mapped_assigned": 10,
+      "mapped_completed": 10
+    },
+    {
+      "date": "2022-12-28",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2022-12-29",
+      "full_assigned": 12,
+      "full_completed": 12,
+      "mapped_assigned": 9,
+      "mapped_completed": 9
+    },
+    {
+      "date": "2022-12-30",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2023-01-02",
+      "full_assigned": 7,
+      "full_completed": 7,
+      "mapped_assigned": 7,
+      "mapped_completed": 6
+    },
+    {
+      "date": "2023-01-03",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-04",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-05",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-06",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2023-01-09",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-10",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-11",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-12",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-01-13",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-01-16",
+      "full_assigned": 7,
+      "full_completed": 7,
+      "mapped_assigned": 6,
+      "mapped_completed": 6
+    },
+    {
+      "date": "2023-01-17",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-18",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-19",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-20",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-23",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-24",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 21,
+      "mapped_completed": 21
+    },
+    {
+      "date": "2023-01-25",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-26",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-01-27",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-01-30",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-01-31",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-01",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 20,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-02",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-03",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-02-06",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-07",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-08",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-09",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2023-02-10",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-02-13",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-14",
+      "full_assigned": 23,
+      "full_completed": 23,
+      "mapped_assigned": 21,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2023-02-15",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-16",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-02-17",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-02-20",
+      "full_assigned": 13,
+      "full_completed": 13,
+      "mapped_assigned": 12,
+      "mapped_completed": 12
+    },
+    {
+      "date": "2023-02-21",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2023-02-22",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 20,
+      "mapped_completed": 20
+    },
+    {
+      "date": "2023-02-23",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-24",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-27",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-02-28",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-03-01",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-03-02",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-03",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-03-06",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-07",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-08",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-09",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-03-10",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-13",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-03-14",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-15",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-03-16",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-17",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-03-20",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-03-21",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-03-22",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-03-23",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-03-24",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-03-27",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-03-28",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-03-29",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-03-30",
+      "full_assigned": 15,
+      "full_completed": 15,
+      "mapped_assigned": 14,
+      "mapped_completed": 13
+    },
+    {
+      "date": "2023-03-31",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2023-04-03",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-04-04",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-04-05",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2023-04-06",
+      "full_assigned": 26,
+      "full_completed": 26,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-04-07",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 13,
+      "mapped_completed": 13
+    },
+    {
+      "date": "2023-04-10",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-11",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-12",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-04-13",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-04-14",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-04-17",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-18",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-04-19",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-04-20",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-21",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-04-24",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-25",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-04-26",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-04-27",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-04-28",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-05-01",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 19,
+      "mapped_completed": 19
+    },
+    {
+      "date": "2023-05-02",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-05-03",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-05-04",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-05",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-08",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-05-09",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-05-10",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-11",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-05-12",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-15",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-05-16",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-05-17",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-05-18",
+      "full_assigned": 13,
+      "full_completed": 13,
+      "mapped_assigned": 11,
+      "mapped_completed": 11
+    },
+    {
+      "date": "2023-05-19",
+      "full_assigned": 14,
+      "full_completed": 14,
+      "mapped_assigned": 12,
+      "mapped_completed": 12
+    },
+    {
+      "date": "2023-05-22",
+      "full_assigned": 15,
+      "full_completed": 15,
+      "mapped_assigned": 13,
+      "mapped_completed": 13
+    },
+    {
+      "date": "2023-05-23",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-24",
+      "full_assigned": 16,
+      "full_completed": 16,
+      "mapped_assigned": 13,
+      "mapped_completed": 13
+    },
+    {
+      "date": "2023-05-25",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-26",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-05-29",
+      "full_assigned": 9,
+      "full_completed": 9,
+      "mapped_assigned": 7,
+      "mapped_completed": 6
+    },
+    {
+      "date": "2023-05-30",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-05-31",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-01",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-06-02",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-05",
+      "full_assigned": 17,
+      "full_completed": 17,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-06",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-07",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-08",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-09",
+      "full_assigned": 23,
+      "full_completed": 23,
+      "mapped_assigned": 21,
+      "mapped_completed": 21
+    },
+    {
+      "date": "2023-06-12",
+      "full_assigned": 18,
+      "full_completed": 18,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-13",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-14",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-15",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-06-16",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-06-19",
+      "full_assigned": 9,
+      "full_completed": 9,
+      "mapped_assigned": 9,
+      "mapped_completed": 9
+    },
+    {
+      "date": "2023-06-20",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 15,
+      "mapped_completed": 15
+    },
+    {
+      "date": "2023-06-21",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    },
+    {
+      "date": "2023-06-22",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-23",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 14,
+      "mapped_completed": 14
+    },
+    {
+      "date": "2023-06-26",
+      "full_assigned": 20,
+      "full_completed": 20,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-27",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-28",
+      "full_assigned": 21,
+      "full_completed": 21,
+      "mapped_assigned": 18,
+      "mapped_completed": 18
+    },
+    {
+      "date": "2023-06-29",
+      "full_assigned": 19,
+      "full_completed": 19,
+      "mapped_assigned": 17,
+      "mapped_completed": 17
+    },
+    {
+      "date": "2023-06-30",
+      "full_assigned": 22,
+      "full_completed": 22,
+      "mapped_assigned": 16,
+      "mapped_completed": 16
+    }
+  ],
+  "limitations": [
+    "Operating Vehicle IDs per day are not simultaneously available vehicles, shift coverage, owned fleet size, or vehicles available for dispatch.",
+    "Six-seat filtering limits passenger party size; it does not establish actual observed vehicle capacity.",
+    "Assigned IDs on canceled/no-show attempts do not establish actual operation for those requests.",
+    "Mapped completed counts apply the same rounded-coordinate signature, road snap, capacity and distinct-zone rules as data_audit.json.",
+    "Apr-Jun has informed development; it is not an untouched validation set."
+  ]
+}

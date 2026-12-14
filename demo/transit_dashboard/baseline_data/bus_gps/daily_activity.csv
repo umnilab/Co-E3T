@@ -1,0 +1,10 @@
+date,weekday,coverage_status,observed_vehicle_count,retained_gps_points,replay_segments,first_gps_epoch,last_gps_epoch,published_gtfs_trip_count
+2025-02-17,Monday,partial_collection_endpoint,45,65280,439,1739808411.0,1739855458.0,667
+2025-02-18,Tuesday,observed,51,91151,645,1739873563.0,1739944789.0,1147
+2025-02-19,Wednesday,observed,47,83411,629,1739944805.0,1740028657.0,667
+2025-02-20,Thursday,observed,44,78840,623,1740046368.0,1740115175.0,667
+2025-02-21,Friday,observed,48,65352,575,1740132854.0,1740203606.0,667
+2025-02-22,Saturday,observed,40,43277,436,1740219773.0,1740286075.0,480
+2025-02-23,Sunday,no_gps_observations_despite_scheduled_service,0,0,0,,,667
+2025-02-24,Monday,observed,45,61880,623,1740391224.0,1740459996.0,667
+2025-02-25,Tuesday,partial_collection_endpoint,44,38524,460,1740478311.0,1740520084.0,1147

@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "weekday_window": "Monday-Friday; 120h",
+  "common_patience_budgets": 1524,
+  "original_party_draws_sha256": "9ff8030cfa47c1f7d51be5b4f31ac8faf62afaab43e1226b7feb9e85983936fa",
+  "baseline": {
+    "status": "passed",
+    "requests": 1524,
+    "passengers": 1560,
+    "native_confirmed_cancellations": 683,
+    "transfer_gap_abandonments": 0,
+    "patience_abandoned_requests": 683,
+    "patience_abandoned_passengers": 697,
+    "other_abandonment_reasons": {},
+    "maximum_budget_overshoot_seconds": 0.19957471395591142,
+    "native_pickup_records_checked": 841,
+    "original_party_draws_sha256": "9ff8030cfa47c1f7d51be5b4f31ac8faf62afaab43e1226b7feb9e85983936fa",
+    "exposure_basis": "Independent sum of ready-to-pickup waits and unserved/transfer waiting through the terminal clock; onboard time excluded"
+  },
+  "intermodal": {
+    "status": "passed",
+    "requests": 1524,
+    "passengers": 1560,
+    "native_confirmed_cancellations": 714,
+    "transfer_gap_abandonments": 30,
+    "patience_abandoned_requests": 744,
+    "patience_abandoned_passengers": 766,
+    "other_abandonment_reasons": {},
+    "maximum_budget_overshoot_seconds": 0.19957471395591142,
+    "native_pickup_records_checked": 1559,
+    "original_party_draws_sha256": "9ff8030cfa47c1f7d51be5b4f31ac8faf62afaab43e1226b7feb9e85983936fa",
+    "exposure_basis": "Independent sum of ready-to-pickup waits and unserved/transfer waiting through the terminal clock; onboard time excluded"
+  }
+}

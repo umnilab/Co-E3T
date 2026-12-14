@@ -1,0 +1,3 @@
+.build/
+.chart-data-*/
+node_modules/

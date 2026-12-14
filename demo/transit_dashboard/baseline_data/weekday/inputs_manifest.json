@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "weekday_input_package",
+  "fit_status": "inputs_only_no_fitted_policy_published",
+  "inputs": {
+    "all_year": {
+      "path": "all_attempts.json",
+      "sha256": "6034aa0c39abb0f83d500e60064a6ddb921422b368b7ef99e96407208183c0af",
+      "source_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_weekday_calibration_20261206\\data_audit.demand_model.json"
+    },
+    "train": {
+      "path": "all_attempts.train.json",
+      "sha256": "882f182aadd9a7c9c4b10f09bab9b898df57fedbe8fd327c57745fd49f67f867",
+      "source_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_weekday_calibration_20261206\\data_audit.demand_model.train.json"
+    },
+    "holdout": {
+      "path": "all_attempts.holdout.json",
+      "sha256": "6a4b3c1d320ab4a493d849181977cb391ee3249f0bb19ec89e08f746c01d08b5",
+      "source_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_weekday_calibration_20261206\\data_audit.demand_model.holdout.json"
+    },
+    "bus_gps": {
+      "path": "observed_service.json.gz",
+      "sha256": "efb548c80fdfab243dd38bcad368e98ec759baa541df7e83f84f30d63806f7c0",
+      "source_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_weekday_calibration_20261206\\weekday_bus_supply.json.gz",
+      "source_sha256": "617f897b189d4c667735459a246065dd8c5e4da46ceca1769b57d1e30d4839c0",
+      "publication_change": "Only gtfs_file rewritten to ../bus_gps/gtfs_2025.zip"
+    },
+    "audit": {
+      "path": "data_audit.json",
+      "sha256": "f4d35cfd50c4d21e9a421d97bbd1786e8e0f644edbf5e69a3ef0ddb32a08ff7f",
+      "source_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_weekday_calibration_20261206\\data_audit.json"
+    },
+    "gtfs": {
+      "path": "../bus_gps/gtfs_2025.zip",
+      "sha256": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6"
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "models": {
+      "all_year": {
+        "retained_requests": 81677,
+        "retained_passengers": 84471,
+        "training_days": 261,
+        "first_training_date": "2022-07-01",
+        "last_training_date": "2023-06-30",
+        "weekend_training_dates": 0,
+        "weekday_mean_requests": [
+          294.03846153846155,
+          324.09615384615387,
+          326.5192307692308,
+          321.84615384615387,
+          298.47169811320754
+        ]
+      },
+      "train": {
+        "retained_requests": 60700,
+        "retained_passengers": 62824,
+        "training_days": 196,
+        "first_training_date": "2022-07-01",
+        "last_training_date": "2023-03-31",
+        "weekend_training_dates": 0,
+        "weekday_mean_requests": [
+          293.3333333333333,
+          318.1025641025641,
+          325.56410256410254,
+          318.12820512820514,
+          293.75
+        ]
+      },
+      "holdout": {
+        "retained_requests": 20977,
+        "retained_passengers": 21647,
+        "training_days": 65,
+        "first_training_date": "2023-04-03",
+        "last_training_date": "2023-06-30",
+        "weekend_training_dates": 0,
+        "weekday_mean_requests": [
+          296.15384615384613,
+          342.0769230769231,
+          329.38461538461536,
+          333,
+          313
+        ]
+      }
+    },
+    "bus": {
+      "run_count": 3095,
+      "vehicle_count": 53,
+      "runs_by_simulation_date": {
+        "2025-02-17": 623,
+        "2025-02-18": 645,
+        "2025-02-19": 629,
+        "2025-02-20": 623,
+        "2025-02-21": 575
+      },
+      "monday_source_date": "2025-02-24",
+      "monday_epoch_shift_seconds": -604800.0,
+      "gtfs_relative_path": "../bus_gps/gtfs_2025.zip",
+      "gtfs_sha256": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6"
+    },
+    "network_sha256": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6"
+  },
+  "scope": "Anonymous aggregated weekday request-attempt demand and declared observed bus weekday mapping. No original passenger IDs, addresses, individual records, or fitted behavioral claim.",
+  "reproduce": "python -m demo.transit_dashboard.publish_weekday_inputs"
+}

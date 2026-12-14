@@ -1,0 +1,65 @@
+{
+  "kind": "original_passenger_outcome_breakdown",
+  "source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "e498f8580b6e92db4fc97a256430dec9249719e3542f36ccd149f0b0f14ebde8",
+    "orchestration": "54e3aab781e7a77c1b779c0e43afb6d5305f79ce9dc4402e6d8daf6f577af99a",
+    "bus_supply": "509bac1a1d3db5b0fee2ab6e83df2f024e762d6a6a1f9b5418c45d31e4dcc2cb",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "comparison_sha256": "54ca75e610cd2ad0401c333c41c72cb88bfb0706c18982a043264cda4629aee4",
+  "scenarios": {
+    "baseline": {
+      "completed_direct": {
+        "requests": 887,
+        "passengers": 910
+      },
+      "completed_connecting": {
+        "requests": 0,
+        "passengers": 0
+      },
+      "completed_recovery": {
+        "requests": 0,
+        "passengers": 0
+      },
+      "abandoned": {
+        "requests": 13,
+        "passengers": 13
+      },
+      "unfinished": {
+        "requests": 0,
+        "passengers": 0
+      }
+    },
+    "intermodal": {
+      "completed_direct": {
+        "requests": 484,
+        "passengers": 499
+      },
+      "completed_connecting": {
+        "requests": 395,
+        "passengers": 403
+      },
+      "completed_recovery": {
+        "requests": 17,
+        "passengers": 17
+      },
+      "abandoned": {
+        "requests": 4,
+        "passengers": 4
+      },
+      "unfinished": {
+        "requests": 0,
+        "passengers": 0
+      }
+    }
+  }
+}

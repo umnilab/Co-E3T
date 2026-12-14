@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "kind": "native_original_journey_audit",
+  "audit_status": "passed",
+  "created_at_utc": "2026-12-04T21:56:55.633918+00:00",
+  "calibration_claim": "None. This is an unvalidated diagnostic paired comparison and evidence consistency audit.",
+  "original_demand_sha256": "e15dc5d477fe994207bc7c78af3a63a386c673f381e8570cd16bb4cb18662f90",
+  "common_settings": {
+    "taxi_count": 20,
+    "max_wait_seconds": 1800,
+    "simulation_seed": 42,
+    "demand_seed": 42,
+    "dispatch_interval_seconds": 30,
+    "demand_multiplier": 1,
+    "duration_seconds": 604800.0,
+    "service_date": "2023-06-05",
+    "start_time": "00:00:00",
+    "step_size": 0.2,
+    "microtransit_capacity": 6,
+    "fleet_placement_policy": "annual_origin_weighted",
+    "dispatch_policy": "oldest_request_nearest_available",
+    "reservation_lookahead_seconds": 0
+  },
+  "recorded_simulation_source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "gtfs": "23fd672c12809fbac240db105663f055acd0490801020aa28ba7d158e5a642fb",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "24fb9b83d8d52d8c536945373c388857422c094085b512b46d44dc4de09776d8",
+    "orchestration": "88172690e3638bc5fb470014491292a59a2c649aef23d5226ca8fd0f524af7ed",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "trials": {
+    "baseline": {
+      "audit_status": "passed",
+      "mode": "live",
+      "calibration_status_in_trial": {
+        "status": "unvalidated",
+        "message": "Trial complete; comparison and validation are required."
+      },
+      "horizon_seconds": 604800.0,
+      "elapsed_seconds": 604800.0,
+      "original_requests": 825,
+      "original_passengers": 846,
+      "completed_original_requests": 811,
+      "served_original_passengers": 832,
+      "abandoned_original_requests": 14,
+      "abandoned_original_passengers": 14,
+      "ongoing_original_requests_at_horizon": 0,
+      "service_rate_percent_reconstructed": 98.3451536643026,
+      "waiting_reconstruction": {
+        "passenger_weighted_wait_sum_seconds": 781691.8000000006,
+        "served_passenger_denominator": 832,
+        "mean_seconds": 939.5334134615392,
+        "reported_mean_seconds": 939.5334134615385,
+        "native_float_step_conversion_max_discrepancy_seconds": 5.301535111357225e-05
+      },
+      "journey_time_reconstruction": {
+        "passenger_weighted_elapsed_sum_seconds": 1188981.4,
+        "served_passenger_denominator": 832,
+        "mean_seconds": 1429.0641826923077,
+        "reported_mean_seconds": 1429.064182692308
+      },
+      "completed_native_leg_records_matched": 811,
+      "completed_native_legs_by_kind": {
+        "direct": 811
+      },
+      "outcomes_by_last_leg": [
+        {
+          "stage": "abandoned",
+          "last_leg_kind": "direct",
+          "requests": 14,
+          "passengers": 14
+        },
+        {
+          "stage": "completed",
+          "last_leg_kind": "direct",
+          "requests": 811,
+          "passengers": 832
+        }
+      ],
+      "planned_detour_ratio": {
+        "count": 0
+      },
+      "schedule_recheck": {
+        "bus_legs_with_eligible_scheduled_departure": 0,
+        "recovery_legs_without_eligible_scheduled_departure": 0,
+        "actual_access_completion_minus_forecast_seconds": {
+          "count": 0
+        },
+        "abandoned_bus_queue_elapsed_seconds": {
+          "count": 0
+        },
+        "queue_expiry_before_next_scheduled_board": []
+      }
+    },
+    "intermodal": {
+      "audit_status": "passed",
+      "mode": "live",
+      "calibration_status_in_trial": {
+        "status": "unvalidated",
+        "message": "Trial complete; comparison and validation are required."
+      },
+      "horizon_seconds": 604800.0,
+      "elapsed_seconds": 604800.0,
+      "original_requests": 825,
+      "original_passengers": 846,
+      "completed_original_requests": 560,
+      "served_original_passengers": 568,
+      "abandoned_original_requests": 265,
+      "abandoned_original_passengers": 278,
+      "ongoing_original_requests_at_horizon": 0,
+      "service_rate_percent_reconstructed": 67.13947990543736,
+      "waiting_reconstruction": {
+        "passenger_weighted_wait_sum_seconds": 757201.1999999991,
+        "served_passenger_denominator": 568,
+        "mean_seconds": 1333.1007042253507,
+        "reported_mean_seconds": 1333.1007042253523,
+        "native_float_step_conversion_max_discrepancy_seconds": 5.480349045683397e-05
+      },
+      "journey_time_reconstruction": {
+        "passenger_weighted_elapsed_sum_seconds": 1042903.7999999993,
+        "served_passenger_denominator": 568,
+        "mean_seconds": 1836.0982394366185,
+        "reported_mean_seconds": 1836.09823943662
+      },
+      "completed_native_leg_records_matched": 1094,
+      "completed_native_legs_by_kind": {
+        "access": 449,
+        "bus": 85,
+        "egress": 85,
+        "direct": 360,
+        "recovery": 115
+      },
+      "outcomes_by_last_leg": [
+        {
+          "stage": "abandoned",
+          "last_leg_kind": "access",
+          "requests": 10,
+          "passengers": 10
+        },
+        {
+          "stage": "abandoned",
+          "last_leg_kind": "bus",
+          "requests": 246,
+          "passengers": 259
+        },
+        {
+          "stage": "abandoned",
+          "last_leg_kind": "direct",
+          "requests": 6,
+          "passengers": 6
+        },
+        {
+          "stage": "abandoned",
+          "last_leg_kind": "recovery",
+          "requests": 3,
+          "passengers": 3
+        },
+        {
+          "stage": "completed",
+          "last_leg_kind": "direct",
+          "requests": 360,
+          "passengers": 366
+        },
+        {
+          "stage": "completed",
+          "last_leg_kind": "egress",
+          "requests": 85,
+          "passengers": 85
+        },
+        {
+          "stage": "completed",
+          "last_leg_kind": "recovery",
+          "requests": 115,
+          "passengers": 117
+        }
+      ],
+      "planned_detour_ratio": {
+        "count": 459,
+        "minimum": 0.9999999999999996,
+        "median": 1.186517236604048,
+        "p90_nearest_rank": 1.451074019610716,
+        "maximum": 1.4994909458039805
+      },
+      "schedule_recheck": {
+        "bus_legs_with_eligible_scheduled_departure": 331,
+        "recovery_legs_without_eligible_scheduled_departure": 118,
+        "actual_access_completion_minus_forecast_seconds": {
+          "count": 449,
+          "minimum": -2186.4355437576305,
+          "median": 434.4779198910692,
+          "p90_nearest_rank": 1488.9811773354886,
+          "maximum": 3186.8640421770397
+        },
+        "abandoned_bus_queue_elapsed_seconds": {
+          "count": 246,
+          "minimum": 1740.6000000000001,
+          "median": 1766.7,
+          "p90_nearest_rank": 1793.0,
+          "maximum": 1800.0
+        },
+        "queue_expiry_before_next_scheduled_board": [
+          {
+            "journey_id": 205,
+            "line_id": "gtfs-5-1",
+            "scheduled_board_seconds": 121601.0,
+            "abandonment_seconds": 121560.0,
+            "seconds_before_scheduled_board": 41.0
+          },
+          {
+            "journey_id": 267,
+            "line_id": "gtfs-25-1",
+            "scheduled_board_seconds": 136991.0,
+            "abandonment_seconds": 136980.0,
+            "seconds_before_scheduled_board": 11.0
+          }
+        ]
+      }
+    }
+  },
+  "realized_detour": {
+    "scope": "Completed original journeys using all three legs; native occupied EVLog distances plus BusLog segments between exact boarding and alighting ticks.",
+    "planned_ratio_threshold": 1.5,
+    "native_total_over_planned_direct": {
+      "count": 85,
+      "minimum": 1.1229452314672714,
+      "median": 1.5206536107508748,
+      "p90_nearest_rank": 1.9720454726218508,
+      "maximum": 2.291700940133634,
+      "above_threshold_count": 47
+    },
+    "native_total_over_matched_baseline_native": {
+      "count": 84,
+      "minimum": 0.9796671587194107,
+      "median": 1.2801448121111947,
+      "p90_nearest_rank": 1.6152924911766264,
+      "maximum": 1.8216079498094182,
+      "above_threshold_count": 11,
+      "missing_matched_completed_baseline_count": 1
+    }
+  },
+  "definitions": {
+    "waiting": "Passenger-weighted sum of (native pickup tick minus leg ready tick) across all legs of completed original journeys; includes transfer buffers and controller delay.",
+    "service": "Original passengers reaching the final destination divided by all original generated passengers; legs are never added to the denominator.",
+    "completed_native_leg_distance": "In-vehicle distance only; excludes taxi approach/deadhead. For abandoned originals this field can include already completed access legs.",
+    "source_hashes": "SHA256 hashes below identify the exact saved evidence read by this audit, independent of the simulation source fingerprints embedded in metrics.",
+    "native_taxi_wait_precision": "Native Java step-size conversion has float precision; agreement within 0.001 seconds is required."
+  },
+  "limitations": [
+    "One paired seed does not establish calibration or general comparative superiority.",
+    "The detour threshold is a planned shortest-road-distance filter, not a guaranteed realized-distance cap.",
+    "Bus timetable predictions differ from physical native operation; inspect bus_supply_audit.json for charging, schedule delivery, and stop-holding evidence.",
+    "Native abandonment is checked on zone refreshes; the queue limit is not an exact continuous-time patience law, and assigned taxis can arrive after that limit.",
+    "Average waiting and journey time condition on completed original passengers; abandoned passengers are retained in the service-rate denominator.",
+    "This seed has zero Saturday/Sunday requests. Fleet vacant-time totals still cover the entire 168-hour horizon.",
+    "This audit verifies original journey accounting and completed-leg distances; it does not independently reconstruct fleet energy/deadhead/vacancy totals from raw logs."
+  ],
+  "artifacts": {
+    "script": "audit_journeys.py",
+    "original_journey_rows": "journey_audit_rows.csv",
+    "native_leg_rows": "journey_audit_legs.csv",
+    "related_bus_supply_audit": "bus_supply_audit.json"
+  },
+  "evidence_files": [
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\audit_journeys.py",
+      "repository_relative_path": "output/transit-comparison-week-20261204/audit_journeys.py",
+      "size_bytes": 23142,
+      "sha256": "9fcb08e3f68eff6aee1badf5adcc5fb8d870a5b73928e22fe7f8ca96ffc7ce4a"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\baseline\\experiment.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/baseline/experiment.json",
+      "size_bytes": 35901362,
+      "sha256": "3ca52540aff668a844e19a23b221ebef538d0dabe4f89132067511075f6536b6"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\baseline\\metrics.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/baseline/metrics.json",
+      "size_bytes": 965199,
+      "sha256": "6cf23623646f13dead94bff9c31eab95098678128fdb662a919a1b4c6cf33f2c"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\baseline\\native_run.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/baseline/native_run.json",
+      "size_bytes": 271,
+      "sha256": "ff1cb23f880c32370e0409f01527806cfbc2a8923d2c858eafa18ee33b835360"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\comparison.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/comparison.json",
+      "size_bytes": 9320,
+      "sha256": "5a294cb60e2bec78cc83093dc10fad416e1e049b11ba2e0d7f491bb05ffdf667"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\intermodal\\experiment.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/intermodal/experiment.json",
+      "size_bytes": 37982391,
+      "sha256": "cef3e20b065fbb18514aad0c3ed2389f518c78f42c67b67acbb3bca6ef5aa24f"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\intermodal\\metrics.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/intermodal/metrics.json",
+      "size_bytes": 2145000,
+      "sha256": "ec12478f0ee213714c3d0aece7e0bee8094f5ed0c58e1c3ba68bb474da054416"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit-comparison-week-20261204\\intermodal\\native_run.json",
+      "repository_relative_path": "output/transit-comparison-week-20261204/intermodal/native_run.json",
+      "size_bytes": 271,
+      "sha256": "72e1e0be9afd64cd618153cf637dca2c9e892508d861b194d998af0509258035"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_calibration_39374e0f51_20261204_155945_seed_42\\agg_output\\0_0\\BusLog-2026-12-04-03-00-02.csv",
+      "repository_relative_path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/agg_output/0_0/BusLog-2026-12-04-03-00-02.csv",
+      "size_bytes": 3187510,
+      "sha256": "9b621152335cd1decb54a7025925ae6642275ef697aa2bc5bb22f2c19f401af1"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_calibration_39374e0f51_20261204_155945_seed_42\\agg_output\\0_0\\EVLog-2026-12-04-03-00-02.csv",
+      "repository_relative_path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/agg_output/0_0/EVLog-2026-12-04-03-00-02.csv",
+      "size_bytes": 223037,
+      "sha256": "e45c65e91b09a94b4a85609d6e02f85ffdf92a06f11dd76e6d395858913a0355"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_calibration_39374e0f51_20261204_155945_seed_42\\agg_output\\0_0\\RequestLog-2026-12-04-03-00-02.csv",
+      "repository_relative_path": "output/transit_calibration_39374e0f51_20261204_155945_seed_42/agg_output/0_0/RequestLog-2026-12-04-03-00-02.csv",
+      "size_bytes": 63815,
+      "sha256": "8185b63d7b40d8647df316839c986e0cc5ddaae270b85b95c63ec873bf5d955c"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_calibration_db51c3a9e7_20261204_150206_seed_42\\agg_output\\0_0\\EVLog-2026-12-04-02-02-24.csv",
+      "repository_relative_path": "output/transit_calibration_db51c3a9e7_20261204_150206_seed_42/agg_output/0_0/EVLog-2026-12-04-02-02-24.csv",
+      "size_bytes": 182979,
+      "sha256": "c194f8df5b861550a36275a16c5510256c69127ccf1d71eacd9b4ab274f5765b"
+    },
+    {
+      "absolute_path": "C:\\Users\\ALei\\Documents\\GitHub\\METS-R_HPC\\output\\transit_calibration_db51c3a9e7_20261204_150206_seed_42\\agg_output\\0_0\\RequestLog-2026-12-04-02-02-24.csv",
+      "repository_relative_path": "output/transit_calibration_db51c3a9e7_20261204_150206_seed_42/agg_output/0_0/RequestLog-2026-12-04-02-02-24.csv",
+      "size_bytes": 47376,
+      "sha256": "6b601b77b3fc4c588747e5973bd2e30684b6ee55de84883c3edaa9ba9274d727"
+    }
+  ]
+}

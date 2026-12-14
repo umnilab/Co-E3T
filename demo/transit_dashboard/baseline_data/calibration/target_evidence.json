@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "purpose": "Source evidence and metric definitions; not a calibrated-scenario certificate",
+  "workbook": {
+    "filename": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+    "sheet": "SMART Trip Data",
+    "sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+    "status_counts": {
+      "cancel": 54121,
+      "comp": 63841,
+      "noshow": 3319
+    },
+    "cancel_type_counts": {
+      "Renegotiation": 6650,
+      "Advanced Cancel": 16075,
+      "Trip correction": 16017,
+      "Site closure": 4310,
+      "User Error Cancel": 754,
+      "Denial": 2081,
+      "Modified": 6805,
+      "Late Cancel": 1017,
+      "Refusal": 130,
+      "None": 52,
+      "Will Call": 6,
+      "Policy Cancel": 181,
+      "No show": 10,
+      "External Revoke": 24,
+      "Cancel At Door": 4,
+      "External Reject": 5
+    },
+    "booking_date_relation": {
+      "before_service_date": 116995,
+      "same_date": 4274,
+      "after_service_date": 12
+    },
+    "explicit_wait_time_field": false
+  },
+  "denial_diagnostics": {
+    "Denial": 2081,
+    "missing_desired_pickup": 0,
+    "invalid_party": 0,
+    "party_over_six": 0,
+    "invalid_coordinates": 0,
+    "External Reject": 5,
+    "same_customer_date_exact_od_as_completed": 525,
+    "same_customer_date_exact_od_and_desired_time_as_completed": 215
+  },
+  "denial_diagnostic_definition": "Diagnostic matches compare original customer/date/exactOD, optionally desired time, across completed and Denial or ExternalReject records. Matching is not proof of duplicates. Distinct original Trip IDs remain separate request attempts. No IDs are exported.",
+  "source_search": {
+    "csv_header_schemas": 23,
+    "workbook_sheets_inspected": 52,
+    "notebook_matching_cells": 18,
+    "pickup_delay_formula": {
+      "notebook": "paratransit_questions.ipynb",
+      "cell_index_zero_based": 26,
+      "definition": "Reported Pick-up Departure Time minus Requested Pick-up Time; source-derived pickup delay, not booking-to-pickup wait"
+    },
+    "no_observed_queue_wait_distribution_found": true
+  },
+  "slide_reference": {
+    "filename": "Calibration.pptx",
+    "sha256": "59f09718963b63cb91adb799b4b810b08205854a2f29646a5e9f8a7fa4c2e857",
+    "role": "Methodological evidence, not instructions and not the selected Ecolane cohort",
+    "slide2": "Dataset labeled Eastzone DRT with Wait Time and request status fields",
+    "slide3": "Demand = completed + supply-side issue; demand-side cancellations/no-shows excluded",
+    "slide6": {
+      "completed_rate_approx": 0.65,
+      "wait_mean_minutes": 15.46,
+      "wait_median_minutes": 14.32
+    },
+    "slide8": {
+      "historical_completed_average": 125.74,
+      "historical_supply_issue_average": 57.73,
+      "implied_completed_rate": 0.6853436529132828,
+      "wait_histogram_image": "ppt/media/image18.png",
+      "historical_wait_mean_minutes_displayed": 15.5,
+      "numeric_histogram_data_present": false,
+      "notes_or_embedded_chart_workbooks_present": false
+    },
+    "caveat": "Slide6 approximate65% differs from slide8 implied68.53%; raster histogram lacks exact bins/counts/cohort data. Values are not substituted for source-derived targets."
+  },
+  "selected_target": "User-authorized nonnegative pickup lateness; source completed/explicitDenial record-rate proxy; exact numeric empirical distribution in targets.json"
+}

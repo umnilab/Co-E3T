@@ -1,0 +1,9 @@
+metric,label,unit,baseline,intermodal,difference,difference_unit,percent_change
+total_vehicle_mileage_miles,Total microtransit vehicle mileage,miles,12036.949852672305,12894.674465771079,857.7246130987733,miles,7.125763782328553
+served_passengers,Passengers reaching final destination,passengers,910,919,9,passengers,0.989010989010989
+service_rate_percent,End-to-end passenger service rate,%,98.59154929577464,99.56663055254604,0.9750812567714036,percentage points,0.9890109890109952
+average_waiting_time_seconds,Average total waiting time,minutes,13.8253663003663,267.0730286543344,253.24766235396808,minutes,1831.7609591816627
+total_deadhead_mileage_miles,Microtransit deadhead mileage,miles,7666.373071587123,9721.519931002329,2055.1468594152057,miles,26.807289969124092
+total_vacant_time_seconds,Total microtransit vacant time,vehicle-hours,3246.3825483748687,3270.3938265104425,24.011278135573775,vehicle-hours,0.7396318141124114
+total_energy_kwh,Net microtransit energy consumed,kWh,4101.461878634558,4540.686680784298,439.22480214973984,kWh,10.70898170327417
+average_journey_time_seconds,Average end-to-end journey time,minutes,21.50836996336996,280.91163220892275,259.4032622455528,minutes,1206.0572822921126

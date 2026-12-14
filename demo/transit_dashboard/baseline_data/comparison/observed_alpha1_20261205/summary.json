@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "kind": "transit_paired_comparison",
+  "status": "completed_native_comparison",
+  "created_at_utc": "2026-12-05T12:59:26.509342+00:00",
+  "common_settings": {
+    "taxi_count": 20,
+    "max_wait_seconds": 1800.0,
+    "simulation_seed": 42,
+    "demand_seed": 42,
+    "dispatch_interval_seconds": 30.0,
+    "demand_multiplier": 1.0,
+    "duration_seconds": 604800.0,
+    "service_date": "2025-02-18",
+    "start_time": "00:00:00",
+    "step_size": 0.2,
+    "microtransit_capacity": 6,
+    "fleet_placement_policy": "annual_origin_weighted",
+    "dispatch_policy": "oldest_request_nearest_available",
+    "reservation_lookahead_seconds": 0,
+    "bus_supply_mode": "observed_replay",
+    "gps_gap_policy": "timetable",
+    "service_timezone": "America/Chicago"
+  },
+  "strategies": {
+    "baseline": {
+      "mode": "door_to_door",
+      "detour_ratio_limit": 1.5,
+      "transfer_buffer_seconds": 60.0,
+      "max_bus_wait_seconds": 1800.0,
+      "access_speed_mps": 8.33
+    },
+    "intermodal": {
+      "mode": "intermodal",
+      "detour_ratio_limit": 1.5,
+      "transfer_buffer_seconds": 60.0,
+      "max_bus_wait_seconds": 1800.0,
+      "access_speed_mps": 8.33
+    }
+  },
+  "source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "e498f8580b6e92db4fc97a256430dec9249719e3542f36ccd149f0b0f14ebde8",
+    "orchestration": "a9147082362cc93265b1e16d09e0300b263ee145fb7adb3ba258539656861834",
+    "bus_supply": "509bac1a1d3db5b0fee2ab6e83df2f024e762d6a6a1f9b5418c45d31e4dcc2cb",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "original_demand_sha256": "c4b0e0c74ef25a54cf7a727aa46f2e0e015e63fa861dd3db72c13cb3e39e6a97",
+  "bus_supply": {
+    "bus_supply_mode": "observed_replay",
+    "gps_gap_policy": "timetable",
+    "service_timezone": "America/Chicago"
+  },
+  "connection_policy": {
+    "requires_microtransit_mileage_reduction": true,
+    "inequality": "planned first-mile + last-mile microtransit distance < direct microtransit distance",
+    "bus_mileage_in_savings": false,
+    "total_path_detour_limit": 1.5
+  },
+  "legacy_supply_metadata_inferred": false,
+  "metrics": [
+    {
+      "metric": "total_vehicle_mileage_miles",
+      "label": "Total microtransit vehicle mileage",
+      "unit": "miles",
+      "baseline": 12215.11506294926,
+      "intermodal": 14325.226670391232,
+      "difference": 2110.1116074419715,
+      "difference_unit": "miles",
+      "percent_change": 17.27459460322512
+    },
+    {
+      "metric": "served_passengers",
+      "label": "Passengers reaching final destination",
+      "unit": "passengers",
+      "baseline": 910,
+      "intermodal": 886,
+      "difference": -24,
+      "difference_unit": "passengers",
+      "percent_change": -2.6373626373626373
+    },
+    {
+      "metric": "service_rate_percent",
+      "label": "End-to-end passenger service rate",
+      "unit": "%",
+      "baseline": 98.59154929577464,
+      "intermodal": 95.99133261105092,
+      "difference": -2.600216684723719,
+      "difference_unit": "percentage points",
+      "percent_change": -2.6373626373626298
+    },
+    {
+      "metric": "average_waiting_time_seconds",
+      "label": "Average total waiting time",
+      "unit": "minutes",
+      "baseline": 14.473384615384616,
+      "intermodal": 29.583118886380742,
+      "difference": 15.109734270996126,
+      "difference_unit": "minutes",
+      "percent_change": 104.39668862896862
+    },
+    {
+      "metric": "total_deadhead_mileage_miles",
+      "label": "Microtransit deadhead mileage",
+      "unit": "miles",
+      "baseline": 7839.658733748108,
+      "intermodal": 10726.839651849168,
+      "difference": 2887.1809181010603,
+      "difference_unit": "miles",
+      "percent_change": 36.82789029670825
+    },
+    {
+      "metric": "total_vacant_time_seconds",
+      "label": "Total microtransit vacant time",
+      "unit": "vehicle-hours",
+      "baseline": 3246.279826151116,
+      "intermodal": 3259.7597152408707,
+      "difference": 13.479889089754579,
+      "difference_unit": "vehicle-hours",
+      "percent_change": 0.4152411317460802
+    },
+    {
+      "metric": "total_energy_kwh",
+      "label": "Net microtransit energy consumed",
+      "unit": "kWh",
+      "baseline": 4174.389339821606,
+      "intermodal": 5073.487295587752,
+      "difference": 899.0979557661458,
+      "difference_unit": "kWh",
+      "percent_change": 21.538430715822233
+    },
+    {
+      "metric": "average_journey_time_seconds",
+      "label": "Average end-to-end journey time",
+      "unit": "minutes",
+      "baseline": 22.161659340659345,
+      "intermodal": 41.82878480060196,
+      "difference": 19.667125459942614,
+      "difference_unit": "minutes",
+      "percent_change": 88.7439210107337
+    }
+  ],
+  "outcomes": {
+    "baseline": {
+      "generated_requests": 900,
+      "generated_passengers": 923,
+      "completed_requests": 887,
+      "served_passengers": 910,
+      "planned_intermodal_requests": 0,
+      "completed_intermodal_requests": 0,
+      "direct_fallback_requests": 0,
+      "recovery_requests": 0,
+      "abandoned_requests": 13,
+      "incomplete_requests": 13,
+      "stage_counts": {
+        "completed": 887,
+        "abandoned": 13
+      },
+      "abandoned_requests_by_leg": {
+        "direct": 13
+      },
+      "planned_intermodal_request_percent": 0.0,
+      "direct_fallback_request_percent": 0.0,
+      "recovery_request_percent": 0.0,
+      "wall_seconds": 2434.9679999999935
+    },
+    "intermodal": {
+      "generated_requests": 900,
+      "generated_passengers": 923,
+      "completed_requests": 863,
+      "served_passengers": 886,
+      "planned_intermodal_requests": 431,
+      "completed_intermodal_requests": 286,
+      "direct_fallback_requests": 469,
+      "recovery_requests": 134,
+      "abandoned_requests": 37,
+      "incomplete_requests": 37,
+      "stage_counts": {
+        "completed": 863,
+        "abandoned": 37
+      },
+      "abandoned_requests_by_leg": {
+        "recovery": 2,
+        "bus": 2,
+        "access": 8,
+        "direct": 24,
+        "egress": 1
+      },
+      "planned_intermodal_request_percent": 47.888888888888886,
+      "direct_fallback_request_percent": 52.111111111111114,
+      "recovery_request_percent": 14.88888888888889,
+      "wall_seconds": 3195.3119999999763
+    }
+  },
+  "findings": [
+    "Connecting service: 2 bus-wait abandonments; 134 recovery taxi requests after access."
+  ],
+  "definitions": {
+    "difference": "Intermodal minus door-to-door baseline; negative is lower, not necessarily better.",
+    "vehicle_scope": "Six-seat microtransit taxis only; both scenarios receive the same exogenous observed bus replay and labeled gap policy. Bus energy/charging are not modeled.",
+    "passenger_scope": "Original passengers reaching final destinations; feeder and bus legs are not additional passengers.",
+    "microtransit_mileage_reduction": "A connecting trip must reduce planned first-mile plus last-mile microtransit distance versus the direct road trip. Fixed bus mileage is excluded from this saving test. Pickup deadheading, charging and actual taxi routing remain measured fleet costs, not a guaranteed saving.",
+    "waiting": "Passenger-weighted sum of all waits for completed journeys, including transfer buffers/controller delay; unfinished journeys are not assigned zero wait.",
+    "detour": "Planned access/egress road distance plus the chosen run's bus-polyline distance (observed GPS or labeled GTFS-shape fallback), divided by direct road distance; estimates do not guarantee realized detour.",
+    "horizon": "Finite requested study horizon with no automatic clearance period. Incomplete and abandoned journeys stay in the service-rate denominator.",
+    "pairing": "Same original demand, simulator/demand seeds, timetable, taxi count/placement and dispatch cadence; only service strategy changes."
+  },
+  "limitations": [
+    "One paired seed is a scenario comparison, not statistical evidence of superiority or calibration.",
+    "Travel-distance eligibility and scheduled times are predictions; native lifecycle journals determine actual transfers and final service.",
+    "The distance-ratio limit constrains planned paths. Realized driving distance can exceed it when native routing selects different roads.",
+    "Bus positions are exogenous observed replay; bus congestion, charging and energy are not simulated. GPS stop-event estimates and labeled timetable fallback remain explicit supply assumptions.",
+    "Differences in wait/journey time condition on completed journeys and must be read alongside service rate and incomplete counts."
+  ]
+}

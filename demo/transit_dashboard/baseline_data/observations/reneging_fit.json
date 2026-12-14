@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "status": "exploratory_proxy_fit",
+  "simulation_ready": false,
+  "source_sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+  "selected": {
+    "family": "weibull",
+    "shape": 1.3586157297409305,
+    "scale_minutes": 1707.8908197558003,
+    "negative_log_likelihood": 2091.9899044544254,
+    "aic": 4187.979808908851,
+    "records": 63992,
+    "events": 151,
+    "converged": true
+  },
+  "identification": "True waiting-time reneging is not identified: passenger-ready time and verified abandonment reason/time are absent. This is a fit to post-pickup Late Cancel timestamps, excluding recorded vehicle arrival before cancellation.",
+  "definition": "Requested pickup, then earliest/promised fallback, defines proxy time zero. Completed pickups right-censor patience; early pickups censor at zero. Eligible post-start Late Cancel is an event. Other outcomes are excluded. Follow-up is capped at 180 minutes.",
+  "censoring_assumption": "Pickup censoring must be independent of latent patience for a patience interpretation; this is unverified and may fail. Cancellation logging delay and selection can bias this fit.",
+  "formula": "F(w) = 1 - exp(-(w / scale_minutes)^shape); P(leave in dt | still waiting at w) = 1 - exp(-(((w+dt)/scale_minutes)^shape - (w/scale_minutes)^shape)).",
+  "selection": "Lowest training AIC, July 2022\u2013March 2023; April\u2013June 2023 held out. Selected family refit on the full cohort. Predictive comparison does not validate abandonment labels.",
+  "train_candidates": [
+    {
+      "family": "exponential",
+      "shape": 1.0,
+      "scale_minutes": 6065.782221706973,
+      "negative_log_likelihood": 1711.7906449492402,
+      "aic": 3425.5812898984805,
+      "records": 47712,
+      "events": 124,
+      "converged": true,
+      "holdout_nll_per_record": 0.024085484209061557
+    },
+    {
+      "family": "weibull",
+      "shape": 1.402240361337668,
+      "scale_minutes": 1390.1324762650395,
+      "negative_log_likelihood": 1700.9974038295495,
+      "aic": 3405.994807659099,
+      "records": 47712,
+      "events": 124,
+      "converged": true,
+      "holdout_nll_per_record": 0.02409913256992929
+    }
+  ],
+  "holdout": {
+    "start": "2023-04-01",
+    "records": 16280,
+    "events": 27
+  },
+  "bootstrap": {
+    "unit": "service date",
+    "requested": 100,
+    "successful": 100,
+    "failed": 0,
+    "seed": 42,
+    "meaning": "95% percentile bands conditional on the proxy definition and selected family; do not cover identification error or cross-day repeated-passenger correlation."
+  },
+  "curve": [
+    {
+      "minutes": 0.0,
+      "fitted_probability": 0.0,
+      "km_probability": 0.0,
+      "at_risk": 63992,
+      "lower_95": 0.0,
+      "upper_95": 0.0
+    },
+    {
+      "minutes": 5.0,
+      "fitted_probability": 0.0003613117037530447,
+      "km_probability": 0.0005467007398777257,
+      "at_risk": 38055,
+      "lower_95": 0.000246124358275354,
+      "upper_95": 0.0005127209722919062
+    },
+    {
+      "minutes": 10.0,
+      "fitted_probability": 0.0009262823082128602,
+      "km_probability": 0.0011342416153616863,
+      "at_risk": 32072,
+      "lower_95": 0.0006800282653072209,
+      "upper_95": 0.0012007390638504435
+    },
+    {
+      "minutes": 15.0,
+      "fitted_probability": 0.001606334164235632,
+      "km_probability": 0.0015824320738478947,
+      "at_risk": 26444,
+      "lower_95": 0.0012437894755580555,
+      "upper_95": 0.0019828357420492524
+    },
+    {
+      "minutes": 30.0,
+      "fitted_probability": 0.004114093229153582,
+      "km_probability": 0.0038508481493585434,
+      "at_risk": 13050,
+      "lower_95": 0.003462211379172698,
+      "upper_95": 0.00494624082783765
+    },
+    {
+      "minutes": 60.0,
+      "fitted_probability": 0.01051621553455453,
+      "km_probability": 0.01169165438097508,
+      "at_risk": 2529,
+      "lower_95": 0.008295431621984121,
+      "upper_95": 0.01295989560012857
+    },
+    {
+      "minutes": 120.0,
+      "fitted_probability": 0.026746289222365716,
+      "km_probability": 0.028819774738420234,
+      "at_risk": 106,
+      "lower_95": 0.019129735047996945,
+      "upper_95": 0.03445430124431277
+    },
+    {
+      "minutes": 180.0,
+      "fitted_probability": 0.04594149098373743,
+      "km_probability": 0.08200013618865976,
+      "at_risk": 17,
+      "lower_95": 0.031089193889006366,
+      "upper_95": 0.06069583840062289
+    }
+  ],
+  "sensitivity": [
+    {
+      "definition": "Late Cancel only",
+      "horizon_minutes": 60.0,
+      "family": "weibull",
+      "shape": 1.2703576438002877,
+      "scale_minutes": 2324.84483003176,
+      "negative_log_likelihood": 1857.8301462261297,
+      "aic": 3719.6602924522595,
+      "records": 63992,
+      "events": 133,
+      "converged": true,
+      "p_leave_by_30_minutes": 0.003972682657778025
+    },
+    {
+      "definition": "Late Cancel only",
+      "horizon_minutes": 120.0,
+      "family": "weibull",
+      "shape": 1.3289587854550302,
+      "scale_minutes": 1879.068322254828,
+      "negative_log_likelihood": 2054.606910721065,
+      "aic": 4113.21382144213,
+      "records": 63992,
+      "events": 148,
+      "converged": true,
+      "p_leave_by_30_minutes": 0.004085168071784811
+    },
+    {
+      "definition": "Late Cancel only",
+      "horizon_minutes": 180.0,
+      "family": "weibull",
+      "shape": 1.3586157297409305,
+      "scale_minutes": 1707.8908197558003,
+      "negative_log_likelihood": 2091.9899044544254,
+      "aic": 4187.979808908851,
+      "records": 63992,
+      "events": 151,
+      "converged": true,
+      "p_leave_by_30_minutes": 0.004114093229153582
+    },
+    {
+      "definition": "Late + Advanced Cancel + Refusal",
+      "horizon_minutes": 180.0,
+      "family": "weibull",
+      "shape": 1.496553575435699,
+      "scale_minutes": 581.2244897975828,
+      "negative_log_likelihood": 5818.001259318931,
+      "aic": 11640.002518637863,
+      "records": 64301,
+      "events": 458,
+      "converged": true,
+      "p_leave_by_30_minutes": 0.011776937562339941
+    }
+  ],
+  "limits": [
+    "Do not interpret the raw cancellation fraction as a reneging probability.",
+    "Do not extrapolate beyond 180 minutes or interpret fitted mean patience: the tail is weakly identified with many censored records.",
+    "No-show passengers may never have entered the waiting population; they are not abandonment events here.",
+    "Proxy fit is not enabled in the simulator and does not certify the baseline as calibrated."
+  ]
+}

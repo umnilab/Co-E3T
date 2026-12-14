@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>co-E3T &middot; Transit Studio</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <span class="eyebrow">co-E3T</span>
+        <h1><span id="city">Birmingham</span> Transit Studio</h1>
+        <p>
+          Energy-Efficient and Equitable Transit through user-centric hardware
+          and software Co-development and community Co-design
+        </p>
+      </div>
+      <div class="run-status">
+        <span id="mode" class="badge">Connecting</span>
+        <strong id="clock">00:00</strong><span id="clockLabel">simulation time</span>
+      </div>
+    </header>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <main>
+      <section class="card application-brief" aria-labelledby="applicationTitle">
+        <span class="section-kicker" id="applicationKicker">Application</span>
+        <h2 id="applicationTitle">Observed transit baseline</h2>
+        <p id="applicationSummary" class="helper"></p>
+        <div id="baselineFacts" class="baseline-facts"></div>
+        <details id="baselineDetails"><summary>Data sources, coverage &amp; assumptions</summary>
+          <div id="baselineProvenance"></div>
+        </details>
+      </section>
+      <section id="busSupplyPanel" class="card observed-panel" hidden aria-labelledby="busSupplyTitle">
+        <span class="section-kicker">Fixed transit · GPS observations</span>
+        <h2 id="busSupplyTitle">Observed bus supply &amp; map matching</h2>
+        <p id="busSupplyNote" class="helper"></p>
+        <div id="busSupplyFacts" class="baseline-facts"></div>
+        <details><summary>Daily GPS coverage and timetable fallback</summary>
+          <div id="busSupplyDays" class="table-scroll" tabindex="0"></div>
+        </details>
+        <a href="/api/bus_analysis">Reproduce the GPS analysis &nearr;</a>
+      </section>
+      <section id="observedPanel" class="card observed-panel" hidden aria-labelledby="observedTitle">
+        <span class="section-kicker">Annual observations · Ecolane</span>
+        <h2 id="observedTitle">Broader annual source demand &amp; operating vehicle IDs</h2>
+        <p id="observedCoverage" class="helper"></p>
+        <div id="observedFacts" class="baseline-facts"></div>
+        <div class="observed-columns">
+          <div>
+            <h3>Pickup lateness distribution</h3>
+            <p id="observedWaitNote" class="helper"></p>
+            <div id="observedWaitHistogram" class="observed-histogram" role="img" aria-label="Completed-trip nonnegative pickup lateness distribution"></div>
+          </div>
+          <details id="observedLegacyRenegingPanel">
+            <summary>Earlier cancellation-only analysis (inactive)</summary>
+            <h3>Earlier cancellation-only proxy</h3>
+            <p id="observedRenegingNote" class="helper"></p>
+            <div id="observedRenegingCurve" class="table-scroll" tabindex="0" role="region" aria-label="Earlier inactive cancellation-proxy probabilities"></div>
+          </details>
+        </div>
+        <details><summary>Weekday demand, vehicles &amp; outcome counts</summary>
+          <div id="observedWeekdays" class="table-scroll" tabindex="0"></div>
+          <div id="observedOutcomes" class="table-scroll" tabindex="0"></div>
+          <div id="observedCancellations" class="table-scroll" tabindex="0"></div>
+        </details>
+        <details><summary>Definitions &amp; limitations</summary><ul id="observedLimits"></ul></details>
+        <div class="button-row observed-downloads">
+          <a href="/api/observations">Observed aggregates JSON &nearr;</a>
+          <a href="/api/reneging.ipynb">Earlier inactive cancellation-proxy notebook &nearr;</a>
+        </div>
+      </section>
+      <!-- Long routes scroll inside the editor instead of stretching the map. -->
+      <section id="weekdayCalibrationPanel" class="card observed-panel" hidden aria-labelledby="weekdayCalibrationTitle">
+        <span class="section-kicker">Monday–Friday · effective passenger patience</span>
+        <h2 id="weekdayCalibrationTitle">Observed service loss &amp; applied calibration</h2>
+        <p id="weekdayCalibrationMessage" class="helper"></p>
+        <div id="weekdayCalibrationFacts" class="baseline-facts"></div>
+        <p id="weekdaySupplyNote" class="helper" hidden></p>
+        <div class="observed-columns"><div><h3>Completed-passenger calibration: observed vs simulated</h3><p id="weekdayWaitingNote" class="helper"></p>
+          <div class="calibration-cdf-controls"><span class="cdf-observed-key">Observed pickup lateness</span><span id="weekdayCdfSimulationLabel" class="cdf-simulated-key">Native completed waiting pending</span><label>Time axis <select id="weekdayCdfExtent"><option value="60">0–60 min</option><option value="120" selected>0–120 min</option><option value="240">0–240 min</option><option value="all">Full tail</option></select></label></div>
+          <canvas id="weekdayWaitingOverlay" class="calibration-cdf" aria-label="Empirical cumulative distributions of observed pickup lateness and simulated completed-passenger waiting"></canvas><p id="weekdayWaitingOverlayNote" class="helper"></p>
+          <div id="weekdayWaitingCurve" class="table-scroll" tabindex="0" role="region" aria-label="Weekday completed-trip pickup lateness and simulated completed waiting cumulative distributions"></div></div><div><h3>Latent passenger patience budgets</h3><p id="weekdayPatienceNote" class="helper"></p><p id="weekdayPatienceQuantiles" class="helper"></p><div id="weekdayPatienceCurve" class="table-scroll" tabindex="0" role="region" aria-label="Applied latent patience-budget cumulative distribution, distinct from completed-passenger waiting"></div></div></div>
+        <div id="weekdayCalibrationEvaluation" class="table-scroll" tabindex="0" role="region" aria-label="Training and retrospective cohort native calibration results"></div>
+        <p id="weekdayCalibrationQualification" class="helper"></p>
+        <div class="button-row observed-downloads"><a href="/api/weekday_calibration">Weekday calibration artifact &nearr;</a><a href="/api/weekday_patience.ipynb">Current documented weekday calibration notebook &nearr;</a></div>
+      </section>
+      <div class="planning-stage">
+        <section class="workspace" aria-labelledby="mapTitle">
+          <div class="map-header">
+            <div class="workspace-heading">
+              <span class="section-kicker">Network overview</span>
+              <div
+                id="mapTitle"
+                class="workspace-tabs"
+                role="tablist"
+                aria-label="Network views"
+              >
+                <button
+                  id="networkTab"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="networkPanel"
+                >
+                  Service network
+                </button>
+                <button
+                  id="carlaTab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="carlaPanel"
+                  tabindex="-1"
+                  hidden
+                >
+                  CARLA visualization
+                </button>
+              </div>
+            </div>
+            <div id="networkFitControls" class="button-row">
+              <button id="fitStops" class="compact">Fit stops</button
+              ><button id="fit" class="compact quiet">Fit network</button>
+            </div>
+          </div>
+          <div class="map-layer-controls">
+            <label for="demandGridMode">Passenger demand <select id="demandGridMode" aria-describedby="demandGridNote"><option value="off">Hidden</option><option value="pickup">Pickup share</option><option value="dropoff">Dropoff share</option></select></label>
+            <label for="demandGridSize">Grid <select id="demandGridSize"><option value="500">500 m</option><option value="1000" selected>1 km</option><option value="2000">2 km</option></select></label>
+            <label><input id="showServiceZones" type="checkbox" aria-describedby="serviceZonesNote" /> Microtransit service zones</label>
+            <span id="demandGridNote" role="status" hidden></span>
+            <span id="serviceZonesNote" role="status" hidden></span>
+          </div>
+          <div
+            id="networkPanel"
+            class="map-wrap"
+            role="tabpanel"
+            aria-labelledby="networkTab"
+          >
+            <canvas
+              id="map"
+              aria-label="Transit network map. Enable Add stops and click a road, or enter coordinates in the Stops editor."
+            ></canvas>
+            <div class="map-tools">
+              <label
+                ><input id="addMode" type="checkbox" /> Add stops on map</label
+              ><label id="candidateModeLabel" hidden><input id="candidateMode" type="checkbox" /> Pick candidate for selected stop</label>
+              <span>Scroll to zoom &middot; drag to pan</span>
+            </div>
+            <div class="legend map-legend">
+              <span><i class="line-key selected-line-key"></i><span id="selectedRouteLabel">Selected route</span></span
+              ><span><i class="stop-key"></i> Selected route stop</span>
+              <span><i class="bus-key"></i> Bus</span
+              ><span><i class="taxi-key"></i> Microtransit</span>
+              <span id="serviceZonesLegend" hidden><i class="zone-key"></i> Demand catchments</span>
+              <span id="demandGridLegend" hidden><i class="grid-key"></i><span id="demandGridScale"></span></span>
+            </div>
+          </div>
+          <div
+            id="carlaPanel"
+            class="carla-wrap"
+            role="tabpanel"
+            aria-labelledby="carlaTab"
+            hidden
+          >
+            <section class="carla-overhead" aria-label="Overhead camera">
+              <img
+                id="carlaImage"
+                alt="Live CARLA camera showing the transit service"
+                hidden
+              />
+              <div class="camera-caption">
+                <strong id="carlaFrame">CARLA camera</strong>
+                <p id="carlaMessage" role="status">
+                  Connect to CARLA and advance the simulation to receive camera
+                  frames.
+                </p>
+              </div>
+            </section>
+            <section class="bus-cameras" aria-labelledby="busCameraTitle">
+              <div class="bus-camera-heading">
+                <strong id="busCameraTitle">Bus surround cameras</strong>
+                <span>6 views &middot; 360&deg;</span>
+              </div>
+              <p id="busCameraMessage" role="status">
+                Select a bus in Follow bus to see its six camera views.
+              </p>
+              <div id="busCameraGrid" class="bus-camera-grid"></div>
+            </section>
+          </div>
+          <div class="map-footer">
+            <div class="selection">
+              <label for="vehicle">Follow bus</label
+              ><select id="vehicle">
+                <option value="">Network overview</option></select
+              ><span id="visualizer">2D network view</span>
+            </div>
+            <p id="fleetSummary" class="subtle" aria-live="polite"></p>
+            <p id="fleetLifecycleSummary" class="subtle" aria-live="polite"></p>
+            <details class="network-details">
+              <summary>Network details</summary>
+              <p id="networkLabel">Loading road geometry&hellip;</p>
+              <div id="visualizerDetail"></div>
+            </details>
+          </div>
+        </section>
+
+        <aside class="editor" aria-label="Service plan editor">
+          <div class="editor-tabs" role="tablist" aria-label="Plan editors">
+            <button
+              id="routesTab"
+              role="tab"
+              aria-selected="true"
+              aria-controls="routesPanel"
+            >
+              Routes <span id="lineCount" class="count">1</span>
+            </button>
+            <button
+              id="stopsTab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="stopsPanel"
+              tabindex="-1"
+            >
+              Stops <span id="stopCount" class="count">0</span>
+            </button>
+          </div>
+          <section
+            id="routesPanel"
+            class="editor-panel"
+            role="tabpanel"
+            aria-labelledby="routesTab"
+          >
+            <div class="section-heading">
+              <h2>Transit lines</h2>
+              <button id="newLine" class="compact quiet">+ New line</button>
+            </div>
+            <select id="lineSelect" aria-label="Choose a line"></select>
+            <label>Line name<input id="lineName" /></label>
+            <p id="routeServiceNote" class="helper"></p>
+            <div class="order-heading">
+              <h3>Stop order</h3>
+              <span id="lineOrderCount" class="subtle"></span>
+            </div>
+            <p id="lineEndpoints" class="route-summary"></p>
+            <select id="lineStopPicker" aria-label="Add a stop to the route">
+              <option value="">Add a stop&hellip;</option>
+            </select>
+            <ol
+              id="lineStops"
+              aria-label="Ordered route stops"
+              tabindex="0"
+            ></ol>
+            <div class="editor-actions">
+              <button id="updateLine" class="primary">Update line</button
+              ><button id="removeLine" class="quiet">Remove line</button>
+            </div>
+          </section>
+          <section
+            id="stopsPanel"
+            class="editor-panel"
+            role="tabpanel"
+            aria-labelledby="stopsTab"
+            hidden
+          >
+            <div class="section-heading">
+              <h2>Stop details</h2>
+              <span class="subtle">Select on the map</span>
+            </div>
+            <select id="stopSelect" aria-label="Choose a stop"></select>
+            <label>Stop name<input id="stopName" maxlength="100" /></label>
+            <p class="helper">
+              Select a stop on the map to edit it. Enable
+              <strong>Add stops on map</strong> to place a new stop on a
+              connected road.
+            </p>
+            <details class="coordinate-fields" open>
+              <summary>Road &amp; coordinates</summary>
+              <label
+                >Road ID<input
+                  id="stopRoad"
+                  placeholder="Choose a road on the map"
+              /></label>
+              <div class="fields">
+                <label
+                  >X <small>SUMO meters</small
+                  ><input id="stopX" type="number" step="any" /></label
+                ><label
+                  >Y <small>SUMO meters</small
+                  ><input id="stopY" type="number" step="any"
+                /></label>
+              </div>
+            </details>
+            <div class="button-row">
+              <button id="newStop">Add from fields</button>
+              <button id="inspectSite" hidden>Inspect candidate location</button>
+            </div>
+            <div class="editor-actions">
+              <button id="updateStop" class="primary">Update stop</button
+              ><button id="removeStop" class="quiet">Remove</button>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <section id="siteStudy" class="card application-brief" hidden aria-labelledby="siteTitle">
+        <div class="section-heading"><div><span class="section-kicker">Stop location study</span>
+          <h2 id="siteTitle">Compare locations before running service</h2></div></div>
+        <p class="helper">1. Select an existing stop. 2. Enable <strong>Pick candidate</strong> and click a road, or enter X/Y and a road ID in Stop details.
+          3. Inspect the location, compare access and route connectivity, then use the preferred candidate.
+          In a live session, the CARLA view shows the original stop, candidate and nearby sidewalk before service starts.</p>
+        <div id="siteCandidates" class="candidate-grid"><p>No candidate inspected yet.</p></div>
+        <p class="helper">These geometry checks support site screening. Confirm curb access, crossings, accessibility and boarding space in the rendered scene and in a field review.</p>
+      </section>
+
+      <section id="calibrationPanel" class="card application-brief" hidden aria-labelledby="calibrationTitle">
+        <div class="section-heading"><div><span class="section-kicker">Calibration evidence</span>
+          <h2 id="calibrationTitle">Baseline validation</h2></div><a href="/api/calibration">Export calibration report &nearr;</a></div>
+        <p id="calibrationStatus" class="helper"></p>
+        <div id="calibrationRunChecks" class="table-scroll"></div>
+        <div id="calibrationDaily" class="table-scroll"></div>
+        <div id="calibrationMeasures" class="table-scroll"></div>
+        <details><summary>Observed trip measures, hourly demand &amp; calibration limits</summary>
+          <div id="calibrationTargets" class="table-scroll"></div>
+          <div id="calibrationHourly" class="table-scroll"></div><ul id="calibrationLimits"></ul></details>
+        <section id="demandForecastPanel" class="demand-forecast" hidden aria-labelledby="demandForecastTitle">
+          <div class="section-heading"><div><span class="section-kicker">Historical demand &middot; prediction</span>
+            <h3 id="demandForecastTitle">Demand prediction</h3></div><a id="demandForecastExport" href="/api/demand_forecast" hidden>Export forecast &nearr;</a></div>
+          <p class="helper">Fit daily request counts using a year of earlier observations by default, then predict later dates. A separate chronological holdout checks forecast accuracy. These predictions do not change the simulation's empirical demand settings.</p>
+          <div class="forecast-controls">
+            <label for="demandForecastStart">First prediction date<input id="demandForecastStart" type="date" /><small>Blank: day after the historical period</small></label>
+            <label for="demandForecastHistory">History window (days)<input id="demandForecastHistory" type="number" min="28" max="3660" step="1" value="365" /></label>
+            <label for="demandForecastHorizon">Prediction horizon (days)<input id="demandForecastHorizon" type="number" min="1" max="90" step="1" value="7" /></label>
+            <label for="demandForecastHoldout">Holdout window (days)<input id="demandForecastHoldout" type="number" min="7" max="90" step="1" value="28" /></label>
+            <button id="demandForecastRefresh" type="button">Fit &amp; predict</button>
+          </div>
+          <p id="demandForecastStatus" class="helper" role="status" aria-live="polite"></p>
+          <div id="demandForecastResults" hidden>
+            <div id="demandForecastFacts" class="baseline-facts"></div>
+            <p id="demandForecastTraining" class="helper"></p>
+            <h4>Accuracy on later observations</h4>
+            <p id="demandForecastValidation" class="helper"></p>
+            <div id="demandForecastMetrics" class="table-scroll" tabindex="0" role="region" aria-label="Chronological holdout forecast error versus four historical baselines"></div>
+            <h4>Performance across later periods</h4>
+            <p id="demandForecastBacktestNote" class="helper"></p>
+            <div id="demandForecastBacktest" class="table-scroll" tabindex="0" role="region" aria-label="Forecast benchmark errors across chronological windows"></div>
+            <details><summary>Errors in each forecast window</summary><div id="demandForecastFolds" class="table-scroll" tabindex="0"></div></details>
+            <h4>Daily request predictions</h4>
+            <div class="forecast-legend"><span class="forecast-model-key">Calendar model</span><span class="forecast-baseline-key">Historical weekday mean</span></div>
+            <canvas id="demandForecastChart" class="forecast-chart" role="img" aria-label="Predicted daily requests compared with historical weekday mean; exact values in the following table"></canvas>
+            <p class="helper">Expected request counts may be fractional. These are point predictions; no uncertainty interval is estimated.</p>
+            <div id="demandForecastDays" class="table-scroll" tabindex="0" role="region" aria-label="Daily predicted requests"></div>
+            <details><summary>Holdout observations and predictions</summary><div id="demandForecastHoldoutDays" class="table-scroll" tabindex="0"></div></details>
+            <details><summary>Model scope and limitations</summary><p id="demandForecastModel" class="helper"></p><ul id="demandForecastWarnings"></ul></details>
+          </div>
+          <details id="forecastOdPanel" hidden><summary>Origin–destination map: published spatial validation</summary>
+            <p id="forecastOdNote" class="helper"></p>
+            <img id="forecastOdImage" class="forecast-od-image" alt="Observed and predicted origin and destination request shares on the same Birmingham grid" loading="lazy" />
+            <p class="helper">Daily forecasts are allocated using earlier weekday O/D shares. This fixed historical check is separate from the date controls above.</p>
+            <div class="button-row"><a href="/api/demand_forecast/od.png" target="_blank" rel="noopener">Open full-size map &nearr;</a>
+              <a href="/api/demand_forecast/od">Export spatial validation data &nearr;</a></div>
+          </details>
+        </section>
+      </section>
+
+      <div class="experiment-grid">
+        <section class="card demand" aria-labelledby="demandTitle">
+          <div class="section-heading">
+            <div><span class="section-kicker">Annual observations</span>
+              <h2 id="demandTitle">Microtransit demand</h2></div>
+            <span class="tag">Empirical profile</span>
+          </div>
+          <p id="annualProfile" class="helper"></p>
+          <div id="annualDemandFields">
+            <div class="demand-multiplier">
+              <label for="demandMultiplier">Demand multiplier <output id="demandMultiplierValue" for="demandMultiplier">1.00&times;</output></label>
+              <input id="demandMultiplier" type="range" min="0" max="3" step="0.05" value="1" aria-describedby="annualDemandEstimate annualDemandSamplingNote" />
+              <div class="range-labels" aria-hidden="true"><span>0&times;</span><span>Baseline 1&times;</span><span>3&times;</span></div>
+              <p class="helper">Scale demand while preserving weekday and time-of-day patterns.</p>
+            </div>
+            <div class="fields">
+              <label>Base mean requests per day<input id="meanDailyRequests" type="number" min="0" max="5000" step="any" />
+                <small id="meanDailyScope">Average across active weekdays before the multiplier</small></label>
+              <label>Within-weekday variability (CV)<input id="dailyDemandCv" type="number" min="0" max="3" step="0.05" />
+                <small>Variation around each weekday's mean; 0 keeps weekday differences</small></label>
+            </div>
+            <label class="sampling-seed">Demand sampling seed<input id="annualDemandSeed" type="number" min="0" max="4294967295" step="1" value="42" />
+              <small>The same profile, settings and seed reproduce the demand.</small></label>
+          </div>
+          <p id="annualDemandEstimate" class="demand-model-estimate" aria-live="polite"></p>
+          <p id="annualDemandSamplingNote" class="helper"></p>
+          <p id="annualDemandAssumption" class="helper"></p>
+          <div id="weekdayDemandTable" class="table-scroll" role="region" aria-label="Weekday demand estimates and source coverage" tabindex="0"></div>
+          <button id="applyDemandModel" class="primary">Generate demand</button>
+          <p id="demandLabel" class="subtle active-demand"></p>
+        </section>
+
+        <section class="card controls" aria-labelledby="runTitle">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Operate &amp; compare</span>
+              <h2 id="runTitle">Run the simulation</h2>
+            </div>
+          </div>
+          <div class="fields">
+            <label
+              ><span id="taxiCountLabel">Microtransit fleet</span><input
+                id="taxiCount"
+                type="number"
+                min="0"
+                max="1000"
+                value="300"
+              /><small id="microtransitCapacity">6 passenger seats per vehicle</small></label
+            >
+            <label
+              >Advance by <small>seconds</small
+              ><input
+                id="stepSeconds"
+                type="number"
+                min="1"
+                max="3600"
+                value="30"
+            /></label>
+          </div>
+          <div class="simulation-seed-control">
+            <label for="simulationSeed">Simulation seed</label>
+            <div class="seed-actions"><input id="simulationSeed" type="text" inputmode="numeric" pattern="[0-9]+" value="42" />
+              <button id="applySimulationSeed" class="quiet">Set seed</button></div>
+            <p id="simulationSeedNote" class="helper">Controls the simulator's random choices. Demand sampling has its own seed.</p>
+          </div>
+          <section id="serviceStrategyPanel" class="service-strategy" aria-labelledby="serviceStrategyTitle" hidden>
+            <h3 id="serviceStrategyTitle">Passenger service</h3>
+            <label for="serviceStrategy">Scenario</label>
+            <select id="serviceStrategy">
+              <option value="door_to_door">Door-to-door microtransit · baseline</option>
+              <option value="intermodal">Microtransit → bus → microtransit</option>
+            </select>
+            <label for="feederFleetPolicy">Connecting feeder vehicles</label>
+            <select id="feederFleetPolicy" aria-describedby="feederFleetNote">
+              <option value="reactive_bus_stop">Reuse feeder taxis; add one from a bus stop as needed</option>
+              <option value="shared">Use the shared microtransit fleet</option>
+            </select>
+            <p id="feederFleetNote" class="helper"></p>
+            <label for="feederReuseRadius">Feeder reuse radius (miles)</label>
+            <input id="feederReuseRadius" type="number" min="0" max="100" step="0.1" value="5" placeholder="Unlimited (legacy)" aria-describedby="feederReuseRadiusNote" />
+            <p id="feederReuseRadiusNote" class="helper">Reuse an available feeder within 5 miles of pickup, measured in projected map distance; otherwise create one at the nearest bus stop.</p>
+            <div class="feeder-ratio-control">
+              <label for="feederRatio">Feeder distance ratio (&alpha;) <output id="feederRatioValue" for="feederRatio">0.5</output></label>
+              <input id="feederRatio" type="range" min="0" max="1" step="0.05" value="0.5" aria-describedby="feederRatioRule" />
+              <p id="feederRatioRule" class="helper">First-mile + last-mile microtransit distance &lt; &alpha; &times; direct distance.</p>
+            </div>
+            <div class="fields strategy-fields">
+              <label>Maximum distance ratio<input id="detourRatio" type="number" min="1" max="10" step="0.1" value="1.5" /><small>1.5 permits up to 50% extra planned distance</small></label>
+              <label>Transfer buffer<input id="transferBuffer" type="number" min="0" max="600" step="1" value="60" /><small>seconds per transfer</small></label>
+            </div>
+            <p id="serviceWaitPolicy" class="helper">After the first mile, wait for the next qualifying bus on the selected line and stop pair, without a bus-wait timeout. The study horizon and available service still apply.</p>
+            <p id="serviceStrategyNote" class="helper"></p>
+            <button id="applyServiceStrategy" class="quiet">Apply service settings</button>
+          </section>
+          <p id="serviceStrategyUnavailable" class="helper" hidden></p>
+          <label class="checkbox"
+            ><input id="autoDispatch" type="checkbox" checked /> Dispatch
+            available microtransit vehicles automatically</label
+          >
+          <button id="deploy" class="primary deploy-button">
+            Apply plan to simulation
+          </button>
+          <div class="run-buttons">
+            <button id="step">Advance</button
+            ><button id="run" class="primary">Run continuously</button>
+          </div>
+          <p id="periodProgress" class="helper" aria-live="polite"></p>
+          <p id="simulationSpeed" class="helper" aria-live="polite"></p>
+          <div class="button-row">
+            <button id="dispatch" class="quiet">Dispatch microtransit now</button
+            ><button id="refresh" class="quiet">Refresh live state</button>
+          </div>
+          <p id="runHint" class="helper run-hint">
+            Review stops and lines, then apply the plan. Stop locations and
+            lines are fixed for one experiment.
+          </p>
+          <details class="warmup-note">
+            <summary>Fixed service operation</summary>
+            <p id="warmupText">
+              New buses begin with a simulator warm-up run after about 60
+              seconds. Requested headways apply to subsequent scheduled runs.
+            </p>
+          </details>
+          <div class="downloads">
+            <span class="section-kicker">Save &amp; export</span>
+            <div class="button-row">
+              <button id="savePlan" class="compact">Save plan</button
+              ><label class="file-button compact"
+                >Load plan<input
+                  type="file"
+                  id="planFile"
+                  accept=".json,application/json" /></label
+              ><a href="/api/export">Experiment JSON &nearr;</a
+              ><a href="/api/export.csv">History CSV &nearr;</a
+              ><a href="/api/results">Metrics JSON &nearr;</a
+              ><a href="/api/requests.csv">Picked-up requests CSV &nearr;</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="results" aria-labelledby="resultsTitle">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Measured outcomes</span>
+            <h2 id="resultsTitle">Microtransit performance</h2>
+          </div>
+          <span class="tag">Vehicle costs: microtransit fleet</span>
+        </div>
+        <p id="metricNote" class="helper">
+          Live vehicle and passenger measurements appear after a simulation runs.
+        </p>
+        <p class="demand-context">Input demand: <strong id="generatedRequests">0</strong> requests &middot; <strong id="generated">0</strong> passengers generated across the scenario.</p>
+        <div class="metrics">
+          <div>
+            <span>Total vehicle mileage</span><strong id="vehicleMileage">&mdash;</strong
+            ><small>miles traveled</small>
+          </div>
+          <div>
+            <span>Served passengers</span><strong id="completed">&mdash;</strong
+            ><small id="servedDefinition">passengers reaching final destination</small>
+          </div>
+          <div>
+            <span>Service rate</span><strong id="score">&mdash;</strong
+            ><small id="serviceRateDefinition">served / original passengers generated</small>
+          </div>
+          <div>
+            <span>Average passenger wait</span><strong id="wait">&mdash;</strong
+            ><small id="waitDefinition">minutes from request to pickup</small>
+          </div>
+          <div>
+            <span>Deadhead mileage</span><strong id="deadheadMileage">&mdash;</strong
+            ><small>miles traveled without passengers</small>
+          </div>
+          <div>
+            <span>Total vacant time</span><strong id="vacantTime">&mdash;</strong
+            ><small>all vehicle-hours without passengers</small>
+          </div>
+          <div>
+            <span>Total energy</span><strong id="totalEnergy">&mdash;</strong
+            ><small>net kWh consumed</small>
+          </div>
+        </div>
+        <section id="journeyPanel" class="journey-panel" hidden aria-labelledby="journeyTitle">
+          <h3 id="journeyTitle">End-to-end passenger journeys</h3>
+          <p id="journeyNote" class="helper"></p>
+          <div id="journeyFacts" class="baseline-facts"></div>
+          <div id="recentJourneys" class="recent-journeys"></div>
+        </section>
+        <canvas
+          id="chart"
+          aria-label="Generated, completed, and waiting microtransit passenger counts over simulation time"
+        ></canvas>
+        <div class="legend chart-legend">
+          <span
+            ><i class="chart-key generated-key"></i> Generated microtransit passengers</span
+          ><span><i class="chart-key waiting-key"></i> Waiting</span
+          ><span><i class="chart-key completed-key"></i> Completed</span>
+        </div>
+      </section>
+      <section class="card comparison-panel" aria-labelledby="comparisonTitle">
+        <div class="section-heading"><div><span class="section-kicker">Paired experiment</span><h2 id="comparisonTitle">Door-to-door vs connecting service</h2></div></div>
+        <div class="button-row">
+          <button id="loadComparison" class="quiet">Load saved comparison</button>
+          <label class="file-button compact">Open comparison JSON<input id="comparisonFile" type="file" accept=".json,application/json" /></label>
+          <a id="latestReplayLink" href="/replay.html?latest=1" target="_blank" rel="noopener" hidden>Replay latest weekday comparison &nearr;</a>
+        </div>
+        <p id="comparisonStatus" class="helper">Run the paired experiment with the same original demand, seeds and period, and explicit fleet-supply policies. Load its comparison.json here.</p>
+        <p id="comparisonSettings" class="helper"></p>
+        <div id="comparisonMetrics" class="table-scroll" tabindex="0" role="region" aria-label="Paired scenario performance"></div>
+        <div id="comparisonOutcomes" class="table-scroll" tabindex="0" role="region" aria-label="Paired passenger journey outcomes"></div>
+        <ul id="comparisonLimits" class="helper"></ul>
+        <details id="mileageAuditPanel" hidden><summary>Microtransit mileage breakdown</summary>
+          <p id="mileageAuditNote" class="helper"></p>
+          <div id="mileageAuditTable" class="table-scroll" tabindex="0"></div>
+        </details>
+      </section>
+    </main>
+    <footer>
+      co-E3T Transit Studio <span>&middot;</span> Movement and passenger service
+      powered by METS-R <span>&middot;</span> <a href="/replay.html" target="_blank" rel="noopener">Compare recorded native runs</a>
+    </footer>
+    <script src="/preview.js"></script>
+    <script src="/demand-grid.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

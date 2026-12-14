@@ -1,0 +1,3 @@
+# Preserved shared-fleet comparison
+
+The prior current files are copied byte-for-byte. The archive manifest lists their SHA-256 values. Some original README links leading outside this folder retain their original relative paths; the [current calibration guide](../../../CALIBRATION_GUIDE.md) and original raw pair at `output/transit-comparison-alpha075-week-20261205` remain available. The original command predates reactive feeder defaults; current-launcher reproduction must explicitly use `--feeder-fleet-policy shared`, and exact reproduction also requires the recorded source/runtime version. Older bus_supply_audit.json and journey_audit.json were historical leftovers already present in the prior current folder, not validation of its alpha-0.75 experiment.

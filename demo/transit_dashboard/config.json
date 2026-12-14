@@ -1,0 +1,20 @@
+{
+  "parent_config": "../../METS-R_HPC/configs/metsr_config/run_interactive_Template.json",
+  "name": "Birmingham_transit_demo",
+  "network_file": "data/Birmingham/facility/road/birmingham_transit_connected.net.xml",
+  "simulation_stop_time": 10081,
+  "charging_station_file": "data/Birmingham/facility/charging_station/birmingham_transit_baseline_cs",
+  "sim_step_size": 0.2,
+  "n_threads": 1,
+  "startup_ready_timeout": 900,
+  "num_etaxi": 0,
+  "num_ebus": 0,
+  "demand_diffusion": false,
+  "dispatching_controlled_by_control_apis": true,
+  "repositioning_controlled_by_control_apis": true,
+  "charging_controlled_by_control_apis": false,
+  "thin_run": true,
+  "thin_run_data_source": "METS-R_HPC/data",
+  "enable_trajectory_binary_write": false,
+  "v2x": false
+}

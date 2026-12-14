@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "title": "Supplied modeled Birmingham charging scenario",
+  "source_prefix": "data/Birmingham/facility/charging_station/birmingham_cs",
+  "classification": "modeled_infrastructure_not_observed_inventory",
+  "station_count": 1224,
+  "ports": {
+    "level2": 1224,
+    "dc_fast": 1224,
+    "bus": 1224
+  },
+  "crs": "WGS84 longitude/latitude",
+  "files": {
+    ".shp": {
+      "file": "birmingham_cs.shp",
+      "bytes": 34372,
+      "sha256": "1b5fc3f4b6a536bbd83e254cb14f0734579c29a4de232814fe5a0fa4c11b64c8"
+    },
+    ".dbf": {
+      "file": "birmingham_cs.dbf",
+      "bytes": 385978,
+      "sha256": "4f0519f551a2c25877c903f4f6cbc5defc68c0c6b71caae98c6e4bbcc932407f"
+    },
+    ".shx": {
+      "file": "birmingham_cs.shx",
+      "bytes": 9892,
+      "sha256": "428918d0d9eaf73ccdc7fae056142e087361bcae75c01fc42e0985c02b7fedd7"
+    },
+    ".prj": {
+      "file": "birmingham_cs.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    ".csv": {
+      "file": "birmingham_cs.csv",
+      "bytes": 49067,
+      "sha256": "45c9685e0634766bd19a3f3e5679b66ded4508c83c6b9331b1eab841fddcb60c"
+    },
+    ".cpg": {
+      "file": "birmingham_cs.cpg",
+      "bytes": 10,
+      "sha256": "09fc313075748ce8ead962229ed89c919d5a9ff71974ee725a0b48bb87d975a2"
+    }
+  },
+  "note": "The shapefile contains bus-stop attributes and every location is assigned one L2, one DCFC and one bus port. These are supplied scenario assumptions, not verified real chargers."
+}

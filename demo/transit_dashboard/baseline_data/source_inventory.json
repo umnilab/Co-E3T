@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "inspection_date": "2026-12-04",
+  "source_root_name": "Transit_data",
+  "recursive_inventory": {
+    "files": 594,
+    "csv": 99,
+    "xlsx": 12,
+    "xls": 2,
+    "zip": 19,
+    "note": "Counts include mirrored copies and archives; they are not independent observations."
+  },
+  "selected_baseline": {
+    "service_date_start": "2023-06-05",
+    "service_date_end": "2023-06-11",
+    "reason": "A complete Monday-through-Sunday calendar week within both the 2023 GTFS calendar and original Ecolane workbook coverage.",
+    "demand_before_mapping": {
+      "source_records": 2496,
+      "completed_requests": 1260,
+      "completed_passengers": 1334,
+      "canceled_requests": 1191,
+      "no_show_requests": 45,
+      "supply_side_failure_records": 0
+    },
+    "weekend_note": "The original Ecolane workbook has no records on June 10 or June 11. This means zero recorded demand, not proof of zero real demand. The selected GTFS supplies Saturday service and no Sunday trips.",
+    "prior_default": "The prior June 1, 06:00-10:00 route-100 example used a derived demand CSV. This inventory supports all active GTFS routes and an entire selected week using richer original demand fields."
+  },
+  "sources": [
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/ClasTran SMART Data/ClasTran SMART Data/Ecolane Data/Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+      "sheet": "SMART Trip Data",
+      "rows": 121281,
+      "columns": 101,
+      "date_start": "2022-07-01",
+      "date_end": "2023-06-30",
+      "status_counts": {"comp": 63841, "cancel": 54121, "noshow": 3319},
+      "duplicate_trip_ids": 0,
+      "use": "Primary passenger-demand source. Preserves requested/earliest/promised pickup, status, actual times, source passenger counts, onboard minutes, source direct-duration estimate, and OD coordinates.",
+      "portable_extract": "paratransit_process/ecolane_requests.csv",
+      "audit_manifest": "paratransit_process/ecolane_requests.manifest.json",
+      "limitations": "No supply-side-failure category is present. Booking Order Time often precedes travel by days. Completed-only replay cannot identify unmet demand or independently calibrate a completion percentage."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/ClasTran SMART Data/ClasTran SMART Data/Ecolane Data/Ecolane Stop Info July 2022 - June 2023.xlsx",
+      "sheet": "Stop Info",
+      "rows": 110324,
+      "columns": 25,
+      "date_start": "2022-07-01",
+      "date_end": "2023-06-30",
+      "selected_week_records": 2155,
+      "use": "Operational stop arrival/departure and GPS evidence; all selected-week records have actual arrival/departure and coordinate fields.",
+      "limitations": "Contains vehicle activities including pull-out, pull-in and breaks. It does not itself provide passenger request identity/OD linkage and is not appended as extra demand."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/ClasTran SMART Data/ClasTran SMART Data/Azuga Data/Azuga Trip Report July 2022 - June 2023.xlsx",
+      "sheets": {"Trip Report 2022": 9411, "Trip Report 2023": 16200},
+      "use": "Vehicle ignition segments with drive time, distance and speed.",
+      "limitations": "Vehicle movements are not passenger requests. The previous derived-demand notebook reads only the default first worksheet; neither worksheet should be counted as passenger demand."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/paratransit_data/bjcta_paratransit_geocoded2.csv",
+      "rows": 165891,
+      "valid_date_start": "2022-06-01",
+      "valid_date_end": "2023-02-28",
+      "rows_missing_trip_date": 52278,
+      "status_counts": {"comp": 91414, "cancel": 63968, "noshow": 10509},
+      "use": "Potential earlier-period BJCTA paratransit analysis, with geocoded endpoints.",
+      "limitations": "No valid dated rows overlap the selected May/June 2023 service period. Original, updated and geocoded variants have the same row/date/status counts; do not concatenate them."
+    },
+    {
+      "path": "Transit/Transit/Updated Demand Response Data_2023/trip-export-*.csv",
+      "files": 13,
+      "filename_month_start": "2022-06",
+      "filename_month_end": "2023-06",
+      "columns": ["Pick-up Street", "Pick-up Street Number", "Pick-up Zipcode", "Drop-off Street", "Drop-off Street Number", "Drop-off Zipcode", "Purpose"],
+      "limitations": "Every monthly file has only these seven address/purpose columns. Filenames identify a month, not individual service dates. They cannot reconstruct dated request times, statuses or GPS coordinates, so they are not used as supplemental June demand."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/paratransit_process/paratransit_demand.csv",
+      "rows": 144259,
+      "provenance_notebook": "Transit/Transit/Code-Data-Analyses/paratransit_demand.ipynb",
+      "use": "Legacy derived CSV retained as a backward-compatible input.",
+      "limitations": "Combines BJCTA, Ecolane and Azuga with different timing meanings, removes cancellations but retains no-shows, and drops status/passenger-count fields. Ecolane pickup is reported departure with scheduled-departure fallback; BJCTA dropoff is a requested/latest deadline; Azuga records are ignition segments. Prefer the enriched original-workbook extract."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/paratransit_process/one_week_*.csv",
+      "date_start": "2022-08-01",
+      "date_end": "2022-08-06",
+      "rows_by_file": {"one_week_times.csv": 1763, "one_week_updates.csv": 973, "one_week_driving_updates.csv": 1414, "one_week_walking_updates.csv": 1417, "one_week_wtw_updates.csv": 1417},
+      "limitations": "Derived feasibility subsets and access/egress estimates, not a richer independent request source. Dates do not overlap the 2023 GTFS feed."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/paratransit_process/feasibility_20236*.csv",
+      "rows_per_file": 2385,
+      "distinct_service_dates": 22,
+      "date_start": "2023-06-01",
+      "date_end": "2023-06-30",
+      "provenance_notebook": "Transit/Transit/Code-Data-Analyses/paratransit_stats.ipynb",
+      "limitations": "Derived from the combined CSV after removing records without pickup/dropoff/coordinate fields. Contains modeled multimodal feasibility and travel times, not additional observed requests or observed wait/ride-time outcomes."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/google_transit_Birmingham_AL.zip",
+      "feed_version": "20230512",
+      "calendar_start": "2023-05-15",
+      "calendar_end": "2024-05-11",
+      "routes": 18,
+      "stops": 1137,
+      "feed_trips": 1653,
+      "ordinary_weekday_trips": 667,
+      "ordinary_saturday_trips": 493,
+      "ordinary_sunday_trips": 0,
+      "use": "Dated fixed-service timetable for the selected June 2023 week; calendar exceptions still apply."
+    },
+    {
+      "path": "Transit/Transit/Code-Data-Analyses/gtfs_Alabama_Birmingham_Birmingham Jefferson County Transit Authority.zip",
+      "feed_version": "20201204",
+      "calendar_dates_start": "2020-12-14",
+      "calendar_dates_end": "2022-12-04",
+      "routes": 21,
+      "stops": 1317,
+      "feed_trips": 3523,
+      "limitations": "Earlier feed. Its dated coverage does not support the selected June 2023 baseline."
+    },
+    {
+      "path": "Data/Data/GTFS data/Birmingham Max GTFS",
+      "feed_version": "20240531",
+      "calendar_start": "2024-06-03",
+      "calendar_end": "2025-05-31",
+      "limitations": "Later expanded feed. Do not silently substitute it for the June 2023 timetable."
+    },
+    {
+      "paths": ["simulation_input.json", "final_bus_runs_dictionary.json", "compressed_trajectories_all_runs.json", "BJCTA_max_real_time_locations_one_week.csv"],
+      "verified_simulation_input_timestamp_start": "2025-02-17T16:07:24.225592",
+      "verified_simulation_input_timestamp_end": "2025-02-25T21:48:07.406335",
+      "simulation_input_route_run_vehicle_groups": 498,
+      "simulation_input_routes": 17,
+      "final_and_compressed_groups": 494,
+      "limitations": "Observed fixed-bus GPS evidence is from February 2025, not the June 2023 paratransit cohort. Group keys combine route/run/vehicle and are not individual dated GTFS trips. Do not mix these timestamps into a claimed simultaneous 2023 baseline."
+    },
+    {
+      "paths": ["Transit/Transit/HOURLY BUSSTOPS APC DATA JULY 2022 - JUNE 2023 (1).xlsx", "Transit/Transit/Code-Data-Analyses/paratransit_process/birmingham_transit/BUSSTOPS APC DATA JULY 2022 - JUNE 2023.xlsx", "Transit/Transit/Code-Data-Analyses/paratransit_process/birmingham_transit/BRT DATA OCT 2022 - JUNE 2023.xlsx"],
+      "use": "Fixed-transit boarding/alighting evidence by stop/hour over July 2022-June 2023, and BRT monthly stop totals.",
+      "limitations": "These aggregated tables do not supply individual dated passenger OD requests for June 5-11."
+    }
+  ],
+  "duplication_and_archives": {
+    "canonical_root": "Transit/Transit",
+    "mirror_root": "Data/Data/Transit",
+    "verified_matching_sha256_files": ["original Ecolane reservation/trip workbook", "paratransit_process/paratransit_demand.csv", "Updated Demand Response Data_2023/trip-export-2023-06-01 .csv", "2023 GTFS copies"],
+    "Transit_zip_archive_only_file_members": 0,
+    "archive_notes": "Transit.zip and Data.zip contain the corresponding extracted source families. available_transit.zip contains six derived feasibility CSVs; transit_schedule-selected.zip contains six weekday/Saturday derived schedules; busy_week.zip contains only feed_info.txt. Archives are not appended to their extracted copies."
+  },
+  "calibration_guidance": {
+    "valid_references": ["Imported requests/passengers by date and hour", "Completed-trip reported onboard minutes", "Onboard/direct-estimate ratio with explicit source-reference definition", "Signed pickup delay relative to desired service time", "Native pickup OTP preserved separately"],
+    "unavailable_or_noncomparable": ["Booking-to-pickup time is not on-demand waiting time for advance reservations", "No supply-failure observations for an unmet-demand target", "Completed-only request cohort does not supply an independent completion-rate target", "February 2025 fixed-bus trajectories do not validate June 2023 joint service outcomes"],
+    "quality_note": "Original positive onboard times and ratios include extreme values; they are retained with sample counts rather than silently trimmed. Recompute targets after road mapping so observed and replay cohorts match."
+  }
+}

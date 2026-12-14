@@ -1,0 +1,57 @@
+{
+  "network": "birmingham_transit_connected.net.xml",
+  "snap_limit_m": 500,
+  "road_counts": {
+    "all_driveable": 128564,
+    "eligible_main_component": 128369
+  },
+  "request_counts": {
+    "eligible_requests": 1260,
+    "both_endpoints_mapped": 933,
+    "excluded_requests": 327,
+    "requests_beyond_all_roads_500m": 318,
+    "excluded_pickup_only": 79,
+    "excluded_dropoff_only": 73,
+    "excluded_both_endpoints": 175,
+    "requests_disconnected_or_ineligible": 15
+  },
+  "endpoint_counts": {
+    "pickup_beyond_all_roads_500m": 245,
+    "outside_network_bbox": 386,
+    "dropoff_beyond_all_roads_500m": 242,
+    "dropoff_disconnected_or_ineligible": 6,
+    "pickup_disconnected_or_ineligible": 9
+  },
+  "excluded_requests_by_date": {
+    "2023-06-05": 48,
+    "2023-06-06": 77,
+    "2023-06-07": 55,
+    "2023-06-08": 72,
+    "2023-06-09": 75
+  },
+  "unique_unmapped_locations": 98,
+  "nearest_all_road_distance_m": {
+    "count_endpoint_occurrences": 502,
+    "min": 90.53,
+    "median": 7890.38,
+    "mean": 11548.11,
+    "max": 25062.42
+  },
+  "distance_bins_unique_locations": {
+    "within_500m_of_excluded_road": 4,
+    "500-1000m": 14,
+    "1-5km": 17,
+    "5-10km": 29,
+    "10-25km": 33,
+    "25km+": 1
+  },
+  "unmapped_aggregate_bounds_lonlat": [
+    -87.048,
+    33.083,
+    -86.379,
+    33.803
+  ],
+  "interpretation": "Exact planar point-to-polyline distances on the same projected SUMO coordinates. No coordinates or original request/run IDs are included; bounds summarize all unmapped endpoints.",
+  "request_reason_overlap": 6,
+  "categorization_note": "A request can have one endpoint beyond every road and another near a road outside the usable component. The two reason counts overlap for six requests; total excluded requests remains 327."
+}

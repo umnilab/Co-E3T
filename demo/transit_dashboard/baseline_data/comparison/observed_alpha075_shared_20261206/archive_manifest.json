@@ -1,0 +1,17 @@
+{
+  "kind": "byte_preserved_comparison_archive",
+  "original_summary_sha256": "54ca75e610cd2ad0401c333c41c72cb88bfb0706c18982a043264cda4629aee4",
+  "original_created_at_utc": "2026-12-06T05:43:05.949974+00:00",
+  "files": {
+    "bus_supply_audit.json": "e0759dc68355c94806a3fb895f3272f228557458f547872cc2e19695c0a43e0d",
+    "comparison.csv": "d61bd870c5447a53ab6bdd61c5bea77ed9af8e4f031bfe3ac9c99ad6b64faa77",
+    "journey_audit.json": "37eef1b5cc15125f6d71847540107fecece1949abe5ba39b2331ef2a22e11f78",
+    "journey_breakdown.json": "f722ca4a209499d497c1b06144a19deb57deee3ca0204561a741212c5146d62e",
+    "long_bus_wait_diagnostics.json": "b106d5e3abc3946d87a859c5844d9bce8ac453d3d5187b78f6b2adcc7448f74c",
+    "mileage_breakdown.json": "6c48ec7beac95c97c0484bb41e596cae72346530cfb3082f719a9fc7e0c32a5a",
+    "paired_audit.json": "efcc93cf0181e127b713ffe2266e2ae85ad292b3fa794fc4270495fe78410708",
+    "README.md": "642e2e097fcbadf283cf389822c4b557a89139014045927e98bd6130a926db75",
+    "recovery_diagnostics.json": "38eb377aa2011702fbc5fab5f014b2048d1c3b7b095158bdd264d920d0d3b080",
+    "summary.json": "54ca75e610cd2ad0401c333c41c72cb88bfb0706c18982a043264cda4629aee4"
+  }
+}

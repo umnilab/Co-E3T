@@ -1,0 +1,183 @@
+{
+  "kind": "recorded_native_history_comparison_plot",
+  "status": "rendered_from_completed_native_trials",
+  "created_at_utc": "2026-12-06T19:27:17.094483+00:00",
+  "comparison_sha256": "140c933094a11990a2ea1777568505f5576157c2fbf24e611318d3cb3f5e1704",
+  "comparison_identity": {
+    "created_at_utc": "2026-12-06T19:26:12.319133+00:00",
+    "common_settings": {
+      "taxi_count": 20,
+      "max_wait_seconds": 1800.0,
+      "simulation_seed": 42,
+      "demand_seed": 42,
+      "dispatch_interval_seconds": 30.0,
+      "demand_multiplier": 1.0,
+      "duration_seconds": 604800.0,
+      "service_date": "2025-02-18",
+      "start_time": "00:00:00",
+      "step_size": 0.2,
+      "microtransit_capacity": 6,
+      "fleet_placement_policy": "annual_origin_weighted",
+      "dispatch_policy": "oldest_request_nearest_available",
+      "reservation_lookahead_seconds": 0,
+      "bus_supply_mode": "observed_replay",
+      "gps_gap_policy": "timetable",
+      "service_timezone": "America/Chicago"
+    },
+    "strategies": {
+      "baseline": {
+        "mode": "door_to_door",
+        "detour_ratio_limit": 1.5,
+        "feeder_fleet_policy": "shared",
+        "feeder_reuse_radius_miles": 5.0,
+        "feeder_distance_ratio_limit": 0.5,
+        "connection_selection": "distance_only",
+        "transfer_buffer_seconds": 60.0,
+        "max_bus_wait_seconds": null,
+        "access_speed_mps": 8.33
+      },
+      "intermodal": {
+        "mode": "intermodal",
+        "detour_ratio_limit": 1.5,
+        "feeder_fleet_policy": "reactive_bus_stop",
+        "feeder_reuse_radius_miles": 5.0,
+        "feeder_distance_ratio_limit": 0.75,
+        "connection_selection": "distance_only",
+        "transfer_buffer_seconds": 60.0,
+        "max_bus_wait_seconds": null,
+        "access_speed_mps": 8.33
+      }
+    },
+    "source_hashes": {
+      "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+      "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+      "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+      "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+      "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+      "native_patch": "095d247114597b20540a520f5c29f0b202ee1e66b82c32c4165a98dbe208bf47",
+      "orchestration": "84bd457d7696ff6f94ecdb946d1f7d53889bf064b00ad60a4cc838ac818ab2a0",
+      "bus_supply": "509bac1a1d3db5b0fee2ab6e83df2f024e762d6a6a1f9b5418c45d31e4dcc2cb",
+      "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+      "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+      "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+      "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+      "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+    },
+    "original_demand_sha256": "c4b0e0c74ef25a54cf7a727aa46f2e0e015e63fa861dd3db72c13cb3e39e6a97"
+  },
+  "plot": "performance_comparison.png",
+  "plot_sha256": "9a95b8f6adebd304974a37aa84e03d7b96327574bb194ffe75f97d5bb7b88c5b",
+  "source_files": {
+    "comparison.json": "140c933094a11990a2ea1777568505f5576157c2fbf24e611318d3cb3f5e1704",
+    "baseline/experiment.json": "ffb77364bea67ab30e18d75060a47b3d09aac53c1a990abf1a6edac53b9aebf6",
+    "baseline/metrics.json": "6e397765121a3a14563e7a968f4ba8fc3f9836e782943f6b3bf62ef8a75a7770",
+    "baseline/endpoint_preflight.json": "ea348f92e9e7221254fc3669cb29520517bbbe0b9462aaea380c4b20461ce553",
+    "intermodal/experiment.json": "242c81df0b69f16b78453a8e715560ea8d87a0ed89556de92a8ae44ae6352845",
+    "intermodal/metrics.json": "f49805631aaef5a70a6c80c4757d858856c2612802f408fd2ad1bf168f816151",
+    "intermodal/endpoint_preflight.json": "e68b0c0eaa50c6b04dc911ca584943a3079956e3c38b1c19dc7eab0841b5b7ae"
+  },
+  "analysis_script_sha256": "46d9279225f333dc7f849f68723b7bc31b91a3e37e457808b1bf185393e2b283",
+  "matplotlib_version": "3.11.2",
+  "history_source": "experiment.json top-level history; full history rather than truncated state.history",
+  "rendering": "Recorded points only; no interpolation, aggregation or resampling",
+  "passenger_scope": "Original passengers completing final dropoff, not native taxi-leg completions",
+  "vehicle_scope": "All present, non-retired experiment taxis, including initial pool, feeder births, parked vehicles and charging vehicles; not a moving or available-vehicle count",
+  "coverage": {
+    "baseline": {
+      "history_samples": 20717,
+      "panels": {
+        "total_vehicle_mileage_miles": {
+          "recorded_points": 20717,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 12121.5606206533
+        },
+        "total_deadhead_mileage_miles": {
+          "recorded_points": 20717,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 7693.233978703956
+        },
+        "served_passengers": {
+          "recorded_points": 20717,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 915.0
+        },
+        "active_vehicle_count": {
+          "recorded_points": 20717,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 20.0
+        }
+      },
+      "endpoint_preflight": {
+        "zone_count": 2223,
+        "unique_pickup_roads": 2058,
+        "endpoint_metadata_sha256": "29ca5d084fc1efc96f6871183094704139281acbc80a653c619671099a45a86c",
+        "start_tick": 0,
+        "end_tick": 0
+      }
+    },
+    "intermodal": {
+      "history_samples": 21101,
+      "panels": {
+        "total_vehicle_mileage_miles": {
+          "recorded_points": 21101,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 7854.945918865975
+        },
+        "total_deadhead_mileage_miles": {
+          "recorded_points": 21101,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 4676.408554076022
+        },
+        "served_passengers": {
+          "recorded_points": 21101,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 923.0
+        },
+        "active_vehicle_count": {
+          "recorded_points": 21101,
+          "missing_points": 0,
+          "missing": [],
+          "first_seconds": 0.0,
+          "last_seconds": 604800.0,
+          "maximum_recorded_point_gap_seconds": 30.0,
+          "final_value": 62.0
+        }
+      },
+      "endpoint_preflight": {
+        "zone_count": 2223,
+        "unique_pickup_roads": 2058,
+        "endpoint_metadata_sha256": "29ca5d084fc1efc96f6871183094704139281acbc80a653c619671099a45a86c",
+        "start_tick": 0,
+        "end_tick": 0
+      }
+    }
+  }
+}

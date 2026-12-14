@@ -1,0 +1,15 @@
+metric,label,unit,baseline,intermodal,difference,difference_unit,percent_change
+total_vehicle_mileage_miles,Total microtransit vehicle mileage,miles,13521.295880283278,9103.083792958148,-4418.21208732513,miles,-32.675951524496675
+served_passengers,Passengers reaching final destination,passengers,863,794,-69,passengers,-7.995365005793743
+service_rate_percent,End-to-end passenger service rate,%,55.32051282051282,50.8974358974359,-4.42307692307692,percentage points,-7.9953650057937375
+average_waiting_time_seconds,Average total waiting time,minutes,18.768671301660873,37.05958858102434,18.29091727936347,minutes,97.45451335036634
+total_deadhead_mileage_miles,Microtransit deadhead mileage,miles,8879.303609908942,5711.768561754684,-3167.535048154258,miles,-35.673237309054485
+total_vacant_time_seconds,Total microtransit vacant time,vehicle-hours,2041.2516970836868,5576.159971980146,3534.9082748964593,vehicle-hours,173.17356208187078
+total_energy_kwh,Net microtransit energy consumed,kWh,4750.550031146786,3188.003849934698,-1562.546181212088,kWh,-32.89190032664256
+average_journey_time_seconds,Average end-to-end journey time,minutes,27.394689069138664,48.66964735516373,21.27495828602507,minutes,77.66088613866494
+initial_pool_size,Initial reusable taxi pool,vehicles,18,18,0,vehicles,0.0
+created_vehicle_count,Additional feeder taxis created,vehicles,0,38,38,vehicles,
+total_registered_vehicle_count,Total distinct microtransit taxis,vehicles,18,56,38,vehicles,211.11111111111111
+active_vehicle_count,Active microtransit taxis at horizon,vehicles,18,56,38,vehicles,211.11111111111111
+retired_vehicle_count,Retired microtransit taxis,vehicles,0,0,0,vehicles,
+peak_active_vehicle_count,Peak concurrent microtransit taxis,vehicles,18,56,38,vehicles,211.11111111111111

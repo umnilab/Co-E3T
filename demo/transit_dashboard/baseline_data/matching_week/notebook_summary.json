@@ -1,0 +1,17 @@
+{
+  "alpha": 0.75,
+  "detour_limit": 1.5,
+  "historical_start": "2022-07-11",
+  "historical_end": "2022-07-17",
+  "source_completed_requests": 1376,
+  "mapped_requests": 1056,
+  "native_routable_requests": 1056,
+  "connecting_requests": 606,
+  "connecting_passengers": 607,
+  "direct_vehicle_miles": 4193.90867971968,
+  "connecting_policy_vehicle_miles": 2575.157498410844,
+  "saved_vehicle_miles": 1618.751181308836,
+  "saved_percent": 38.59767355299289,
+  "native_route_count": 9069,
+  "source_workbook_sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a"
+}

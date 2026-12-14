@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "kind": "transit_initial_position_audit",
+  "auditor_sha256": "5b9e7e987ba9c1bff4ee07c7f4ad60193f23d5e05cd2775e9e01775da43007e2",
+  "status": "passed",
+  "measured_equality_verified": true,
+  "initial_vehicle_count": 18,
+  "native_tick": 0,
+  "seconds": 0,
+  "position_precision_m": 0.0001,
+  "maximum_position_difference_m": 0,
+  "comparison": "Exact equality by registered taxi ID of measured x/y, speed and state at native start; no interpolation or inferred placement.",
+  "poses_sha256": "ebdd570b1471bc4934df5c2c66da7fcaa9710c3240c68b6db82feabfea59e3cf",
+  "trials": {
+    "baseline": {
+      "tick": 0,
+      "seconds": 0.0,
+      "initial_vehicle_count": 18,
+      "poses": [
+        {
+          "id": 53,
+          "x": 520060.16,
+          "y": 3708947.21,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 54,
+          "x": 518227.52,
+          "y": 3694404.92,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 55,
+          "x": 516138.93,
+          "y": 3706392.68,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 56,
+          "x": 521116.63,
+          "y": 3715269.66,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 57,
+          "x": 529960.99,
+          "y": 3721337.31,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 58,
+          "x": 514690.51,
+          "y": 3713238.6,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 59,
+          "x": 504545.66,
+          "y": 3700237.92,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 60,
+          "x": 526809.21,
+          "y": 3715839.61,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 61,
+          "x": 510372.09,
+          "y": 3716561.91,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 62,
+          "x": 505045.14,
+          "y": 3700431.46,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 63,
+          "x": 532048.94,
+          "y": 3726067.7,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 64,
+          "x": 510157.08,
+          "y": 3712656.75,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 65,
+          "x": 500830.0,
+          "y": 3698347.57,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 66,
+          "x": 533230.88,
+          "y": 3717904.17,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 67,
+          "x": 518339.36,
+          "y": 3707071.725,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 68,
+          "x": 508126.135,
+          "y": 3702549.155,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 69,
+          "x": 500331.25,
+          "y": 3696403.9,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 70,
+          "x": 516175.0,
+          "y": 3718468.52,
+          "speed": 0.0,
+          "state": 0
+        }
+      ],
+      "poses_sha256": "ebdd570b1471bc4934df5c2c66da7fcaa9710c3240c68b6db82feabfea59e3cf",
+      "first_frame_sha256": "a0aaaa83886745fe8607acd1b3fcb454b503494a6cd0fd435630a2e9c9d62b6d",
+      "artifacts": [
+        {
+          "path": "baseline/replay_scene.json",
+          "sha256": "2a3e108b13471f9e26f0001fb659e0a17266ff2e1053d6f3939060ee5df4f8da"
+        },
+        {
+          "path": "baseline/replay_frames.jsonl.gz",
+          "sha256": "40abbec9554ebeda38534a4dbb05651c7b07b31665fa41943081bfaf7bd62ac6"
+        },
+        {
+          "path": "baseline/replay_recording.json",
+          "sha256": "0ff752952ea396d1428c7a17bf31d25ac3f0250a280cc9bae01dc2580f30b8f6"
+        },
+        {
+          "path": "baseline/configuration.json",
+          "sha256": "6f6c9760200d8686fc3f023e05929710827db4ef87dbc8840de7037c3162ab23"
+        },
+        {
+          "path": "baseline/native_run.json",
+          "sha256": "efb72fec48c2ecb63150ebadb415d6ffdcfa5d820a4fede10e4518c336aabf82"
+        },
+        {
+          "path": "baseline/vehicle_lifecycle.json",
+          "sha256": "4124c1f646ac48b8595173fee66d27d5a79a723fd4379071100279b3dafb8787"
+        }
+      ]
+    },
+    "intermodal": {
+      "tick": 0,
+      "seconds": 0.0,
+      "initial_vehicle_count": 18,
+      "poses": [
+        {
+          "id": 53,
+          "x": 520060.16,
+          "y": 3708947.21,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 54,
+          "x": 518227.52,
+          "y": 3694404.92,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 55,
+          "x": 516138.93,
+          "y": 3706392.68,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 56,
+          "x": 521116.63,
+          "y": 3715269.66,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 57,
+          "x": 529960.99,
+          "y": 3721337.31,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 58,
+          "x": 514690.51,
+          "y": 3713238.6,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 59,
+          "x": 504545.66,
+          "y": 3700237.92,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 60,
+          "x": 526809.21,
+          "y": 3715839.61,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 61,
+          "x": 510372.09,
+          "y": 3716561.91,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 62,
+          "x": 505045.14,
+          "y": 3700431.46,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 63,
+          "x": 532048.94,
+          "y": 3726067.7,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 64,
+          "x": 510157.08,
+          "y": 3712656.75,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 65,
+          "x": 500830.0,
+          "y": 3698347.57,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 66,
+          "x": 533230.88,
+          "y": 3717904.17,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 67,
+          "x": 518339.36,
+          "y": 3707071.725,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 68,
+          "x": 508126.135,
+          "y": 3702549.155,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 69,
+          "x": 500331.25,
+          "y": 3696403.9,
+          "speed": 0.0,
+          "state": 0
+        },
+        {
+          "id": 70,
+          "x": 516175.0,
+          "y": 3718468.52,
+          "speed": 0.0,
+          "state": 0
+        }
+      ],
+      "poses_sha256": "ebdd570b1471bc4934df5c2c66da7fcaa9710c3240c68b6db82feabfea59e3cf",
+      "first_frame_sha256": "a0aaaa83886745fe8607acd1b3fcb454b503494a6cd0fd435630a2e9c9d62b6d",
+      "artifacts": [
+        {
+          "path": "intermodal/replay_scene.json",
+          "sha256": "4ea359788070ba67f11ba89c65fe499f5523af7dd34cb1f5d71a60fd2300ce50"
+        },
+        {
+          "path": "intermodal/replay_frames.jsonl.gz",
+          "sha256": "62d223877436d168c57a05c4f50872e3f1dfa7300c04fa9d3519e7240c1b132c"
+        },
+        {
+          "path": "intermodal/replay_recording.json",
+          "sha256": "fb322f48d46304a398eb386625613873ddcefcfa04d296da70e1383f3edc86dd"
+        },
+        {
+          "path": "intermodal/configuration.json",
+          "sha256": "d4bed68ae514bba3da5b4b915f8188843d291b4e9863e56b9733f5079891c461"
+        },
+        {
+          "path": "intermodal/native_run.json",
+          "sha256": "2db520dc011f15ab15f4261c328f944366bc4408d77dd319cad9ba757705ef4d"
+        },
+        {
+          "path": "intermodal/vehicle_lifecycle.json",
+          "sha256": "6b1d6d6bdddabd06838dd68d734812d4900c6950c8591b8a4e0589ba46365e22"
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "baseline/replay_scene.json",
+      "sha256": "2a3e108b13471f9e26f0001fb659e0a17266ff2e1053d6f3939060ee5df4f8da"
+    },
+    {
+      "path": "baseline/replay_frames.jsonl.gz",
+      "sha256": "40abbec9554ebeda38534a4dbb05651c7b07b31665fa41943081bfaf7bd62ac6"
+    },
+    {
+      "path": "baseline/replay_recording.json",
+      "sha256": "0ff752952ea396d1428c7a17bf31d25ac3f0250a280cc9bae01dc2580f30b8f6"
+    },
+    {
+      "path": "baseline/configuration.json",
+      "sha256": "6f6c9760200d8686fc3f023e05929710827db4ef87dbc8840de7037c3162ab23"
+    },
+    {
+      "path": "baseline/native_run.json",
+      "sha256": "efb72fec48c2ecb63150ebadb415d6ffdcfa5d820a4fede10e4518c336aabf82"
+    },
+    {
+      "path": "baseline/vehicle_lifecycle.json",
+      "sha256": "4124c1f646ac48b8595173fee66d27d5a79a723fd4379071100279b3dafb8787"
+    },
+    {
+      "path": "intermodal/replay_scene.json",
+      "sha256": "4ea359788070ba67f11ba89c65fe499f5523af7dd34cb1f5d71a60fd2300ce50"
+    },
+    {
+      "path": "intermodal/replay_frames.jsonl.gz",
+      "sha256": "62d223877436d168c57a05c4f50872e3f1dfa7300c04fa9d3519e7240c1b132c"
+    },
+    {
+      "path": "intermodal/replay_recording.json",
+      "sha256": "fb322f48d46304a398eb386625613873ddcefcfa04d296da70e1383f3edc86dd"
+    },
+    {
+      "path": "intermodal/configuration.json",
+      "sha256": "d4bed68ae514bba3da5b4b915f8188843d291b4e9863e56b9733f5079891c461"
+    },
+    {
+      "path": "intermodal/native_run.json",
+      "sha256": "2db520dc011f15ab15f4261c328f944366bc4408d77dd319cad9ba757705ef4d"
+    },
+    {
+      "path": "intermodal/vehicle_lifecycle.json",
+      "sha256": "6b1d6d6bdddabd06838dd68d734812d4900c6950c8591b8a4e0589ba46365e22"
+    }
+  ]
+}

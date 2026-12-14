@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "observed_bus_native_validation",
+  "status": "passed",
+  "period": {
+    "service_date": "2025-02-18",
+    "start_time": "06:00:00",
+    "duration_seconds": 14400,
+    "timezone": "America/Chicago",
+    "gap_policy": "unavailable",
+    "taxi_count": 20
+  },
+  "wall_seconds_including_startup_and_deployment": 315.09399999998277,
+  "native_runtime_used_for_live_run": {
+    "capacity": 6,
+    "ordinary_taxi_capacity": 4,
+    "image": "ennuilei/mets-r_sim@sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+    "patch_sha256": "d5ef6f86846b0b855ac5a6b21e04493b3bfa9b3bfc665ec68cb7a44bb2e90422",
+    "extension": "Per-vehicle capacity, taxi/bus lifecycle metrics, explicit bus route requests, native timeout outcomes, exact endpoint indexing, curbside idle and future bus timetables",
+    "metrics_version": 1,
+    "endpoint_index_version": 1,
+    "idle_lane_version": 1,
+    "bus_schedule_version": 1,
+    "intermodal_version": 1,
+    "external_demand_fast_path_version": 1,
+    "empty_road_fast_path_version": 1,
+    "zone_field_mask_version": 1,
+    "observed_bus_version": 1,
+    "idle_parking_version": 1,
+    "verified": true
+  },
+  "source_hashes_used_for_live_run": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "497999eba8d043b8ed81a377143e935a9fd34bfb6d38c887ff4a890f73c11b6a",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "d5ef6f86846b0b855ac5a6b21e04493b3bfa9b3bfc665ec68cb7a44bb2e90422",
+    "orchestration": "6cd18795d30e9ac4029c453a0cba26fb77a4887be1231f2e2b9885062ee08e46",
+    "bus_supply": "ad4be9ff114be1109a0adda64cfdccfa46325eb451b9c7a7955c9dbe7c962b42",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "live_validator_script_sha256": "f2194b8b34298e2698adc4376bf8eeebc490d44ad87651469e34bc9490bf749e",
+  "read_only_auditor_sha256": "8a66e2df17a15be0b470ba602ba791257aa4409f91c04bdfaf3cfe10dc4215b2",
+  "bus_supply": {
+    "source_vehicles": 40,
+    "uploaded_runs": 188,
+    "completed_runs": 188,
+    "native_pickups": 37,
+    "native_completed_bus_legs": 37,
+    "snapshot_count": 580,
+    "active_position_checks": 17856,
+    "max_position_error_m": 0.013420197400171894,
+    "retained_pose_samples_rechecked": 12,
+    "moving_source_vehicles": 40,
+    "energy_mode": "not_modeled",
+    "all_queried_buses_off_road": true
+  },
+  "journeys": {
+    "generated_requests": 85,
+    "generated_passengers": 86,
+    "completed_requests": 77,
+    "served_passengers": 78,
+    "completed_intermodal_requests": 33,
+    "incomplete_requests": 8
+  },
+  "microtransit_idle": {
+    "fleet_size": 20,
+    "all_idle_policy": "park_when_unassigned",
+    "parked_at_horizon": 11
+  },
+  "artifacts": [
+    {
+      "path": "output/transit-observed-native-20261204-4h/validation.json",
+      "sha256": "eeda886a79a28a3c6e2ced9cb1ef286537bbff19fde8535e5004f426c3e2a77a"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/native_run_contract.json",
+      "sha256": "0423c94bd3124382a4f33657950bfeced77cf97f00fe35dae42c04d53f5f1b8d"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/native_bus_journals.json",
+      "sha256": "659b6d6f4f3300e61297e0e50eb6ea64f9e5c4b5e16e50dfe30a561ed0fda514"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/native_taxi_metrics.json",
+      "sha256": "a6c2eb3885c49a2a4970e7417f96e8fe5fd24656c3015a6370e3ca630b4f037b"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/trial/configuration.json",
+      "sha256": "68dc4c997409ab3305b823beb6e2e68becc4bebbe87dfdab2a7045ad954d4678"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/trial/metrics.json",
+      "sha256": "1a4e2eb9aa4c47368c7316cce807ea695c7f5f619f790987da97b560217b83c5"
+    },
+    {
+      "path": "output/transit-observed-native-20261204-4h/trial/native_run.json",
+      "sha256": "c4fb6f3d730d2ec1ecfc2a151d082046875dfe4cda3f643fa988528442c2ab04"
+    }
+  ],
+  "scope": "Four-hour integration and lifecycle validation; not a full-week policy comparison or historical demand/supply reconstruction.",
+  "microtransit_mileage_audit": {
+    "path": "output\\transit-observed-native-20261204-4h\\taxi_mileage_audit.json",
+    "sha256": "bc444f51c60ad05d636e514f4f519aada462258b828be6fc93be4a90416c9574",
+    "evidence": {
+      "schema_version": 1,
+      "status": "verified_with_unclassified_unflushed_mileage",
+      "simulated_seconds": 14400.0,
+      "fleet_size": 20,
+      "logged_completed_categories": [
+        {
+          "key": "occupied",
+          "label": "Carrying passengers",
+          "completed_legs": 135,
+          "completed_distance_meters": 589211.439517436,
+          "completed_distance_miles": 366.11901465282494
+        },
+        {
+          "key": "pickup",
+          "label": "Driving to pickup",
+          "completed_legs": 141,
+          "completed_distance_meters": 1814520.5495907704,
+          "completed_distance_miles": 1127.4907972383594
+        },
+        {
+          "key": "charging_outbound",
+          "label": "Driving to charge",
+          "completed_legs": 1,
+          "completed_distance_meters": 2817.3478225067215,
+          "completed_distance_miles": 1.7506187754182583
+        },
+        {
+          "key": "charging_return",
+          "label": "Returning from charging",
+          "completed_legs": 0,
+          "completed_distance_meters": 0.0,
+          "completed_distance_miles": 0.0
+        },
+        {
+          "key": "cruising",
+          "label": "Cruising without an assignment",
+          "completed_legs": 0,
+          "completed_distance_meters": 0.0,
+          "completed_distance_miles": 0.0
+        },
+        {
+          "key": "relocation",
+          "label": "Other relocation",
+          "completed_legs": 0,
+          "completed_distance_meters": 0.0,
+          "completed_distance_miles": 0.0
+        },
+        {
+          "key": "parking",
+          "label": "Parked or held idle",
+          "completed_legs": 0,
+          "completed_distance_meters": 0.0,
+          "completed_distance_miles": 0.0
+        }
+      ],
+      "native_total_mileage_miles": 1534.6454988972575,
+      "native_deadhead_mileage_miles": 1140.763152086791,
+      "logged_completed_mileage_miles": 1495.3604306666027,
+      "unclassified_unflushed_mileage_miles": 39.28506823065492,
+      "unfinished_log_rows": 0,
+      "logged_cruising_legs": 0,
+      "logged_cruising_miles": 0.0,
+      "endpoint": {
+        "idle_parked_taxis": 11,
+        "parked_speed_zero": true,
+        "parked_no_passengers_or_assignments": true,
+        "all_taxis_parking_policy_enabled": true,
+        "state_counts": {
+          "1": 6,
+          "-1": 11,
+          "4": 1,
+          "6": 2
+        },
+        "parked_unflushed_distance_meters": 2.764863893389702e-09
+      },
+      "limitations": [
+        "EVLog contains completed trips only. UnfinishedTripLog was empty at shutdown while some taxis remained on trips.",
+        "The difference from native cumulative mileage is explicitly unclassified; endpoint states do not substitute for missing trip logs.",
+        "Zero logged cruising does not establish zero cruising over every unfinished trip. Endpoint parking proves the saved instant, not an entire idle interval.",
+        "Separate native parking regression probes verify stationary position, zero driven distance and energy during idle advancement."
+      ],
+      "evidence": [
+        {
+          "path": "output/audit_observed_taxi_mileage.py",
+          "sha256": "badd4364f43fc70daf5de9dd09008774f7f9c28aa0535190b8296fbe605a535a"
+        },
+        {
+          "path": "output/transit-observed-native-20261204-4h/trial/metrics.json",
+          "sha256": "1a4e2eb9aa4c47368c7316cce807ea695c7f5f619f790987da97b560217b83c5"
+        },
+        {
+          "path": "output/transit-observed-native-20261204-4h/native_taxi_metrics.json",
+          "sha256": "a6c2eb3885c49a2a4970e7417f96e8fe5fd24656c3015a6370e3ca630b4f037b"
+        },
+        {
+          "path": "output/transit-observed-native-20261204-4h/trial/native_run.json",
+          "sha256": "c4fb6f3d730d2ec1ecfc2a151d082046875dfe4cda3f643fa988528442c2ab04"
+        },
+        {
+          "path": "output/transit_calibration_621c9e8382_20261204_182059_seed_42/agg_output/0_0/EVLog-2026-12-04-05-21-10.csv",
+          "sha256": "d1afe0058da9d4a274b5b5efa6997c04d152ca7dcfe57123df0dbf56f411c712"
+        },
+        {
+          "path": "output/transit_calibration_621c9e8382_20261204_182059_seed_42/agg_output/0_0/UnfinishedTripLog-2026-12-04-05-21-10.csv",
+          "sha256": "7f6ab4679aa5a4c3e4363a39ffb2a3d483d364ad81ef802173eae83112ce9eb6"
+        }
+      ]
+    }
+  },
+  "later_runtime_native_probe": {
+    "patch_sha256": "e498f8580b6e92db4fc97a256430dec9249719e3542f36ccd149f0b0f14ebde8",
+    "manifest_sha256": "d2aa51f629523e7365dffc7163b4ac8c3f168e5e250a93acb39ceb909a588175",
+    "image_id": "sha256:1495810c348cea53d5b389641de5bec3ed2d2e0da1767cb2f7311a093916b657",
+    "class_count": 135,
+    "verified_observed_bus_version": 1,
+    "verified_idle_parking_version": 1,
+    "change_after_live_run": "Reject unsupported assignRequestToBus for observed buses before altering the pending queue; this API was not used in the live validation. No live results are relabeled with this later fingerprint."
+  }
+}

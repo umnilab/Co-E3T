@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "kind": "transit_paired_comparison",
+  "status": "completed_native_comparison",
+  "created_at_utc": "2026-12-07T00:59:32.551303+00:00",
+  "common_settings": {
+    "taxi_count": 18,
+    "max_wait_seconds": 86400,
+    "simulation_seed": 42,
+    "demand_seed": 42,
+    "dispatch_interval_seconds": 60,
+    "demand_multiplier": 1,
+    "duration_seconds": 432000.0,
+    "service_date": "2025-02-17",
+    "start_time": "00:00:00",
+    "step_size": 0.2,
+    "microtransit_capacity": 6,
+    "fleet_placement_policy": "annual_origin_weighted",
+    "dispatch_policy": "oldest_request_nearest_available",
+    "reservation_lookahead_seconds": 0,
+    "bus_supply_mode": "observed_replay",
+    "gps_gap_policy": "unavailable",
+    "service_timezone": "America/Chicago",
+    "patience_policy": {
+      "family": "lognormal",
+      "seed": 42,
+      "median_seconds": 1200.0,
+      "sigma": 3.0
+    }
+  },
+  "strategies": {
+    "baseline": {
+      "mode": "door_to_door",
+      "detour_ratio_limit": 1.5,
+      "feeder_fleet_policy": "shared",
+      "feeder_reuse_radius_miles": 5.0,
+      "feeder_distance_ratio_limit": 0.5,
+      "connection_selection": "distance_only",
+      "transfer_buffer_seconds": 60.0,
+      "max_bus_wait_seconds": null,
+      "access_speed_mps": 8.33
+    },
+    "intermodal": {
+      "mode": "intermodal",
+      "detour_ratio_limit": 1.5,
+      "feeder_fleet_policy": "reactive_bus_stop",
+      "feeder_reuse_radius_miles": 5.0,
+      "feeder_distance_ratio_limit": 0.75,
+      "connection_selection": "distance_only",
+      "transfer_buffer_seconds": 60.0,
+      "max_bus_wait_seconds": null,
+      "access_speed_mps": 8.33
+    }
+  },
+  "source_hashes": {
+    "network": "160fe449faba1c411c4a1174845fb1f33b6cb9ffb2e7a009d5c395eb1e500dd6",
+    "observed_bus": "efb548c80fdfab243dd38bcad368e98ec759baa541df7e83f84f30d63806f7c0",
+    "gtfs": "8b9b521ca8cc97557d71804fceeaf7c36ab692bc09500ac60dea7a96682db6e6",
+    "demand_model": "6034aa0c39abb0f83d500e60064a6ddb921422b368b7ef99e96407208183c0af",
+    "runtime_config": "4cc0a876072d8bc189d8ca73cda0b1d25c49ea65d30d639b0b35a8712443db32",
+    "native_patch": "095d247114597b20540a520f5c29f0b202ee1e66b82c32c4165a98dbe208bf47",
+    "orchestration": "709f7a1f7e9efeaa1ef6d4de245eaffb94bff982705eb474cffe2ea81cd24e6d",
+    "bus_supply": "ad4be9ff114be1109a0adda64cfdccfa46325eb451b9c7a7955c9dbe7c962b42",
+    "observed_bus_analysis": "cae40a630946aed06d0e8019f078aebbde47bc3aa70b279daa0b80d72403b23e",
+    "properties_template": "052791e63c3700d98814e2dcaa79275371461822b7ad7695068d9b3569674812",
+    "charging_data": "517ef45b357954970fa7190c3335040dfe7a4a42b69e0d2ad8b9bd9799ce3d1c",
+    "zone_data": "248bc43b6b11d1b30173396d94f5203fe30da798179008f0cf32aba4137cdf4c",
+    "native_image": "00af3ecf1119c1e648de731e641a2c3e8046c936fe4e3768bed8504d28ebd804"
+  },
+  "original_demand_sha256": "da8b8ad84ee35503011879a17c95d5ab91b4d35cb94fb92f33499c6e994335ef",
+  "bus_supply": {
+    "bus_supply_mode": "observed_replay",
+    "gps_gap_policy": "unavailable",
+    "service_timezone": "America/Chicago"
+  },
+  "fleet_supply": {
+    "same_supply_policy": false,
+    "baseline": {
+      "initial_pool_size": 18,
+      "created_vehicle_count": 0,
+      "total_registered_vehicle_count": 18,
+      "active_vehicle_count": 18,
+      "retired_vehicle_count": 0,
+      "peak_active_vehicle_count": 18,
+      "feeder_fleet_policy": "shared",
+      "fleet_counts_inferred": false,
+      "feeder_reuse_radius_miles": null,
+      "feeder_reuse_radius_inferred": false,
+      "feeder_reuse_distance_definition": "not_applicable",
+      "unlimited_additional_feeders": false,
+      "feeder_lifecycle": "shared_pool"
+    },
+    "intermodal": {
+      "initial_pool_size": 18,
+      "created_vehicle_count": 38,
+      "total_registered_vehicle_count": 56,
+      "active_vehicle_count": 56,
+      "retired_vehicle_count": 0,
+      "peak_active_vehicle_count": 56,
+      "feeder_fleet_policy": "reactive_bus_stop",
+      "fleet_counts_inferred": false,
+      "feeder_reuse_radius_miles": 5.0,
+      "feeder_reuse_radius_inferred": false,
+      "feeder_reuse_distance_definition": "Current vehicle-to-pickup projected straight-line distance",
+      "unlimited_additional_feeders": true,
+      "feeder_lifecycle": "park_and_reuse"
+    },
+    "description": "Both scenarios start with the same reusable taxi pool. Connecting service additionally uses an initially empty elastic feeder pool: an idle feeder is reused only within 5 miles of pickup, measured from its current projected position by straight-line distance; otherwise a taxi is created at a bus stop selected by native pickup-route distance. Feeders park after dropoff and remain reusable. There is no fixed feeder-fleet limit; this compares different supply policies."
+  },
+  "connection_policy": {
+    "requires_microtransit_mileage_reduction": true,
+    "feeder_fleet_policy": "reactive_bus_stop",
+    "feeder_lifecycle": "park_and_reuse",
+    "feeder_reuse_radius_miles": 5.0,
+    "feeder_reuse_radius_inferred": false,
+    "feeder_reuse_distance_definition": "Current vehicle-to-pickup projected straight-line distance",
+    "unlimited_additional_feeders": true,
+    "feeder_fleet_policy_inferred": false,
+    "connection_selection": "distance_only",
+    "max_bus_wait_seconds": null,
+    "feeder_distance_ratio_limit": 0.75,
+    "feeder_distance_ratio_inferred": false,
+    "inequality": "planned first-mile + last-mile microtransit distance < 0.75 * direct microtransit distance",
+    "bus_mileage_in_savings": false,
+    "total_path_detour_limit": 1.5
+  },
+  "legacy_supply_metadata_inferred": false,
+  "metrics": [
+    {
+      "metric": "total_vehicle_mileage_miles",
+      "label": "Total microtransit vehicle mileage",
+      "unit": "miles",
+      "baseline": 13521.295880283278,
+      "intermodal": 9103.083792958148,
+      "difference": -4418.21208732513,
+      "difference_unit": "miles",
+      "percent_change": -32.675951524496675
+    },
+    {
+      "metric": "served_passengers",
+      "label": "Passengers reaching final destination",
+      "unit": "passengers",
+      "baseline": 863,
+      "intermodal": 794,
+      "difference": -69,
+      "difference_unit": "passengers",
+      "percent_change": -7.995365005793743
+    },
+    {
+      "metric": "service_rate_percent",
+      "label": "End-to-end passenger service rate",
+      "unit": "%",
+      "baseline": 55.32051282051282,
+      "intermodal": 50.8974358974359,
+      "difference": -4.42307692307692,
+      "difference_unit": "percentage points",
+      "percent_change": -7.9953650057937375
+    },
+    {
+      "metric": "average_waiting_time_seconds",
+      "label": "Average total waiting time",
+      "unit": "minutes",
+      "baseline": 18.768671301660873,
+      "intermodal": 37.05958858102434,
+      "difference": 18.29091727936347,
+      "difference_unit": "minutes",
+      "percent_change": 97.45451335036634
+    },
+    {
+      "metric": "total_deadhead_mileage_miles",
+      "label": "Microtransit deadhead mileage",
+      "unit": "miles",
+      "baseline": 8879.303609908942,
+      "intermodal": 5711.768561754684,
+      "difference": -3167.535048154258,
+      "difference_unit": "miles",
+      "percent_change": -35.673237309054485
+    },
+    {
+      "metric": "total_vacant_time_seconds",
+      "label": "Total microtransit vacant time",
+      "unit": "vehicle-hours",
+      "baseline": 2041.2516970836868,
+      "intermodal": 5576.159971980146,
+      "difference": 3534.9082748964593,
+      "difference_unit": "vehicle-hours",
+      "percent_change": 173.17356208187078
+    },
+    {
+      "metric": "total_energy_kwh",
+      "label": "Net microtransit energy consumed",
+      "unit": "kWh",
+      "baseline": 4750.550031146786,
+      "intermodal": 3188.003849934698,
+      "difference": -1562.546181212088,
+      "difference_unit": "kWh",
+      "percent_change": -32.89190032664256
+    },
+    {
+      "metric": "average_journey_time_seconds",
+      "label": "Average end-to-end journey time",
+      "unit": "minutes",
+      "baseline": 27.394689069138664,
+      "intermodal": 48.66964735516373,
+      "difference": 21.27495828602507,
+      "difference_unit": "minutes",
+      "percent_change": 77.66088613866494
+    },
+    {
+      "metric": "initial_pool_size",
+      "label": "Initial reusable taxi pool",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 18,
+      "difference": 0,
+      "difference_unit": "vehicles",
+      "percent_change": 0.0
+    },
+    {
+      "metric": "created_vehicle_count",
+      "label": "Additional feeder taxis created",
+      "unit": "vehicles",
+      "baseline": 0,
+      "intermodal": 38,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": null
+    },
+    {
+      "metric": "total_registered_vehicle_count",
+      "label": "Total distinct microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    },
+    {
+      "metric": "active_vehicle_count",
+      "label": "Active microtransit taxis at horizon",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    },
+    {
+      "metric": "retired_vehicle_count",
+      "label": "Retired microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 0,
+      "intermodal": 0,
+      "difference": 0,
+      "difference_unit": "vehicles",
+      "percent_change": null
+    },
+    {
+      "metric": "peak_active_vehicle_count",
+      "label": "Peak concurrent microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    }
+  ],
+  "outcomes": {
+    "baseline": {
+      "generated_requests": 1524,
+      "generated_passengers": 1560,
+      "completed_requests": 841,
+      "served_passengers": 863,
+      "planned_intermodal_requests": 0,
+      "completed_intermodal_requests": 0,
+      "direct_fallback_requests": 0,
+      "recovery_requests": 0,
+      "abandoned_requests": 683,
+      "incomplete_requests": 683,
+      "stage_counts": {
+        "completed": 841,
+        "abandoned": 683
+      },
+      "initial_pool_size": 18,
+      "created_vehicle_count": 0,
+      "total_registered_vehicle_count": 18,
+      "active_vehicle_count": 18,
+      "retired_vehicle_count": 0,
+      "peak_active_vehicle_count": 18,
+      "feeder_fleet_policy": "shared",
+      "fleet_counts_inferred": false,
+      "feeder_reuse_radius_miles": null,
+      "feeder_reuse_radius_inferred": false,
+      "feeder_reuse_distance_definition": "not_applicable",
+      "unlimited_additional_feeders": false,
+      "feeder_lifecycle": "shared_pool",
+      "abandoned_requests_by_leg": {
+        "direct": 683
+      },
+      "planned_intermodal_request_percent": 0.0,
+      "direct_fallback_request_percent": 0.0,
+      "recovery_request_percent": 0.0,
+      "wall_seconds": 1267.7660000000033
+    },
+    "intermodal": {
+      "generated_requests": 1524,
+      "generated_passengers": 1560,
+      "completed_requests": 780,
+      "served_passengers": 794,
+      "planned_intermodal_requests": 716,
+      "completed_intermodal_requests": 238,
+      "direct_fallback_requests": 808,
+      "recovery_requests": 36,
+      "abandoned_requests": 744,
+      "incomplete_requests": 744,
+      "stage_counts": {
+        "completed": 780,
+        "abandoned": 744
+      },
+      "initial_pool_size": 18,
+      "created_vehicle_count": 38,
+      "total_registered_vehicle_count": 56,
+      "active_vehicle_count": 56,
+      "retired_vehicle_count": 0,
+      "peak_active_vehicle_count": 56,
+      "feeder_fleet_policy": "reactive_bus_stop",
+      "fleet_counts_inferred": false,
+      "feeder_reuse_radius_miles": 5.0,
+      "feeder_reuse_radius_inferred": false,
+      "feeder_reuse_distance_definition": "Current vehicle-to-pickup projected straight-line distance",
+      "unlimited_additional_feeders": true,
+      "feeder_lifecycle": "park_and_reuse",
+      "abandoned_requests_by_leg": {
+        "bus": 219,
+        "direct": 299,
+        "access": 214,
+        "egress": 9,
+        "recovery": 3
+      },
+      "planned_intermodal_request_percent": 46.981627296587924,
+      "direct_fallback_request_percent": 53.018372703412076,
+      "recovery_request_percent": 2.3622047244094486,
+      "wall_seconds": 1563.75
+    }
+  },
+  "findings": [
+    "Connecting service: 219 bus-wait abandonments; 36 recovery taxi requests after access."
+  ],
+  "definitions": {
+    "difference": "Intermodal minus door-to-door baseline; negative is lower, not necessarily better.",
+    "vehicle_scope": "Six-seat microtransit taxis only; both scenarios receive the same exogenous observed bus replay and labeled gap policy. Bus energy/charging are not modeled.",
+    "passenger_scope": "Original passengers reaching final destinations; feeder and bus legs are not additional passengers.",
+    "fleet_supply": "Both scenarios start with the same reusable taxi pool. Connecting service additionally uses an initially empty elastic feeder pool: an idle feeder is reused only within 5 miles of pickup, measured from its current projected position by straight-line distance; otherwise a taxi is created at a bus stop selected by native pickup-route distance. Feeders park after dropoff and remain reusable. There is no fixed feeder-fleet limit; this compares different supply policies.",
+    "microtransit_mileage_reduction": "Planned first-mile plus last-mile microtransit distance must be strictly below alpha times direct road distance (alpha = 0.75). Fixed bus mileage is excluded from this test. Pickup deadheading, charging and actual taxi routing remain measured fleet costs, not a guaranteed saving.",
+    "waiting": "Passenger-weighted sum of all waits for completed journeys, including transfer buffers/controller delay; unfinished journeys are not assigned zero wait.",
+    "detour": "Planned access/egress road distance plus the chosen run's bus-polyline distance (observed GPS or labeled GTFS-shape fallback), divided by direct road distance; estimates do not guarantee realized detour.",
+    "horizon": "Finite requested study horizon with no automatic clearance period. Incomplete and abandoned journeys stay in the service-rate denominator.",
+    "pairing": "Same original demand, simulator/demand seeds, timetable, initial taxi pool/placement and dispatch cadence; service strategy and its explicitly reported feeder supply policy may differ."
+  },
+  "limitations": [
+    "Reactive feeders have no fixed fleet limit and remain reusable after dropoff; service gains cannot be attributed to routing alone or interpreted as an equal-fleet comparison.",
+    "One paired seed is a scenario comparison, not statistical evidence of superiority or calibration.",
+    "Travel-distance eligibility and scheduled times are predictions; native lifecycle journals determine actual transfers and final service.",
+    "The distance-ratio limit constrains planned paths. Realized driving distance can exceed it when native routing selects different roads.",
+    "Bus positions are exogenous observed replay; bus congestion, charging and energy are not simulated. GPS stop-event estimates and labeled timetable fallback remain explicit supply assumptions.",
+    "Differences in wait/journey time condition on completed journeys and must be read alongside service rate and incomplete counts."
+  ]
+}

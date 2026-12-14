@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "kind": "ecolane_annual_empirical",
+  "source": {
+    "date_start": "2022-07-01",
+    "date_end": "2023-06-30",
+    "filename": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+    "sheet": "SMART Trip Data",
+    "sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+    "selected_columns": [
+      "Trip ID",
+      "Trip Date",
+      "Trip Status",
+      "Run ID",
+      "Total Passengers",
+      "Pick-up Latitude",
+      "Pick-up Longitude",
+      "Drop-off Latitude",
+      "Drop-off Longitude",
+      "Requested Pick-up Time",
+      "Earliest Pick-up",
+      "Promised Pick-up Time",
+      "Reported Pick-up Arrival Time",
+      "Reported Pick-up Departure Time",
+      "Reported Drop-Off Arrival Time",
+      "Trip Act. OB-time (minutes)",
+      "Actual Trip Duration",
+      "Direct Estimated Duration",
+      "Pick-up OTP (minutes)"
+    ]
+  },
+  "output": {
+    "filename": "annual_demand_model.json",
+    "sha256": "4d53d1c8bf7a052a93cd61ddd5b5c36c858c00fbf01a32ed50ad229721463859",
+    "bytes": 1588495
+  },
+  "counts": {
+    "source_rows": 121281,
+    "excluded_status_cancel": 54121,
+    "eligible_source_requests": 63841,
+    "valid_requests": 63841,
+    "valid_passengers": 73083,
+    "excluded_status_no_show": 3319,
+    "unique_locations": 1629,
+    "joint_atoms": 6582,
+    "calendar_days": 365,
+    "source_present_days": 296,
+    "positive_demand_days": 261
+  },
+  "source_status_counts": {
+    "cancel": 54121,
+    "completed": 63841,
+    "no_show": 3319
+  },
+  "summary": {
+    "observed_day_requests": {
+      "n": 296,
+      "mean": 215.67905405405406,
+      "median": 254.0,
+      "std": 93.83698685384078,
+      "cv": 0.43507695851783135
+    },
+    "positive_day_requests": {
+      "n": 261,
+      "mean": 244.60153256704982,
+      "median": 258,
+      "std": 53.96013000202229,
+      "cv": 0.22060421877050512
+    },
+    "calendar_day_requests": {
+      "n": 365,
+      "mean": 174.90684931506848,
+      "median": 247,
+      "std": 119.46605906346528,
+      "cv": 0.6830267627099329
+    },
+    "observed_day_passengers": {
+      "n": 296,
+      "mean": 246.90202702702703,
+      "median": 264.0,
+      "std": 146.14083080482195,
+      "cv": 0.5918980599897007
+    },
+    "weekday_coverage": [
+      {
+        "weekday": 0,
+        "calendar_days": 52,
+        "source_present_days": 52,
+        "positive_demand_days": 51,
+        "source_rows": 22480,
+        "eligible_requests": 11315,
+        "valid_requests": 11315,
+        "observed_day_request_distribution": {
+          "n": 52,
+          "mean": 217.59615384615384,
+          "median": 250.0,
+          "std": 79.75425226555554,
+          "cv": 0.3665241818655668
+        }
+      },
+      {
+        "weekday": 1,
+        "calendar_days": 52,
+        "source_present_days": 52,
+        "positive_demand_days": 52,
+        "source_rows": 24766,
+        "eligible_requests": 13442,
+        "valid_requests": 13442,
+        "observed_day_request_distribution": {
+          "n": 52,
+          "mean": 258.5,
+          "median": 266.0,
+          "std": 33.972556797871654,
+          "cv": 0.13142188316391357
+        }
+      },
+      {
+        "weekday": 2,
+        "calendar_days": 52,
+        "source_present_days": 52,
+        "positive_demand_days": 52,
+        "source_rows": 25428,
+        "eligible_requests": 14121,
+        "valid_requests": 14121,
+        "observed_day_request_distribution": {
+          "n": 52,
+          "mean": 271.5576923076923,
+          "median": 276.0,
+          "std": 30.95618085513933,
+          "cv": 0.11399485903740847
+        }
+      },
+      {
+        "weekday": 3,
+        "calendar_days": 52,
+        "source_present_days": 52,
+        "positive_demand_days": 51,
+        "source_rows": 24912,
+        "eligible_requests": 12677,
+        "valid_requests": 12677,
+        "observed_day_request_distribution": {
+          "n": 52,
+          "mean": 243.78846153846155,
+          "median": 255.5,
+          "std": 46.65929561045586,
+          "cv": 0.19139255121430185
+        }
+      },
+      {
+        "weekday": 4,
+        "calendar_days": 53,
+        "source_present_days": 53,
+        "positive_demand_days": 53,
+        "source_rows": 23459,
+        "eligible_requests": 12205,
+        "valid_requests": 12205,
+        "observed_day_request_distribution": {
+          "n": 53,
+          "mean": 230.28301886792454,
+          "median": 248,
+          "std": 52.43985858338032,
+          "cv": 0.22771917287334345
+        }
+      },
+      {
+        "weekday": 5,
+        "calendar_days": 52,
+        "source_present_days": 18,
+        "positive_demand_days": 1,
+        "source_rows": 124,
+        "eligible_requests": 34,
+        "valid_requests": 34,
+        "observed_day_request_distribution": {
+          "n": 18,
+          "mean": 1.8888888888888888,
+          "median": 0.0,
+          "std": 7.78808840394447,
+          "cv": 4.123105625617661
+        }
+      },
+      {
+        "weekday": 6,
+        "calendar_days": 52,
+        "source_present_days": 17,
+        "positive_demand_days": 1,
+        "source_rows": 112,
+        "eligible_requests": 47,
+        "valid_requests": 47,
+        "observed_day_request_distribution": {
+          "n": 17,
+          "mean": 2.764705882352941,
+          "median": 0,
+          "std": 11.058823529411764,
+          "cv": 4.0
+        }
+      }
+    ],
+    "party_size_counts": [
+      [
+        1,
+        61847
+      ],
+      [
+        2,
+        1780
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        32
+      ],
+      [
+        11,
+        35
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        14,
+        10
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        27,
+        2
+      ],
+      [
+        30,
+        2
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        7
+      ],
+      [
+        35,
+        4
+      ],
+      [
+        191,
+        1
+      ],
+      [
+        365,
+        1
+      ],
+      [
+        408,
+        1
+      ],
+      [
+        424,
+        1
+      ],
+      [
+        438,
+        1
+      ],
+      [
+        473,
+        1
+      ],
+      [
+        475,
+        1
+      ],
+      [
+        479,
+        1
+      ],
+      [
+        543,
+        1
+      ],
+      [
+        547,
+        1
+      ],
+      [
+        561,
+        1
+      ],
+      [
+        637,
+        1
+      ]
+    ],
+    "time_bin_counts": [
+      [
+        21,
+        183
+      ],
+      [
+        22,
+        78
+      ],
+      [
+        23,
+        45
+      ],
+      [
+        24,
+        400
+      ],
+      [
+        25,
+        128
+      ],
+      [
+        26,
+        332
+      ],
+      [
+        27,
+        801
+      ],
+      [
+        28,
+        1060
+      ],
+      [
+        29,
+        1458
+      ],
+      [
+        30,
+        2929
+      ],
+      [
+        31,
+        3311
+      ],
+      [
+        32,
+        5267
+      ],
+      [
+        33,
+        4013
+      ],
+      [
+        34,
+        1950
+      ],
+      [
+        35,
+        1720
+      ],
+      [
+        36,
+        2154
+      ],
+      [
+        37,
+        964
+      ],
+      [
+        38,
+        1354
+      ],
+      [
+        39,
+        550
+      ],
+      [
+        40,
+        1391
+      ],
+      [
+        41,
+        272
+      ],
+      [
+        42,
+        518
+      ],
+      [
+        43,
+        372
+      ],
+      [
+        44,
+        907
+      ],
+      [
+        45,
+        200
+      ],
+      [
+        46,
+        527
+      ],
+      [
+        47,
+        162
+      ],
+      [
+        48,
+        1308
+      ],
+      [
+        49,
+        359
+      ],
+      [
+        50,
+        2274
+      ],
+      [
+        51,
+        1244
+      ],
+      [
+        52,
+        12476
+      ],
+      [
+        53,
+        303
+      ],
+      [
+        54,
+        2386
+      ],
+      [
+        55,
+        1128
+      ],
+      [
+        56,
+        2446
+      ],
+      [
+        57,
+        414
+      ],
+      [
+        58,
+        1487
+      ],
+      [
+        59,
+        347
+      ],
+      [
+        60,
+        1753
+      ],
+      [
+        61,
+        525
+      ],
+      [
+        62,
+        1470
+      ],
+      [
+        63,
+        158
+      ],
+      [
+        64,
+        392
+      ],
+      [
+        65,
+        215
+      ],
+      [
+        66,
+        21
+      ],
+      [
+        67,
+        9
+      ],
+      [
+        68,
+        24
+      ],
+      [
+        73,
+        17
+      ],
+      [
+        74,
+        9
+      ],
+      [
+        75,
+        19
+      ],
+      [
+        76,
+        6
+      ],
+      [
+        93,
+        5
+      ]
+    ],
+    "source_calibration": {
+      "in_vehicle_minutes": {
+        "n": 63826,
+        "mean": 27.898810829442546,
+        "median": 22.28,
+        "std": 23.17425865944466,
+        "cv": 0.830653994577722
+      },
+      "detour_ratio": {
+        "n": 63581,
+        "mean": 3.2369541729802926,
+        "median": 1.92652553,
+        "std": 4.508219647093451,
+        "cv": 1.3927350855704865
+      },
+      "pickup_lateness_minutes": {
+        "n": 63841,
+        "mean": 11.94931157093404,
+        "median": 10.0,
+        "std": 25.553061964698834,
+        "cv": 2.1384547396734614
+      }
+    }
+  },
+  "definitions": {
+    "locations": "Index-addressed [longitude, latitude] pairs rounded to coordinate_decimals; no addresses or location names.",
+    "atoms": "Each [origin_index, destination_index, time_bin, passengers, count] is a joint empirical OD/time-of-day/party-size group. The bin represents [bin*bin_seconds, (bin+1)*bin_seconds).",
+    "day_atoms": "Sparse [atom_index, count] pairs for each calendar day, aligned with days. Recompute retained daily totals after road/capacity filters.",
+    "training_day_indices": "Calendar-day indices with at least one original source record, including observed days with zero eligible requests. Absent dates are not inserted as observed zero demand.",
+    "daily_moments": "Empirical population standard deviation and CV (std / mean), with separate observed-day, positive-day and whole-calendar denominators.",
+    "atom_metrics": "Per-joint-group n and sum for completed-trip source measures. These support mapped-cohort means, not mapped medians or invented simulated outcomes.",
+    "time_basis": "Requested pickup, otherwise earliest pickup, otherwise promised pickup; booking Order Time is not used.",
+    "capacity": "Prepared atoms retain every valid positive source party size. Runtime applies the configured vehicle capacity and reports exclusions.",
+    "generation": "A pooled annual joint profile can generate every simulation day. Original source dates describe training coverage, not a calendar replay."
+  },
+  "limitations": [
+    "Completed and documented supply-issue records form eligible demand. The workbook contains no supply-side failure category, so unmet demand is not reconstructed.",
+    "Source days without records are missing coverage, not proven zero demand. Weekends are sparse; generating all simulation days from a pooled profile is an explicit modeling assumption.",
+    "Within-bin sampling introduces time jitter. Spatial/time/party correlations between joint groups are preserved; exact individual schedules and sequence dependencies are not.",
+    "Locations are rounded geographic coordinates needed for mapping. The artifact omits original customer/request/run/vehicle IDs, addresses, notes and telephone numbers; it is not a guarantee of geographic anonymity.",
+    "Annual measurements span July 2022-June 2023, whereas the supplied fixed-service timetable represents a specific GTFS version. The generated scenario is not a simultaneous historical replay.",
+    "Mapping and vehicle-capacity filters change the retained mean and variability; recompute them from day_atoms and training_day_indices before generating demand."
+  ]
+}

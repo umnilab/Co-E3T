@@ -1,0 +1,706 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "Ecolane Reservation and Trip Data July 2022 - June 2023.xlsx",
+    "sheet": "SMART Trip Data",
+    "sha256": "5bf3ba720805b417353b02f7583974393adfb79742a24534e8d3a4eaaa9d8f9a",
+    "selected_columns": [
+      "Trip ID",
+      "Trip Date",
+      "Trip Status",
+      "Run ID",
+      "Total Passengers",
+      "Pick-up Latitude",
+      "Pick-up Longitude",
+      "Drop-off Latitude",
+      "Drop-off Longitude",
+      "Requested Pick-up Time",
+      "Earliest Pick-up",
+      "Promised Pick-up Time",
+      "Reported Pick-up Arrival Time",
+      "Reported Pick-up Departure Time",
+      "Reported Drop-Off Arrival Time",
+      "Trip Act. OB-time (minutes)",
+      "Actual Trip Duration",
+      "Direct Estimated Duration",
+      "Pick-up OTP (minutes)"
+    ],
+    "date_start": "2022-07-01",
+    "date_end": "2023-06-30"
+  },
+  "output": {
+    "filename": "ecolane_requests.csv",
+    "sha256": "ef17ddea7b4a38ecd09cf73d00baecc70b1fafe69e8f464a5a47d94074b0cf98",
+    "bytes": 3245464,
+    "date_start": "2023-05-15",
+    "date_end": "2023-06-30"
+  },
+  "counts": {
+    "source_rows": 121281,
+    "excluded_outside_extract_dates": 104676,
+    "exported_rows": 16605
+  },
+  "source_status_counts": {
+    "cancel": 54121,
+    "completed": 63841,
+    "no_show": 3319
+  },
+  "exported_status_counts": {
+    "completed": 8510,
+    "cancel": 7781,
+    "no_show": 314
+  },
+  "pickup_time_basis_counts": {
+    "requested_pickup": 8680,
+    "earliest_pickup": 7925
+  },
+  "quality": {
+    "pickup_time_available": 16605,
+    "passengers_available": 16605,
+    "actual_trip_minutes_available": 8506,
+    "direct_estimated_minutes_available": 16605,
+    "detour_ratio_available": 8506,
+    "pickup_lateness_minutes_available": 8510,
+    "source_pickup_otp_minutes_available": 8510
+  },
+  "daily": [
+    {
+      "service_date": "2023-05-15",
+      "source_rows": 464,
+      "source_status_counts": {
+        "completed": 247,
+        "cancel": 212,
+        "no_show": 5
+      },
+      "exported_rows": 464,
+      "exported_status_counts": {
+        "completed": 247,
+        "cancel": 212,
+        "no_show": 5
+      }
+    },
+    {
+      "service_date": "2023-05-16",
+      "source_rows": 437,
+      "source_status_counts": {
+        "cancel": 165,
+        "completed": 263,
+        "no_show": 9
+      },
+      "exported_rows": 437,
+      "exported_status_counts": {
+        "cancel": 165,
+        "completed": 263,
+        "no_show": 9
+      }
+    },
+    {
+      "service_date": "2023-05-17",
+      "source_rows": 512,
+      "source_status_counts": {
+        "cancel": 203,
+        "completed": 306,
+        "no_show": 3
+      },
+      "exported_rows": 512,
+      "exported_status_counts": {
+        "cancel": 203,
+        "completed": 306,
+        "no_show": 3
+      }
+    },
+    {
+      "service_date": "2023-05-18",
+      "source_rows": 472,
+      "source_status_counts": {
+        "completed": 169,
+        "cancel": 301,
+        "no_show": 2
+      },
+      "exported_rows": 472,
+      "exported_status_counts": {
+        "completed": 169,
+        "cancel": 301,
+        "no_show": 2
+      }
+    },
+    {
+      "service_date": "2023-05-19",
+      "source_rows": 472,
+      "source_status_counts": {
+        "completed": 203,
+        "cancel": 255,
+        "no_show": 14
+      },
+      "exported_rows": 472,
+      "exported_status_counts": {
+        "completed": 203,
+        "cancel": 255,
+        "no_show": 14
+      }
+    },
+    {
+      "service_date": "2023-05-20",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-05-21",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-05-22",
+      "source_rows": 515,
+      "source_status_counts": {
+        "completed": 250,
+        "cancel": 261,
+        "no_show": 4
+      },
+      "exported_rows": 515,
+      "exported_status_counts": {
+        "completed": 250,
+        "cancel": 261,
+        "no_show": 4
+      }
+    },
+    {
+      "service_date": "2023-05-23",
+      "source_rows": 488,
+      "source_status_counts": {
+        "completed": 264,
+        "no_show": 9,
+        "cancel": 215
+      },
+      "exported_rows": 488,
+      "exported_status_counts": {
+        "completed": 264,
+        "no_show": 9,
+        "cancel": 215
+      }
+    },
+    {
+      "service_date": "2023-05-24",
+      "source_rows": 533,
+      "source_status_counts": {
+        "completed": 270,
+        "cancel": 256,
+        "no_show": 7
+      },
+      "exported_rows": 533,
+      "exported_status_counts": {
+        "completed": 270,
+        "cancel": 256,
+        "no_show": 7
+      }
+    },
+    {
+      "service_date": "2023-05-25",
+      "source_rows": 504,
+      "source_status_counts": {
+        "completed": 271,
+        "cancel": 229,
+        "no_show": 4
+      },
+      "exported_rows": 504,
+      "exported_status_counts": {
+        "completed": 271,
+        "cancel": 229,
+        "no_show": 4
+      }
+    },
+    {
+      "service_date": "2023-05-26",
+      "source_rows": 440,
+      "source_status_counts": {
+        "completed": 248,
+        "cancel": 186,
+        "no_show": 6
+      },
+      "exported_rows": 440,
+      "exported_status_counts": {
+        "completed": 248,
+        "cancel": 186,
+        "no_show": 6
+      }
+    },
+    {
+      "service_date": "2023-05-27",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-05-28",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-05-29",
+      "source_rows": 325,
+      "source_status_counts": {
+        "cancel": 276,
+        "completed": 48,
+        "no_show": 1
+      },
+      "exported_rows": 325,
+      "exported_status_counts": {
+        "cancel": 276,
+        "completed": 48,
+        "no_show": 1
+      }
+    },
+    {
+      "service_date": "2023-05-30",
+      "source_rows": 559,
+      "source_status_counts": {
+        "cancel": 299,
+        "completed": 254,
+        "no_show": 6
+      },
+      "exported_rows": 559,
+      "exported_status_counts": {
+        "cancel": 299,
+        "completed": 254,
+        "no_show": 6
+      }
+    },
+    {
+      "service_date": "2023-05-31",
+      "source_rows": 501,
+      "source_status_counts": {
+        "completed": 286,
+        "cancel": 204,
+        "no_show": 11
+      },
+      "exported_rows": 501,
+      "exported_status_counts": {
+        "completed": 286,
+        "cancel": 204,
+        "no_show": 11
+      }
+    },
+    {
+      "service_date": "2023-06-01",
+      "source_rows": 449,
+      "source_status_counts": {
+        "completed": 262,
+        "cancel": 180,
+        "no_show": 7
+      },
+      "exported_rows": 449,
+      "exported_status_counts": {
+        "completed": 262,
+        "cancel": 180,
+        "no_show": 7
+      }
+    },
+    {
+      "service_date": "2023-06-02",
+      "source_rows": 466,
+      "source_status_counts": {
+        "completed": 250,
+        "cancel": 211,
+        "no_show": 5
+      },
+      "exported_rows": 466,
+      "exported_status_counts": {
+        "completed": 250,
+        "cancel": 211,
+        "no_show": 5
+      }
+    },
+    {
+      "service_date": "2023-06-03",
+      "source_rows": 1,
+      "source_status_counts": {
+        "cancel": 1
+      },
+      "exported_rows": 1,
+      "exported_status_counts": {
+        "cancel": 1
+      }
+    },
+    {
+      "service_date": "2023-06-04",
+      "source_rows": 1,
+      "source_status_counts": {
+        "cancel": 1
+      },
+      "exported_rows": 1,
+      "exported_status_counts": {
+        "cancel": 1
+      }
+    },
+    {
+      "service_date": "2023-06-05",
+      "source_rows": 460,
+      "source_status_counts": {
+        "completed": 136,
+        "cancel": 321,
+        "no_show": 3
+      },
+      "exported_rows": 460,
+      "exported_status_counts": {
+        "completed": 136,
+        "cancel": 321,
+        "no_show": 3
+      }
+    },
+    {
+      "service_date": "2023-06-06",
+      "source_rows": 474,
+      "source_status_counts": {
+        "cancel": 162,
+        "completed": 297,
+        "no_show": 15
+      },
+      "exported_rows": 474,
+      "exported_status_counts": {
+        "cancel": 162,
+        "completed": 297,
+        "no_show": 15
+      }
+    },
+    {
+      "service_date": "2023-06-07",
+      "source_rows": 542,
+      "source_status_counts": {
+        "completed": 269,
+        "cancel": 264,
+        "no_show": 9
+      },
+      "exported_rows": 542,
+      "exported_status_counts": {
+        "completed": 269,
+        "cancel": 264,
+        "no_show": 9
+      }
+    },
+    {
+      "service_date": "2023-06-08",
+      "source_rows": 525,
+      "source_status_counts": {
+        "completed": 285,
+        "cancel": 231,
+        "no_show": 9
+      },
+      "exported_rows": 525,
+      "exported_status_counts": {
+        "completed": 285,
+        "cancel": 231,
+        "no_show": 9
+      }
+    },
+    {
+      "service_date": "2023-06-09",
+      "source_rows": 495,
+      "source_status_counts": {
+        "completed": 273,
+        "cancel": 213,
+        "no_show": 9
+      },
+      "exported_rows": 495,
+      "exported_status_counts": {
+        "completed": 273,
+        "cancel": 213,
+        "no_show": 9
+      }
+    },
+    {
+      "service_date": "2023-06-10",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-11",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-12",
+      "source_rows": 498,
+      "source_status_counts": {
+        "completed": 262,
+        "cancel": 221,
+        "no_show": 15
+      },
+      "exported_rows": 498,
+      "exported_status_counts": {
+        "completed": 262,
+        "cancel": 221,
+        "no_show": 15
+      }
+    },
+    {
+      "service_date": "2023-06-13",
+      "source_rows": 465,
+      "source_status_counts": {
+        "completed": 275,
+        "cancel": 184,
+        "no_show": 6
+      },
+      "exported_rows": 465,
+      "exported_status_counts": {
+        "completed": 275,
+        "cancel": 184,
+        "no_show": 6
+      }
+    },
+    {
+      "service_date": "2023-06-14",
+      "source_rows": 469,
+      "source_status_counts": {
+        "completed": 270,
+        "cancel": 186,
+        "no_show": 13
+      },
+      "exported_rows": 469,
+      "exported_status_counts": {
+        "completed": 270,
+        "cancel": 186,
+        "no_show": 13
+      }
+    },
+    {
+      "service_date": "2023-06-15",
+      "source_rows": 446,
+      "source_status_counts": {
+        "completed": 234,
+        "cancel": 198,
+        "no_show": 14
+      },
+      "exported_rows": 446,
+      "exported_status_counts": {
+        "completed": 234,
+        "cancel": 198,
+        "no_show": 14
+      }
+    },
+    {
+      "service_date": "2023-06-16",
+      "source_rows": 421,
+      "source_status_counts": {
+        "completed": 270,
+        "cancel": 138,
+        "no_show": 13
+      },
+      "exported_rows": 421,
+      "exported_status_counts": {
+        "completed": 270,
+        "cancel": 138,
+        "no_show": 13
+      }
+    },
+    {
+      "service_date": "2023-06-17",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-18",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-19",
+      "source_rows": 344,
+      "source_status_counts": {
+        "cancel": 293,
+        "completed": 48,
+        "no_show": 3
+      },
+      "exported_rows": 344,
+      "exported_status_counts": {
+        "cancel": 293,
+        "completed": 48,
+        "no_show": 3
+      }
+    },
+    {
+      "service_date": "2023-06-20",
+      "source_rows": 554,
+      "source_status_counts": {
+        "completed": 274,
+        "cancel": 269,
+        "no_show": 11
+      },
+      "exported_rows": 554,
+      "exported_status_counts": {
+        "completed": 274,
+        "cancel": 269,
+        "no_show": 11
+      }
+    },
+    {
+      "service_date": "2023-06-21",
+      "source_rows": 471,
+      "source_status_counts": {
+        "cancel": 195,
+        "completed": 263,
+        "no_show": 13
+      },
+      "exported_rows": 471,
+      "exported_status_counts": {
+        "cancel": 195,
+        "completed": 263,
+        "no_show": 13
+      }
+    },
+    {
+      "service_date": "2023-06-22",
+      "source_rows": 512,
+      "source_status_counts": {
+        "cancel": 248,
+        "completed": 251,
+        "no_show": 13
+      },
+      "exported_rows": 512,
+      "exported_status_counts": {
+        "cancel": 248,
+        "completed": 251,
+        "no_show": 13
+      }
+    },
+    {
+      "service_date": "2023-06-23",
+      "source_rows": 433,
+      "source_status_counts": {
+        "cancel": 185,
+        "completed": 237,
+        "no_show": 11
+      },
+      "exported_rows": 433,
+      "exported_status_counts": {
+        "cancel": 185,
+        "completed": 237,
+        "no_show": 11
+      }
+    },
+    {
+      "service_date": "2023-06-24",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-25",
+      "source_rows": 0,
+      "source_status_counts": {},
+      "exported_rows": 0,
+      "exported_status_counts": {}
+    },
+    {
+      "service_date": "2023-06-26",
+      "source_rows": 406,
+      "source_status_counts": {
+        "completed": 245,
+        "cancel": 150,
+        "no_show": 11
+      },
+      "exported_rows": 406,
+      "exported_status_counts": {
+        "completed": 245,
+        "cancel": 150,
+        "no_show": 11
+      }
+    },
+    {
+      "service_date": "2023-06-27",
+      "source_rows": 491,
+      "source_status_counts": {
+        "completed": 267,
+        "cancel": 216,
+        "no_show": 8
+      },
+      "exported_rows": 491,
+      "exported_status_counts": {
+        "completed": 267,
+        "cancel": 216,
+        "no_show": 8
+      }
+    },
+    {
+      "service_date": "2023-06-28",
+      "source_rows": 458,
+      "source_status_counts": {
+        "cancel": 186,
+        "completed": 259,
+        "no_show": 13
+      },
+      "exported_rows": 458,
+      "exported_status_counts": {
+        "cancel": 186,
+        "completed": 259,
+        "no_show": 13
+      }
+    },
+    {
+      "service_date": "2023-06-29",
+      "source_rows": 507,
+      "source_status_counts": {
+        "completed": 268,
+        "no_show": 16,
+        "cancel": 223
+      },
+      "exported_rows": 507,
+      "exported_status_counts": {
+        "completed": 268,
+        "no_show": 16,
+        "cancel": 223
+      }
+    },
+    {
+      "service_date": "2023-06-30",
+      "source_rows": 495,
+      "source_status_counts": {
+        "completed": 236,
+        "cancel": 243,
+        "no_show": 16
+      },
+      "exported_rows": 495,
+      "exported_status_counts": {
+        "completed": 236,
+        "cancel": 243,
+        "no_show": 16
+      }
+    }
+  ],
+  "definitions": {
+    "pickup_time": "Requested Pick-up Time, else Earliest Pick-up, else Promised Pick-up Time; desired service clock, not booking Order Time.",
+    "passengers": "Total Passengers, a positive source integer. Missing/invalid values remain blank; no invented passenger count.",
+    "actual_trip_minutes": "Positive Trip Act. OB-time (minutes), completed trips only; explicitly reported onboard time.",
+    "actual_trip_duration_minutes": "Positive Actual Trip Duration, completed trips only; retained separately from onboard time.",
+    "direct_estimated_minutes": "Positive Direct Estimated Duration from the workbook.",
+    "detour_ratio": "Reported onboard minutes / source direct estimated minutes, completed trips with both values.",
+    "pickup_lateness_minutes": "Reported pickup arrival minus selected desired service clock, signed minutes; NOT booking-to-pickup waiting time.",
+    "source_pickup_otp_minutes": "Workbook Pick-up OTP (minutes), kept separately because its reference window differs from desired pickup.",
+    "status_group": "Completed and supply_issue are potential replay demand; cancel/no_show are excluded by the simulator importer. Unknown statuses are not inferred.",
+    "request_id": "Anonymous source-row token; original Trip ID is used only for duplicate detection and is never exported.",
+    "run_id": "Anonymous sequential token used for fleet-starting assumptions; original Run ID is never exported."
+  },
+  "limitations": [
+    "The original workbook contains completed, canceled and no-show records; no supply-side failure category is present. Completed-only replay does not measure unmet demand.",
+    "A date with zero source rows means no recorded demand in this workbook; it does not prove that real demand was zero.",
+    "Booking Order Time can precede travel by days and is not used as a same-day request arrival.",
+    "Requested and earliest pickup times differ from the previous derived CSV's actual/scheduled departure proxy.",
+    "Selected fields omit customer IDs, addresses, phone numbers, notes and original run/vehicle IDs. Locations are retained for simulation mapping.",
+    "One canonical workbook is read. Identical Data/Data and Transit/Transit mirrors and their archives are not concatenated."
+  ]
+}

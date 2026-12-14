@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "measurement_date": "2026-12-04",
+  "scope": "Performance diagnosis: midnight before/after overhead benchmarks, separate Python previews, and observed full-week native trial timings; not a service-quality comparison.",
+  "evidence": {
+    "native_before": {
+      "repository_path": "output/transit-performance-audit.json",
+      "sha256": "64cae808fb17fe77bbd73c99484302dc3e7a49a3d2d3ded4b0aae58f266a8357"
+    },
+    "native_after": {
+      "repository_path": "output/transit-performance-patched-one-thread.json",
+      "sha256": "f52175296388bdaf80308c2d2a762197b423f8a46d658c63553279579f7900e0"
+    },
+    "preview_before": {
+      "repository_path": "output/transit-preview-before-copy-fix.json",
+      "sha256": "27b3c4b9f6ceed581225a63c82476faef0e7fc480bcd359ed9369e3d94406cf5"
+    },
+    "preview_after": {
+      "repository_path": "output/intermodal-preview-http-verification.json",
+      "sha256": "41c92e528165dbec3e969b274f73ea0773eeabf5f8f41c19327520a4c14ef985"
+    },
+    "weekly_baseline_metrics": {
+      "repository_path": "output/transit-comparison-week-20261204/baseline/metrics.json",
+      "sha256": "6cf23623646f13dead94bff9c31eab95098678128fdb662a919a1b4c6cf33f2c"
+    },
+    "weekly_baseline_rpc": {
+      "repository_path": "output/transit-comparison-week-20261204/baseline/performance.json",
+      "sha256": "046eda93a48a223e7df06673e8e69aef756a73bcbef2f1521db54596395a90fc"
+    },
+    "weekly_baseline_configuration": {
+      "repository_path": "output/transit-comparison-week-20261204/baseline/configuration.json",
+      "sha256": "d201197c35d07422688af802bebeded88784f3f1177127dba4c9c21c84fdfd47"
+    },
+    "weekly_intermodal_metrics": {
+      "repository_path": "output/transit-comparison-week-20261204/intermodal/metrics.json",
+      "sha256": "ec12478f0ee213714c3d0aece7e0bee8094f5ed0c58e1c3ba68bb474da054416"
+    },
+    "weekly_intermodal_rpc": {
+      "repository_path": "output/transit-comparison-week-20261204/intermodal/performance.json",
+      "sha256": "c6b89204917ceb65351943b20fb0414b028e862716963a7ae14b0451eda7d842"
+    },
+    "weekly_intermodal_configuration": {
+      "repository_path": "output/transit-comparison-week-20261204/intermodal/configuration.json",
+      "sha256": "23bda996e78c892026fe848cd6157ea14ef5ae3304afd181da211c7a9480c4da"
+    }
+  },
+  "native_benchmark": {
+    "conditions": {
+      "network": "Full Birmingham road network",
+      "simulated_seconds_per_window": 1200,
+      "timestep_seconds": 0.2,
+      "controller_interval_seconds": 30,
+      "fleet_capacity": 6,
+      "deployed_clock_window": "00:00 to 00:20, relative to baseline timetable",
+      "generated_requests": 0,
+      "active_roads_after_deployment": 9,
+      "partitions": 8,
+      "multi_threading": true,
+      "active_road_stepping": true
+    },
+    "before": {
+      "worker_threads": 8,
+      "binary_trajectory_write": true,
+      "native_patch_sha256": "c8e1d8ee0ea4e7af5f267c9273990f20c74bb4ac362b7db2c44b726b63f3faa9",
+      "startup_wall_seconds": 430.50659120001364,
+      "deployment_wall_seconds": 176.84718600002816,
+      "empty_network_wall_seconds": 2.5690801999880932,
+      "deployed_wall_seconds": 17.69771259999834,
+      "native_step_wall_seconds": 6.833988300233614,
+      "zone_query_wall_seconds": 4.909036400087643,
+      "response_bytes": 61635808,
+      "rpc_count": 481,
+      "zones": 1658,
+      "buses": 44,
+      "taxis": 17,
+      "generated_requests": 0,
+      "native_phase_seconds": {
+        "roadPart1": 3.881613941,
+        "roadPart2": 0.952393644,
+        "intersections": 0.0,
+        "activeRoadPartitioning": 0.010140251,
+        "activeRoadRefresh": 0.022791051,
+        "globalTransfers": 0.006290696,
+        "zones": 0.811568345,
+        "signals": 0.310606731,
+        "charging": 0.034982555
+      }
+    },
+    "after": {
+      "worker_threads": 1,
+      "binary_trajectory_write": false,
+      "native_patch_sha256": "24fb9b83d8d52d8c536945373c388857422c094085b512b46d44dc4de09776d8",
+      "startup_wall_seconds": 354.85686289996374,
+      "deployment_wall_seconds": 161.14498179999646,
+      "empty_network_wall_seconds": 0.37775339995278046,
+      "deployed_wall_seconds": 10.616114499978721,
+      "native_step_wall_seconds": 5.103943600261118,
+      "zone_query_wall_seconds": 1.0517042000428773,
+      "response_bytes": 12276856,
+      "rpc_count": 481,
+      "zones": 1658,
+      "buses": 44,
+      "taxis": 17,
+      "generated_requests": 0,
+      "native_phase_seconds": {
+        "roadPart1": 3.511724458,
+        "roadPart2": 0.279170498,
+        "intersections": 0.0,
+        "activeRoadPartitioning": 0.00744302,
+        "activeRoadRefresh": 0.016413621,
+        "globalTransfers": 0.004554683,
+        "zones": 0.101102277,
+        "signals": 0.390232647,
+        "charging": 0.089404367
+      }
+    },
+    "deployed_wall_time_reduction_percent": 40.01419991428883,
+    "response_byte_reduction_percent": 80.08161749092346,
+    "limitations": [
+      "One cold midnight window per version; no generated requests or moving passenger service.",
+      "Several changes were combined; timings do not isolate individual causal contributions.",
+      "The after benchmark predates the later immutable Python frame optimization.",
+      "Do not extrapolate to active-week runtime or compare these values as scenario service outcomes."
+    ]
+  },
+  "python_preview": {
+    "before": {
+      "simulated_seconds": 133200.0,
+      "advance_wall_seconds": 220.25727920007193,
+      "snapshot_wall_seconds": 198.74070200003916,
+      "snapshot_calls": 4676,
+      "mean_snapshot_wall_milliseconds": 42.50228870830607
+    },
+    "after": {
+      "simulated_seconds": 604800.0,
+      "advance_wall_seconds": 196.7164870997658,
+      "snapshot_wall_seconds": 111.07636699778959,
+      "snapshot_calls": 20624,
+      "mean_snapshot_wall_milliseconds": 5.385781952957214
+    },
+    "after_generated_requests": 825,
+    "after_planned_intermodal_requests": 459,
+    "limitations": [
+      "Preview only: no native traffic, pickup, completion, or service-rate outcome.",
+      "Before covers 37 hours; after covers 168 hours, so per-frame values are descriptive and not a controlled identical-window speedup."
+    ]
+  },
+  "implemented_changes": [
+    "Skip built-in demand OD/cache work only when public demand is empty.",
+    "Skip empty native road worker barriers while retaining admissions, transfers, and active-road bookkeeping.",
+    "Use one worker for this small-fleet dashboard while retaining active-road stepping and eight partitions.",
+    "Fetch only four required zone counters when the native field-mask capability is present.",
+    "Avoid discarded compact-state copies and repeated whole-frame history copies.",
+    "Remove fixed browser pacing delay and disable unused binary trajectory output.",
+    "Load verified native classes through one read-only JAR mount to avoid Windows command-line length limits."
+  ],
+  "native_weekly_trials": {
+    "baseline": {
+      "mode": "live",
+      "strategy": "door_to_door",
+      "at_horizon": true,
+      "simulated_seconds": 604800.0,
+      "generated_requests": 825,
+      "generated_passengers": 846,
+      "generated_taxi_leg_requests": 825,
+      "completed_taxi_leg_requests": 811,
+      "planned_intermodal_journeys": 0,
+      "taxi_count": 20,
+      "microtransit_capacity": 6,
+      "simulation_seed": 42,
+      "demand_seed": 42,
+      "demand_multiplier": 1,
+      "dispatch_interval_seconds": 30,
+      "step_size_seconds": 0.2,
+      "native_patch_sha256": "24fb9b83d8d52d8c536945373c388857422c094085b512b46d44dc4de09776d8",
+      "orchestration_sha256": "88172690e3638bc5fb470014491292a59a2c649aef23d5226ca8fd0f524af7ed",
+      "trial_wall_seconds": 3454.9369999999763,
+      "advance_wall_seconds": 3045.4318831997225,
+      "simulation_seconds_per_advance_wall_second": 198.59252257008586,
+      "non_advance_trial_wall_seconds": 409.50511680025375,
+      "phases": {
+        "snapshot": {
+          "wall_seconds": 1782.865871802729,
+          "calls": 20676,
+          "failures": 0,
+          "percent_of_advance_wall_time": 58.54230008026113
+        },
+        "dispatch": {
+          "wall_seconds": 144.7385732003022,
+          "calls": 20675,
+          "failures": 0,
+          "percent_of_advance_wall_time": 4.752645232315317
+        },
+        "native_step": {
+          "wall_seconds": 1059.309255799686,
+          "calls": 20675,
+          "failures": 0,
+          "percent_of_advance_wall_time": 34.783547832523155
+        }
+      },
+      "rpc_profile": {
+        "rpc_count": 254612,
+        "request_bytes": 292491605,
+        "response_bytes": 9621628550,
+        "json_encode_time": 13.05577930540312,
+        "json_decode_time": 189.45901799655985,
+        "socket_wait_time": 2540.2048648871714,
+        "server_tick_time": 1058.6258803945384,
+        "server_ticks": 3024000,
+        "total_bytes": 9914120155,
+        "average_server_tick_time": 0.0003500746958976648
+      },
+      "non_step_rpc_socket_wait_seconds": 1481.578984492633,
+      "mean_snapshot_wall_milliseconds": 86.22876145302423,
+      "interpretation": [
+        "Snapshot work is the largest measured phase; it includes native query responses and Python processing.",
+        "Socket wait includes server query generation and data transfer; it is not a network-only measurement.",
+        "RPC profiles are aggregate, so per-message byte and time shares cannot be determined from this run.",
+        "Taxi-leg requests describe controller workload and are not additional original passenger journeys."
+      ],
+      "limitations": [
+        "One completed active-week trial with the patched runtime, not a controlled full-week before/after benchmark.",
+        "Trial wall time excludes shared context preparation, final output-file writes and container cleanup.",
+        "Timing sources overlap and must not be added; native-step wall includes response waits.",
+        "No native scheduler phase profile was enabled for this trial."
+      ]
+    },
+    "intermodal": {
+      "mode": "live",
+      "strategy": "intermodal",
+      "at_horizon": true,
+      "simulated_seconds": 604800.0,
+      "generated_requests": 825,
+      "generated_passengers": 846,
+      "generated_taxi_leg_requests": 1028,
+      "completed_taxi_leg_requests": 1009,
+      "planned_intermodal_journeys": 459,
+      "taxi_count": 20,
+      "microtransit_capacity": 6,
+      "simulation_seed": 42,
+      "demand_seed": 42,
+      "demand_multiplier": 1,
+      "dispatch_interval_seconds": 30,
+      "step_size_seconds": 0.2,
+      "native_patch_sha256": "24fb9b83d8d52d8c536945373c388857422c094085b512b46d44dc4de09776d8",
+      "orchestration_sha256": "88172690e3638bc5fb470014491292a59a2c649aef23d5226ca8fd0f524af7ed",
+      "trial_wall_seconds": 2800.0630000000237,
+      "advance_wall_seconds": 2533.3441818003193,
+      "simulation_seconds_per_advance_wall_second": 238.73581976934508,
+      "non_advance_trial_wall_seconds": 266.7188181997044,
+      "phases": {
+        "snapshot": {
+          "wall_seconds": 1558.9009982977877,
+          "calls": 20978,
+          "failures": 0,
+          "percent_of_advance_wall_time": 61.53530221029642
+        },
+        "dispatch": {
+          "wall_seconds": 102.13550170219969,
+          "calls": 20977,
+          "failures": 0,
+          "percent_of_advance_wall_time": 4.031647276195103
+        },
+        "native_step": {
+          "wall_seconds": 772.9323258001823,
+          "calls": 20977,
+          "failures": 0,
+          "percent_of_advance_wall_time": 30.510355890564323
+        }
+      },
+      "rpc_profile": {
+        "rpc_count": 259316,
+        "request_bytes": 296887385,
+        "response_bytes": 10749955303,
+        "json_encode_time": 11.557848491589539,
+        "json_decode_time": 185.96278260549298,
+        "socket_wait_time": 1942.1474077047314,
+        "server_tick_time": 772.3571812976152,
+        "server_ticks": 3024000,
+        "total_bytes": 11046842688,
+        "average_server_tick_time": 0.0002554091207994759
+      },
+      "non_step_rpc_socket_wait_seconds": 1169.7902264071163,
+      "mean_snapshot_wall_milliseconds": 74.31123073209018,
+      "interpretation": [
+        "Snapshot work is the largest measured phase; it includes native query responses and Python processing.",
+        "Socket wait includes server query generation and data transfer; it is not a network-only measurement.",
+        "RPC profiles are aggregate, so per-message byte and time shares cannot be determined from this run.",
+        "Taxi-leg requests describe controller workload and are not additional original passenger journeys."
+      ],
+      "limitations": [
+        "One completed active-week trial with the patched runtime, not a controlled full-week before/after benchmark.",
+        "Trial wall time excludes shared context preparation, final output-file writes and container cleanup.",
+        "Timing sources overlap and must not be added; native-step wall includes response waits.",
+        "No native scheduler phase profile was enabled for this trial."
+      ]
+    }
+  },
+  "native_weekly_timing_comparison": {
+    "kind": "descriptive sequential-run observations",
+    "intermodal_minus_baseline": {
+      "trial_wall_seconds": -654.8739999999525,
+      "advance_wall_seconds": -512.0877013994032,
+      "rpc_response_bytes": 1128326753,
+      "rpc_count": 4704,
+      "generated_taxi_leg_requests": 203
+    },
+    "limitations": [
+      "The scenarios have different passenger-leg and request-query workloads.",
+      "Run order, cache warmth and host load were not controlled.",
+      "Observed wall-time differences do not establish a causal scenario speedup or a full-week before/after optimization effect."
+    ]
+  }
+}

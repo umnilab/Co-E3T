@@ -1,0 +1,146 @@
+{
+  "source_comparison_sha256": "21ec6680892254f8d1d0e76533cb260fc65e52f7347d5fc950d9c1bdea48577f",
+  "original_demand_sha256": "da8b8ad84ee35503011879a17c95d5ab91b4d35cb94fb92f33499c6e994335ef",
+  "metrics": [
+    {
+      "metric": "total_vehicle_mileage_miles",
+      "label": "Total microtransit vehicle mileage",
+      "unit": "miles",
+      "baseline": 13521.295880283278,
+      "intermodal": 9103.083792958148,
+      "difference": -4418.21208732513,
+      "difference_unit": "miles",
+      "percent_change": -32.675951524496675
+    },
+    {
+      "metric": "served_passengers",
+      "label": "Passengers reaching final destination",
+      "unit": "passengers",
+      "baseline": 863,
+      "intermodal": 794,
+      "difference": -69,
+      "difference_unit": "passengers",
+      "percent_change": -7.995365005793743
+    },
+    {
+      "metric": "service_rate_percent",
+      "label": "End-to-end passenger service rate",
+      "unit": "%",
+      "baseline": 55.32051282051282,
+      "intermodal": 50.8974358974359,
+      "difference": -4.42307692307692,
+      "difference_unit": "percentage points",
+      "percent_change": -7.9953650057937375
+    },
+    {
+      "metric": "average_waiting_time_seconds",
+      "label": "Average total waiting time",
+      "unit": "minutes",
+      "baseline": 18.768671301660873,
+      "intermodal": 37.05958858102434,
+      "difference": 18.29091727936347,
+      "difference_unit": "minutes",
+      "percent_change": 97.45451335036634
+    },
+    {
+      "metric": "total_deadhead_mileage_miles",
+      "label": "Microtransit deadhead mileage",
+      "unit": "miles",
+      "baseline": 8879.303609908942,
+      "intermodal": 5711.768561754684,
+      "difference": -3167.535048154258,
+      "difference_unit": "miles",
+      "percent_change": -35.673237309054485
+    },
+    {
+      "metric": "total_vacant_time_seconds",
+      "label": "Total microtransit vacant time",
+      "unit": "vehicle-hours",
+      "baseline": 2041.2516970836868,
+      "intermodal": 5576.159971980146,
+      "difference": 3534.9082748964593,
+      "difference_unit": "vehicle-hours",
+      "percent_change": 173.17356208187078
+    },
+    {
+      "metric": "total_energy_kwh",
+      "label": "Net microtransit energy consumed",
+      "unit": "kWh",
+      "baseline": 4750.550031146786,
+      "intermodal": 3188.003849934698,
+      "difference": -1562.546181212088,
+      "difference_unit": "kWh",
+      "percent_change": -32.89190032664256
+    },
+    {
+      "metric": "average_journey_time_seconds",
+      "label": "Average end-to-end journey time",
+      "unit": "minutes",
+      "baseline": 27.394689069138664,
+      "intermodal": 48.66964735516373,
+      "difference": 21.27495828602507,
+      "difference_unit": "minutes",
+      "percent_change": 77.66088613866494
+    },
+    {
+      "metric": "initial_pool_size",
+      "label": "Initial reusable taxi pool",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 18,
+      "difference": 0,
+      "difference_unit": "vehicles",
+      "percent_change": 0.0
+    },
+    {
+      "metric": "created_vehicle_count",
+      "label": "Additional feeder taxis created",
+      "unit": "vehicles",
+      "baseline": 0,
+      "intermodal": 38,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": null
+    },
+    {
+      "metric": "total_registered_vehicle_count",
+      "label": "Total distinct microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    },
+    {
+      "metric": "active_vehicle_count",
+      "label": "Active microtransit taxis at horizon",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    },
+    {
+      "metric": "retired_vehicle_count",
+      "label": "Retired microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 0,
+      "intermodal": 0,
+      "difference": 0,
+      "difference_unit": "vehicles",
+      "percent_change": null
+    },
+    {
+      "metric": "peak_active_vehicle_count",
+      "label": "Peak concurrent microtransit taxis",
+      "unit": "vehicles",
+      "baseline": 18,
+      "intermodal": 56,
+      "difference": 38,
+      "difference_unit": "vehicles",
+      "percent_change": 211.11111111111111
+    }
+  ]
+}
